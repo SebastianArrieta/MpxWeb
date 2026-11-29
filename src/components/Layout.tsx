@@ -6,6 +6,8 @@ import { useApp } from '../context/AppContext'
 import { useSpotlight } from '../hooks/useSpotlight'
 import { useSeo } from '../hooks/useSeo'
 import { stripLocale } from '../i18n/locale'
+import { MarchasProvider } from '../context/MarchasContext'
+import MiniPlayer from './MiniPlayer'
 
 export default function Layout() {
   const { lang } = useApp()
@@ -18,7 +20,8 @@ export default function Layout() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className={`app-shell${isHome ? ' app-shell--home' : ''}`}>
+      <MarchasProvider>
+        <div className={`app-shell${isHome ? ' app-shell--home' : ''}`}>
         <a className="skip-link" href="#contenido">
           {lang === 'en' ? 'Skip to content' : 'Saltar al contenido'}
         </a>
@@ -34,7 +37,10 @@ export default function Layout() {
           </motion.div>
         </main>
         <Footer />
-      </div>
+        </div>
+        {/* Fuera de app-shell: sigue montado al navegar entre páginas */}
+        <MiniPlayer />
+      </MarchasProvider>
     </MotionConfig>
   )
 }

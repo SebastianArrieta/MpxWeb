@@ -1,0 +1,405 @@
+/* ===========================================================================
+   Marchas de Semana Santa — reproductor "vela" + mini reproductor global
+   Usa los tokens de tokens.css. Fondo nocturno, luz de vela y bronce.
+   =========================================================================== */
+
+.marchas {
+  --m-night: oklch(17% 0.02 50);
+  --m-night-2: oklch(21% 0.028 45);
+  --m-gold: oklch(78% 0.12 80);
+  --m-gold-soft: oklch(78% 0.12 80 / 0.35);
+  --m-cream: oklch(95% 0.02 84);
+  --m-muted: oklch(80% 0.025 75);
+  position: relative;
+  width: 100vw;
+  margin: clamp(3rem, 7vw, 5rem) calc(50% - 50vw);
+  padding: clamp(3.5rem, 8vw, 6rem) 0;
+  color: var(--m-cream);
+  background:
+    radial-gradient(ellipse 40% 55% at 18% 45%, oklch(62% 0.14 65 / 0.22), transparent 70%),
+    radial-gradient(ellipse 70% 40% at 50% 0%, oklch(40% 0.06 40 / 0.35), transparent 70%),
+    linear-gradient(170deg, var(--m-night-2), var(--m-night) 60%, oklch(15% 0.02 160));
+  border-block: 1px solid var(--m-gold-soft);
+  overflow: hidden;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+
+.marchas::before {
+  /* Polvo de luz muy sutil */
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(oklch(85% 0.1 80 / 0.12) 1px, transparent 1.4px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(ellipse 50% 60% at 20% 45%, #000, transparent 75%);
+  pointer-events: none;
+}
+
+.marchas__inner {
+  position: relative;
+  width: min(1140px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.marchas__head { max-width: 46rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.marchas__head .page-header__eyebrow { color: var(--m-gold); }
+.marchas__head h2 {
+  margin: 0.35rem 0 0.75rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.05;
+  color: #fffdfa;
+}
+.marchas__intro { margin: 0; color: var(--m-muted); line-height: 1.6; max-width: 60ch; }
+
+/* ----- Escenario: vela + pista actual ----------------------------------- */
+.marchas__stage {
+  display: grid;
+  grid-template-columns: minmax(140px, 220px) 1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--m-gold-soft);
+  border-radius: var(--radius-lg);
+  background: oklch(20% 0.025 50 / 0.6);
+  box-shadow: inset 0 1px 0 oklch(90% 0.05 80 / 0.06), 0 30px 60px -30px #000;
+}
+
+.marchas__candle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  border-radius: var(--radius-lg);
+}
+.marchas__candle:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 6px; }
+.marchas__candle-hint {
+  position: absolute;
+  bottom: -0.25rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-gold);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.marchas__state {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--m-gold);
+}
+.marchas__dot { width: 8px; height: 8px; border-radius: 50%; background: oklch(60% 0.02 60); }
+.marchas__dot.is-on { background: oklch(78% 0.17 60); box-shadow: 0 0 10px oklch(78% 0.17 60); animation: marchas-pulse 1.6s ease-in-out infinite; }
+
+.marchas__title {
+  margin: 0.4rem 0 0.25rem;
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(1.9rem, 4.2vw, 3rem);
+  line-height: 1.05;
+  color: #fffdfa;
+}
+.marchas__meta { margin: 0 0 1.25rem; color: var(--m-muted); font-size: 0.95rem; }
+
+.marchas__progress {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--m-muted);
+}
+.marchas__progress input[type='range'] {
+  --marchas-progress: 0%;
+  appearance: none;
+  width: 100%;
+  height: 22px;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+}
+.marchas__progress input[type='range']:disabled { cursor: default; opacity: 0.55; }
+.marchas__progress input[type='range']::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--m-gold) var(--marchas-progress), oklch(45% 0.02 60) var(--marchas-progress));
+}
+.marchas__progress input[type='range']::-moz-range-track {
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--m-gold) var(--marchas-progress), oklch(45% 0.02 60) var(--marchas-progress));
+}
+.marchas__progress input[type='range']::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  margin-top: -5.5px;
+  border-radius: 50%;
+  background: #fff7e0;
+  box-shadow: 0 0 0 3px oklch(78% 0.12 80 / 0.35), 0 0 12px oklch(80% 0.15 70 / 0.7);
+}
+.marchas__progress input[type='range']::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff7e0;
+  box-shadow: 0 0 0 3px oklch(78% 0.12 80 / 0.35), 0 0 12px oklch(80% 0.15 70 / 0.7);
+}
+.marchas__progress input[type='range']:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 4px; border-radius: 4px; }
+
+.marchas__controls { display: flex; align-items: center; gap: 0.6rem; margin-top: 1.1rem; flex-wrap: wrap; }
+.marchas__controls button {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--m-gold-soft);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--m-cream);
+  cursor: pointer;
+}
+.marchas__controls button svg { width: 18px; height: 18px; fill: currentColor; }
+.marchas__controls button:hover:not(:disabled) { border-color: var(--m-gold); color: #fff; }
+.marchas__controls button:disabled { opacity: 0.4; cursor: default; }
+.marchas__controls .marchas__play {
+  width: 58px;
+  height: 58px;
+  border: 0;
+  background: radial-gradient(circle at 35% 30%, oklch(85% 0.12 80), oklch(68% 0.142 72));
+  color: oklch(21% 0.03 55);
+  box-shadow: 0 0 28px oklch(75% 0.15 70 / 0.45);
+}
+.marchas__controls .marchas__play svg { width: 24px; height: 24px; }
+.marchas__controls button:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 3px; }
+.marchas__sc { margin-left: auto; font-size: 0.85rem; color: var(--m-gold); text-decoration: underline; text-underline-offset: 3px; }
+.marchas__sc:hover { color: #fff; }
+.marchas__notice { margin: 0.9rem 0 0; font-size: 0.88rem; color: #ffd9a0; }
+
+/* ----- Repertorio -------------------------------------------------------- */
+.marchas__list-wrap { margin-top: clamp(2rem, 4vw, 3rem); }
+.marchas__tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.marchas__tabs button {
+  min-height: 40px;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--m-gold-soft);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--m-muted);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.marchas__tabs button span { opacity: 0.7; margin-left: 0.25rem; font-variant-numeric: tabular-nums; }
+.marchas__tabs button.is-active { background: var(--m-gold); border-color: var(--m-gold); color: oklch(21% 0.03 55); font-weight: 600; }
+.marchas__tabs button:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 3px; }
+
+.marchas__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2 320px;
+  column-gap: 2rem;
+}
+.marchas__item { break-inside: avoid; border-bottom: 1px solid oklch(80% 0.05 80 / 0.12); }
+.marchas__item > button,
+.marchas__item > a {
+  display: grid;
+  grid-template-columns: 2.4rem 10px 1fr auto auto;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: 48px;
+  padding: 0.55rem 0.4rem;
+  border: 0;
+  background: transparent;
+  color: var(--m-cream);
+  font: inherit;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 6px;
+}
+.marchas__item > button:hover,
+.marchas__item > a:hover { background: oklch(80% 0.05 80 / 0.07); }
+.marchas__item > button:focus-visible,
+.marchas__item > a:focus-visible { outline: 2px solid var(--m-gold); outline-offset: -2px; }
+.marchas__num { font-family: var(--font-serif); color: var(--m-gold); font-size: 0.95rem; }
+.marchas__name { font-family: var(--font-serif); font-size: 1.08rem; line-height: 1.25; }
+.marchas__name em { font-family: var(--font-sans); font-style: normal; font-size: 0.78rem; color: var(--m-muted); }
+.marchas__year,
+.marchas__dur { font-size: 0.8rem; color: var(--m-muted); font-variant-numeric: tabular-nums; }
+.marchas__flame {
+  width: 8px;
+  height: 12px;
+  border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+  background: oklch(45% 0.02 60);
+  transition: background 0.3s;
+}
+.marchas__item.is-current .marchas__flame {
+  background: radial-gradient(ellipse at 50% 70%, #fff3c4, #f59e0b 55%, #c2410c);
+  box-shadow: 0 0 10px #f59e0b;
+  animation: marchas-flicker 0.9s ease-in-out infinite alternate;
+}
+.marchas__item.is-current .marchas__name { color: #fff; }
+.marchas__item.is-external .marchas__name { color: var(--m-muted); }
+
+.marchas__credit { margin: 1.5rem 0 0; font-size: 0.8rem; line-height: 1.6; color: var(--m-muted); max-width: 75ch; }
+.marchas__credit a { color: var(--m-gold); }
+
+/* ----- Vela SVG ---------------------------------------------------------- */
+.vela { display: block; overflow: visible; }
+.vela--lg { width: clamp(120px, 18vw, 180px); height: auto; filter: drop-shadow(0 20px 30px #0008); }
+.vela--sm { width: 22px; height: auto; }
+.vela__halo,
+.vela__llama { opacity: 0; transition: opacity 0.5s ease; }
+.vela.is-lit .vela__halo { opacity: 1; animation: marchas-halo 2.6s ease-in-out infinite; }
+.vela.is-lit .vela__llama { opacity: 1; animation: marchas-flame 0.18s ease-in-out infinite alternate; }
+.vela__humo { opacity: 0; stroke-dasharray: 80; stroke-dashoffset: 80; }
+.vela.has-smoke .vela__humo { animation: marchas-smoke 2.8s ease-out forwards; }
+
+@keyframes marchas-flame {
+  from { transform: scale(1, 1) rotate(-1.5deg); }
+  to { transform: scale(0.94, 1.06) rotate(1.5deg); }
+}
+@keyframes marchas-halo {
+  0%, 100% { opacity: 0.85; }
+  50% { opacity: 1; }
+}
+@keyframes marchas-smoke {
+  0% { opacity: 0; stroke-dashoffset: 80; }
+  20% { opacity: 0.7; }
+  100% { opacity: 0; stroke-dashoffset: 0; transform: translateY(-10px); }
+}
+@keyframes marchas-flicker {
+  from { transform: scale(1) rotate(-3deg); opacity: 0.9; }
+  to { transform: scale(1.1, 1.15) rotate(3deg); opacity: 1; }
+}
+@keyframes marchas-pulse {
+  50% { opacity: 0.45; }
+}
+
+/* ----- Mini reproductor global ------------------------------------------ */
+.mini-player {
+  position: fixed;
+  left: max(1rem, env(safe-area-inset-left));
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 60;
+  width: min(420px, calc(100vw - 2rem));
+  pointer-events: none;
+}
+.mini-player.is-visible,
+.mini-player.is-blocked { pointer-events: auto; }
+.mini-player__bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: 26px 1fr auto auto auto;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 0.6rem 0.6rem 0.9rem;
+  border: 1px solid oklch(78% 0.12 80 / 0.4);
+  border-radius: 16px;
+  background: oklch(18% 0.022 50 / 0.94);
+  backdrop-filter: blur(10px);
+  color: oklch(95% 0.02 84);
+  box-shadow: 0 18px 40px -12px #000a, 0 0 30px -10px oklch(75% 0.15 70 / 0.5);
+  overflow: hidden;
+  animation: mini-in 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mini-player__vela { display: grid; place-items: center; }
+.mini-player__info { min-width: 0; }
+.mini-player__title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mini-player__time { margin: 0.1rem 0 0; font-size: 0.72rem; color: oklch(80% 0.025 75); font-variant-numeric: tabular-nums; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-player__time a { color: oklch(78% 0.12 80); }
+.mini-player__btn {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+.mini-player__btn svg { width: 18px; height: 18px; fill: currentColor; }
+.mini-player__btn:hover { background: oklch(80% 0.05 80 / 0.1); }
+.mini-player__btn:focus-visible { outline: 2px solid oklch(78% 0.12 80); outline-offset: 1px; }
+.mini-player__btn--main { background: oklch(68% 0.142 72); color: oklch(21% 0.03 55); }
+.mini-player__btn--main:hover { background: oklch(74% 0.14 75); }
+.mini-player__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, oklch(68% 0.142 72), oklch(85% 0.12 80));
+  transform-origin: left;
+  transition: transform 0.9s linear;
+}
+.mini-player__notice {
+  margin: 0.5rem 0 0;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: oklch(18% 0.022 50 / 0.94);
+  color: #ffd9a0;
+  font-size: 0.8rem;
+}
+
+/* Con la sección de marchas a la vista, la barra se esconde. */
+.mini-player.is-docked .mini-player__bar { display: none; }
+
+/* El iframe de SoundCloud queda fuera de la vista; solo aparece si el
+   navegador exige tocarlo para permitir el audio (p. ej. iOS). */
+.mini-player__host { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.mini-player.is-blocked .mini-player__host { position: static; width: 100%; height: auto; clip-path: none; margin-top: 0.5rem; border-radius: 10px; }
+.marchas-iframe { display: block; width: 100%; height: 120px; border: 0; }
+
+@keyframes mini-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ----- Responsive -------------------------------------------------------- */
+@media (max-width: 680px) {
+  .marchas__stage { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .marchas__now { width: 100%; }
+  .marchas__controls { justify-content: center; }
+  .marchas__sc { margin-left: 0; width: 100%; text-align: center; }
+  .vela--lg { width: 120px; }
+  .marchas__item > button,
+  .marchas__item > a { grid-template-columns: 2rem 10px 1fr auto; }
+  .marchas__year { display: none; }
+}
+
+/* ----- Movimiento reducido ---------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .vela.is-lit .vela__halo,
+  .vela.is-lit .vela__llama,
+  .marchas__item.is-current .marchas__flame,
+  .marchas__dot.is-on,
+  .mini-player__bar { animation: none; }
+  .vela.has-smoke .vela__humo { animation: none; opacity: 0; }
+  .mini-player__line { transition: none; }
+}

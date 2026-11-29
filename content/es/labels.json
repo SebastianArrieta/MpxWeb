@@ -1167,5 +1167,35 @@
       }
     ],
     "cta": "Ver el mapa de la ciudad"
+  },
+  "marchas": {
+    "eyebrow": "Sonido de la procesión",
+    "title": "Escucha las marchas",
+    "intro": "Las bandas de Mompox acompañan cada paso con marchas fúnebres que se tocan desde hace generaciones. Enciende la vela: se consume mientras suena la marcha, y la música te sigue aunque cambies de página.",
+    "tabs": {
+      "marcha": "Marchas de Semana Santa",
+      "musica": "Música momposina"
+    },
+    "toque": "toque",
+    "enVivo": "Sonando",
+    "pausado": "En pausa",
+    "listo": "Elige una marcha",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "seek": "Posición en la pista",
+    "close": "Cerrar reproductor",
+    "encender": "Enciende la vela para escuchar",
+    "soloSoundcloud": "Solo en SoundCloud",
+    "abrirSoundcloud": "Escuchar en SoundCloud",
+    "irAMarchas": "Ver todas las marchas",
+    "cargando": "Cargando…",
+    "bloqueado": "Tu navegador pidió confirmar el audio: toca ▶ en el reproductor de SoundCloud.",
+    "error": "No se pudo reproducir esta pista. Prueba otra o escúchala en SoundCloud.",
+    "credito": "Grabaciones publicadas en SoundCloud por {cuentas}. Los derechos pertenecen a sus autores e intérpretes.",
+    "privacidad": "El audio se carga desde SoundCloud solo cuando presionas reproducir.",
+    "repertorio": "Repertorio",
+    "pistas": "pistas"
   }
 }

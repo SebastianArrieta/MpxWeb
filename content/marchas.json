@@ -1,0 +1,57 @@
+{
+  "meta": {
+    "note": "Marchas y música de Mompox publicadas en SoundCloud por las cuentas MARCHASMOMPOX y Mompoxmusica. Los títulos se normalizaron (tildes, mayúsculas); la URL apunta a la pista original. \"embebible\": false = el autor no permite reproducirla fuera de SoundCloud (se muestra solo un enlace). Duración en segundos. Revisado en noviembre de 2026.",
+    "cuentas": {
+      "marchasmompox": {
+        "nombre": "MARCHASMOMPOX",
+        "url": "https://soundcloud.com/marchasmompox"
+      },
+      "mompoxmusica": {
+        "nombre": "Mompoxmusica",
+        "url": "https://soundcloud.com/mompoxmusica"
+      }
+    }
+  },
+  "tracks": [
+    { "id": "jesus-en-la-loza", "titulo": "Jesús en la loza", "anio": null, "duracion": 847, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/jesus-en-la-loza" },
+    { "id": "lagrimas-de-la-virgen", "titulo": "Lágrimas de la Virgen", "anio": null, "duracion": 909, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/lagrimas-de-la-virgen" },
+    { "id": "el-hombre-hipocrita", "titulo": "El hombre hipócrita", "anio": null, "duracion": 811, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/el-hombre-hipocrita" },
+    { "id": "colombia-muerta", "titulo": "Colombia muerta", "anio": null, "duracion": 768, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/colombia-muerta" },
+    { "id": "caida-al-infierno", "titulo": "Caída al infierno", "anio": null, "duracion": 741, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/caida-al-infierno" },
+    { "id": "heroes-y-martires", "titulo": "Héroes y mártires", "anio": null, "duracion": 647, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/heroes-y-martires" },
+    { "id": "flores-del-campo", "titulo": "Flores del campo", "anio": null, "duracion": 622, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/flores-del-campo" },
+    { "id": "mompox-gime", "titulo": "Mompox gime", "anio": null, "duracion": 602, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/mompox-gime" },
+    { "id": "memorias-al-general-uribe", "titulo": "Memorias al General Uribe Uribe", "anio": null, "duracion": 1073, "embebible": false, "tipo": "marcha", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/memorias-al-general-uribe" },
+    { "id": "imperio-de-herodes-2019", "titulo": "Imperio de Herodes", "anio": 2019, "duracion": 669, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/imperio-de-herodes-2019" },
+    { "id": "colombia-muerta-2019", "titulo": "Colombia muerta", "anio": 2019, "duracion": 889, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/colombia-muerta-2019" },
+    { "id": "religiosa-2019", "titulo": "Religiosa", "anio": 2019, "duracion": 404, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/religiosa-2019" },
+    { "id": "unas-2019", "titulo": "Unas", "anio": 2019, "duracion": 967, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/unas-2019" },
+    { "id": "la-trompeta-2019", "titulo": "La trompeta", "anio": 2019, "duracion": 547, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/la-trompeta-2019" },
+    { "id": "san-miguel-2019", "titulo": "San Miguel", "anio": 2019, "duracion": 667, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/san-miguel-2019" },
+    { "id": "progreso-musical-2019", "titulo": "Progreso musical", "anio": 2019, "duracion": 506, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/progreso-musical-2019" },
+    { "id": "caida-al-infierno-2019", "titulo": "Caída al infierno", "anio": 2019, "duracion": 820, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/caida-al-infierno-2019" },
+    { "id": "agonias-de-un-pueblo-2019", "titulo": "Agonías de un pueblo", "anio": 2019, "duracion": 846, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/agonias-de-un-pueblo-2019" },
+    { "id": "un-vacio-insondable-marcha-2018", "titulo": "Un vacío insondable", "anio": 2018, "duracion": 420, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/un-vacio-insondable-marcha-2018" },
+    { "id": "colombia-vuelve-a-la-vida-marcha-2018", "titulo": "Colombia vuelve a la vida", "anio": 2018, "duracion": 449, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/colombia-vuelve-a-la-vida-marcha-2018" },
+    { "id": "sentimiento-momposino", "titulo": "Sentimiento momposino", "anio": null, "duracion": 278, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/sentimiento-momposino" },
+    { "id": "2-de-febrero", "titulo": "2 de febrero", "anio": null, "duracion": 467, "embebible": true, "tipo": "marcha", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/2-de-febrero" },
+    { "id": "trompeta-y-campana", "titulo": "Trompeta y campana", "anio": null, "duracion": 20, "embebible": true, "tipo": "toque", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/trompeta-y-campana" },
+    { "id": "reloj-sta-barbara", "titulo": "Reloj de Santa Bárbara", "anio": null, "duracion": 24, "embebible": true, "tipo": "toque", "nota": null, "cuenta": "marchasmompox", "url": "https://soundcloud.com/marchasmompox/reloj-sta-barbara" },
+    { "id": "1-amor-de-madre", "titulo": "Amor de madre", "anio": null, "duracion": 186, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/1-amor-de-madre" },
+    { "id": "2-requiem", "titulo": "Réquiem", "anio": null, "duracion": 184, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/2-requiem" },
+    { "id": "3-estrellita-del-sur", "titulo": "Estrellita del sur", "anio": null, "duracion": 170, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/3-estrellita-del-sur" },
+    { "id": "4-ay-no-me-olvides", "titulo": "Ay, no me olvides", "anio": null, "duracion": 217, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/4-ay-no-me-olvides" },
+    { "id": "5-la-maya", "titulo": "La maya", "anio": null, "duracion": 152, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/5-la-maya" },
+    { "id": "6-a-una-voz", "titulo": "A una voz", "anio": null, "duracion": 193, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/6-a-una-voz" },
+    { "id": "7-el-guataquero", "titulo": "El guataquero", "anio": null, "duracion": 155, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/7-el-guataquero" },
+    { "id": "8-valerosa-one-step", "titulo": "Valerosa", "anio": null, "duracion": 258, "embebible": true, "tipo": "musica", "nota": "one step", "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/8-valerosa-one-step" },
+    { "id": "9-llanto-de-meche-pasillo", "titulo": "Llanto de Meche", "anio": null, "duracion": 298, "embebible": true, "tipo": "musica", "nota": "pasillo · Julio Rojas", "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/9-llanto-de-meche-pasillo" },
+    { "id": "10-las-campanillitas", "titulo": "Las campanillitas", "anio": null, "duracion": 160, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/10-las-campanillitas" },
+    { "id": "11-bodas-de-oro-pasillo", "titulo": "Bodas de oro", "anio": null, "duracion": 240, "embebible": true, "tipo": "musica", "nota": "pasillo", "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/11-bodas-de-oro-pasillo" },
+    { "id": "12-peninos", "titulo": "Peninos", "anio": null, "duracion": 150, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/12-peninos" },
+    { "id": "13-maya-en-octava", "titulo": "Maya en octava", "anio": null, "duracion": 152, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/13-maya-en-octava" },
+    { "id": "14-cancion-del-boga-ausente", "titulo": "Canción del boga ausente", "anio": null, "duracion": 234, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/14-cancion-del-boga-ausente" },
+    { "id": "15-himno-de-mompox-voz", "titulo": "Himno de Mompox", "anio": null, "duracion": 222, "embebible": true, "tipo": "musica", "nota": "voz", "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/15-himno-de-mompox-voz" },
+    { "id": "16-himno-colegio-pinillos", "titulo": "Himno del Colegio Pinillos", "anio": null, "duracion": 140, "embebible": true, "tipo": "musica", "nota": null, "cuenta": "mompoxmusica", "url": "https://soundcloud.com/mompoxmusica/16-himno-colegio-pinillos" }
+  ]
+}

@@ -13,6 +13,7 @@ import './styles/pages-polish.css'
 import './styles/historia-rio.css'
 import './styles/festijazz.css'
 import './styles/semana-santa.css'
+import './styles/marchas.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

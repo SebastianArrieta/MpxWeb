@@ -1167,5 +1167,35 @@
       }
     ],
     "cta": "See the town map"
+  },
+  "marchas": {
+    "eyebrow": "Sound of the procession",
+    "title": "Listen to the marches",
+    "intro": "Mompox's bands accompany every float with funeral marches played for generations. Light the candle: it burns down as the march plays, and the music follows you even when you change pages.",
+    "tabs": {
+      "marcha": "Holy Week marches",
+      "musica": "Music of Mompox"
+    },
+    "toque": "call",
+    "enVivo": "Playing",
+    "pausado": "Paused",
+    "listo": "Choose a march",
+    "play": "Play",
+    "pause": "Pause",
+    "prev": "Previous",
+    "next": "Next",
+    "seek": "Track position",
+    "close": "Close player",
+    "encender": "Light the candle to listen",
+    "soloSoundcloud": "SoundCloud only",
+    "abrirSoundcloud": "Listen on SoundCloud",
+    "irAMarchas": "See all marches",
+    "cargando": "Loading…",
+    "bloqueado": "Your browser wants to confirm audio: tap ▶ in the SoundCloud player.",
+    "error": "This track couldn't be played. Try another or listen on SoundCloud.",
+    "credito": "Recordings published on SoundCloud by {cuentas}. Rights belong to their authors and performers.",
+    "privacidad": "Audio loads from SoundCloud only when you press play.",
+    "repertorio": "Repertoire",
+    "pistas": "tracks"
   }
 }
