@@ -9,6 +9,7 @@ import {
 } from 'react'
 import { Link } from './LocaleLink'
 import { useApp } from '../context/AppContext'
+import MarchasPlayer from './MarchasPlayer'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 
@@ -464,6 +465,8 @@ export default function SemanaSantaExperience() {
           </p>
         </Reveal>
       </section>
+
+      <MarchasPlayer />
 
       {afiches && afiches.items.length > 0 && (
         <section className="ss-afiches" aria-labelledby="ss-afiches-title">
