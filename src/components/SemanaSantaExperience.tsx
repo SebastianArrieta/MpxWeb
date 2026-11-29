@@ -597,7 +597,7 @@ export default function SemanaSantaExperience() {
             </ul>
 
             <div className="ss-note__cta">
-              <Link to="/contacto" className="btn btn--primary">
+              <Link to="/guia-practica#fechas" className="btn btn--primary">
                 {event.consulta} <span aria-hidden="true">→</span>
               </Link>
             </div>

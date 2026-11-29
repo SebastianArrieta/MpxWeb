@@ -772,7 +772,9 @@
   position: relative;
   width: 100vw;
   margin-inline: calc(50% - 50vw);
-  padding: clamp(4.25rem, 7.5vw, 6.25rem) 0 clamp(3.5rem, 6.5vw, 5.25rem);
+  /* El padding superior deja libre la franja de la guirnalda (max 118px)
+     para que no tape el eyebrow "Origen". */
+  padding: calc(118px + clamp(1.25rem, 3vw, 2.25rem)) 0 clamp(3.5rem, 6.5vw, 5.25rem);
   overflow: hidden;
   color: var(--jazz-cream);
   background:
@@ -1184,7 +1186,7 @@ img.jazz-program__garland,
   }
 
   .jazz-program {
-    padding: 3.5rem 0 3rem;
+    padding: calc(118px + 1.25rem) 0 3rem;
   }
 
   .jazz-stage-card {
