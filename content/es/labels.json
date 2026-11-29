@@ -262,7 +262,147 @@
         "label": "Historia",
         "hint": "La memoria del terruño en años"
       }
-    ]
+    ],
+    "portada": {
+      "proximo": {
+        "antes": "Faltan {n} días para la {evento}",
+        "manana": "Mañana empieza la {evento}",
+        "durante": "Hoy es {evento} en Mompox"
+      },
+      "eventos": [
+        {
+          "nombre": "Semana Santa",
+          "inicio": "2027-03-18",
+          "fin": "2027-03-28",
+          "fechas": "18 – 28 de marzo de 2027",
+          "to": "/semana-santa"
+        }
+      ],
+      "manifiestoEyebrow": "Santa Cruz de Mompox",
+      "capitulosTitle": "Mompox en cinco capítulos",
+      "capitulos": [
+        {
+          "id": "rio",
+          "eyebrow": "El río",
+          "title": "Una ciudad que mira al agua",
+          "text": "Mompox creció a orillas del brazo de Mompós del río Magdalena, por donde subía y bajaba el comercio de la Colonia. Hoy el río marca el ritmo: canoas al amanecer, ciénagas llenas de aves y atardeceres desde la Albarrada.",
+          "image": "media/images/rio-magdalena.jpg",
+          "alt": "Canoa en el río Magdalena al atardecer",
+          "links": [
+            {
+              "to": "/que-ver",
+              "label": "Qué ver"
+            },
+            {
+              "to": "/itinerarios",
+              "label": "Rutas por el río"
+            }
+          ]
+        },
+        {
+          "id": "calle",
+          "eyebrow": "La calle",
+          "title": "Cal, rejas y mecedoras",
+          "text": "Casonas encaladas, ventanas con rejas de hierro forjado y portones de madera. Al caer la tarde las mecedoras salen a la puerta y la calle se vuelve sala de visitas.",
+          "image": "media/images/mompox-casas-coloniales.jpg",
+          "alt": "Calle de casas blancas coloniales en Mompox",
+          "links": [
+            {
+              "to": "/galeria",
+              "label": "Ver la galería"
+            },
+            {
+              "to": "/mapa",
+              "label": "Abrir el mapa"
+            }
+          ]
+        },
+        {
+          "id": "fe",
+          "eyebrow": "La fe",
+          "title": "Once días de procesiones",
+          "text": "Una de las Semanas Santas más antiguas de América. Los cargueros llevan los pasos con su vaivén al compás de las bandas, y el pueblo entero sale a la calle.",
+          "image": "media/images/semana-santa.jpg",
+          "alt": "Procesión de Semana Santa por una calle de Mompox de noche",
+          "links": [
+            {
+              "to": "/semana-santa",
+              "label": "Conocer la Semana Santa"
+            },
+            {
+              "to": "/semana-santa#marchas",
+              "label": "Escuchar las marchas"
+            }
+          ]
+        },
+        {
+          "id": "musica",
+          "eyebrow": "La música",
+          "title": "Jazz frente a los templos",
+          "text": "Cada año, casi siempre en septiembre, el Festival de Jazz convierte la ciudad colonial en escenario abierto: jazz, música del Caribe y sonidos del río bajo las estrellas.",
+          "image": "media/images/jazz.jpg",
+          "alt": "Músicos de jazz en tarima frente a una iglesia colonial",
+          "links": [
+            {
+              "to": "/festival-jazz",
+              "label": "Ver el Festival de Jazz"
+            }
+          ]
+        },
+        {
+          "id": "oficio",
+          "eyebrow": "El oficio",
+          "title": "Hilos de oro y plata",
+          "text": "La filigrana momposina se teje a mano, hilo a hilo, en talleres familiares que se heredan de generación en generación. Entra a uno y mira nacer una joya.",
+          "image": "media/images/filigrana.jpg",
+          "alt": "Manos de un orfebre trabajando un arete de filigrana",
+          "links": [
+            {
+              "to": "/tours",
+              "label": "Tours con guías locales"
+            }
+          ]
+        }
+      ],
+      "planeaEyebrow": "Antes de llegar",
+      "planeaTitle": "Planea tu viaje",
+      "planea": [
+        {
+          "to": "/mapa",
+          "label": "El mapa de la ciudad",
+          "hint": "Iglesias, museos, miradores y la Albarrada, cada uno en su sitio.",
+          "image": "media/images/mompox-santa-barbara.jpg"
+        },
+        {
+          "to": "/itinerarios",
+          "label": "Itinerarios",
+          "hint": "Rutas de 1 día, 2 días y fin de semana.",
+          "image": "media/images/mompox-albarrada.jpg"
+        },
+        {
+          "to": "/como-llegar",
+          "label": "Cómo llegar",
+          "hint": "Buses, vuelos y carretera hasta el río."
+        },
+        {
+          "to": "/guia-practica",
+          "label": "Guía práctica",
+          "hint": "Clima, efectivo, comida y fechas."
+        },
+        {
+          "to": "/galeria",
+          "label": "Galería",
+          "hint": "La arquitectura, el río y las fiestas.",
+          "image": "media/images/mompox-calles.jpg"
+        },
+        {
+          "to": "/que-ver",
+          "label": "Qué ver",
+          "hint": "Templos, cementerio, talleres y río."
+        }
+      ],
+      "cierreLead": "Se recorre despacio, a pie, con la tarde cayendo sobre el río."
+    }
   },
   "eventos": {
     "title": "Eventos",

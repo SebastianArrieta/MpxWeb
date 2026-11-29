@@ -262,7 +262,147 @@
         "label": "History",
         "hint": "The homeland's memory, year by year"
       }
-    ]
+    ],
+    "portada": {
+      "proximo": {
+        "antes": "{n} days until {evento}",
+        "manana": "{evento} starts tomorrow",
+        "durante": "It's {evento} in Mompox"
+      },
+      "eventos": [
+        {
+          "nombre": "Holy Week",
+          "inicio": "2027-03-18",
+          "fin": "2027-03-28",
+          "fechas": "March 18 – 28, 2027",
+          "to": "/semana-santa"
+        }
+      ],
+      "manifiestoEyebrow": "Santa Cruz de Mompox",
+      "capitulosTitle": "Mompox in five chapters",
+      "capitulos": [
+        {
+          "id": "rio",
+          "eyebrow": "The river",
+          "title": "A town that faces the water",
+          "text": "Mompox grew on the banks of the Mompós branch of the Magdalena River, the route for colonial trade up and down the country. The river still sets the pace: canoes at dawn, marshes full of birds and sunsets from the Albarrada.",
+          "image": "media/images/rio-magdalena.jpg",
+          "alt": "Canoe on the Magdalena River at sunset",
+          "links": [
+            {
+              "to": "/que-ver",
+              "label": "What to see"
+            },
+            {
+              "to": "/itinerarios",
+              "label": "River routes"
+            }
+          ]
+        },
+        {
+          "id": "calle",
+          "eyebrow": "The street",
+          "title": "Whitewash, ironwork and rocking chairs",
+          "text": "Whitewashed mansions, windows with wrought-iron grilles and heavy wooden doors. As the afternoon fades, rocking chairs come out to the doorstep and the street becomes a living room.",
+          "image": "media/images/mompox-casas-coloniales.jpg",
+          "alt": "Street of white colonial houses in Mompox",
+          "links": [
+            {
+              "to": "/galeria",
+              "label": "See the gallery"
+            },
+            {
+              "to": "/mapa",
+              "label": "Open the map"
+            }
+          ]
+        },
+        {
+          "id": "fe",
+          "eyebrow": "The faith",
+          "title": "Eleven days of processions",
+          "text": "One of the oldest Holy Weeks in the Americas. The bearers carry the floats, swaying to the rhythm of the bands, and the whole town takes to the streets.",
+          "image": "media/images/semana-santa.jpg",
+          "alt": "Holy Week procession on a Mompox street at night",
+          "links": [
+            {
+              "to": "/semana-santa",
+              "label": "Discover Holy Week"
+            },
+            {
+              "to": "/semana-santa#marchas",
+              "label": "Listen to the marches"
+            }
+          ]
+        },
+        {
+          "id": "musica",
+          "eyebrow": "The music",
+          "title": "Jazz in front of the churches",
+          "text": "Every year, usually in September, the Jazz Festival turns the colonial town into an open-air stage: jazz, Caribbean music and the sounds of the river under the stars.",
+          "image": "media/images/jazz.jpg",
+          "alt": "Jazz musicians on stage in front of a colonial church",
+          "links": [
+            {
+              "to": "/festival-jazz",
+              "label": "See the Jazz Festival"
+            }
+          ]
+        },
+        {
+          "id": "oficio",
+          "eyebrow": "The craft",
+          "title": "Threads of gold and silver",
+          "text": "Mompox filigree is woven by hand, thread by thread, in family workshops passed down through generations. Step into one and watch a jewel being born.",
+          "image": "media/images/filigrana.jpg",
+          "alt": "A goldsmith's hands working a filigree earring",
+          "links": [
+            {
+              "to": "/tours",
+              "label": "Tours with local guides"
+            }
+          ]
+        }
+      ],
+      "planeaEyebrow": "Before you go",
+      "planeaTitle": "Plan your trip",
+      "planea": [
+        {
+          "to": "/mapa",
+          "label": "The town map",
+          "hint": "Churches, museums, viewpoints and the Albarrada, each in its place.",
+          "image": "media/images/mompox-santa-barbara.jpg"
+        },
+        {
+          "to": "/itinerarios",
+          "label": "Itineraries",
+          "hint": "1-day, 2-day and weekend routes.",
+          "image": "media/images/mompox-albarrada.jpg"
+        },
+        {
+          "to": "/como-llegar",
+          "label": "Getting here",
+          "hint": "Buses, flights and roads to the river."
+        },
+        {
+          "to": "/guia-practica",
+          "label": "Practical guide",
+          "hint": "Weather, cash, food and dates."
+        },
+        {
+          "to": "/galeria",
+          "label": "Gallery",
+          "hint": "Architecture, the river and the festivities.",
+          "image": "media/images/mompox-calles.jpg"
+        },
+        {
+          "to": "/que-ver",
+          "label": "What to see",
+          "hint": "Churches, cemetery, workshops and river."
+        }
+      ],
+      "cierreLead": "Best explored slowly, on foot, as the afternoon settles over the river."
+    }
   },
   "eventos": {
     "title": "Events",

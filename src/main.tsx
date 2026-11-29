@@ -14,6 +14,7 @@ import './styles/historia-rio.css'
 import './styles/festijazz.css'
 import './styles/semana-santa.css'
 import './styles/marchas.css'
+import './styles/portada.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
