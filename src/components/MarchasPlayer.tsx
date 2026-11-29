@@ -2,6 +2,7 @@ import { useMemo, useState, type CSSProperties } from 'react'
 import { useApp } from '../context/AppContext'
 import { CUENTAS, TRACKS, formatTime, useMarchas, type Track } from '../context/MarchasContext'
 import Vela from './Vela'
+import ProcesionSombra from './ProcesionSombra'
 
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV']
 
@@ -108,6 +109,11 @@ export default function MarchasPlayer() {
             {status === 'error' ? <p className="marchas__notice">{l.error}</p> : null}
           </div>
         </div>
+
+        <ProcesionSombra
+          state={playing ? 'playing' : track ? 'paused' : 'idle'}
+          label={l.sombra}
+        />
 
         <div className="marchas__list-wrap">
           <div className="marchas__tabs" role="tablist" aria-label={l.repertorio}>
