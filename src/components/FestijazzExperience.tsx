@@ -774,7 +774,7 @@ export default function FestijazzExperience() {
                   <li key={tip}>{tip}</li>
                 ))}
               </ul>
-              <Link to="/contacto" className="btn btn--primary">
+              <Link to="/guia-practica#fechas" className="btn btn--primary">
                 {event.consulta} <span aria-hidden="true">→</span>
               </Link>
             </div>

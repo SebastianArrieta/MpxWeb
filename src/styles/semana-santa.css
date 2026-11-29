@@ -672,7 +672,9 @@
 }
 
 .ss-afiche--tone-ochre .ss-afiche__tag {
-  color: var(--primary-text);
+  /* Sobre el fondo ocre claro, --primary-text queda en 4.46:1; un tono más
+     oscuro asegura AA (>= 4.5:1). */
+  color: oklch(46% 0.11 66);
 }
 
 .ss-afiche--tone-ink .ss-afiche__sheet {
