@@ -740,3 +740,120 @@
     transform: none;
   }
 }
+
+
+/* ---------- Rotating Hero Slideshow (6 real Mompox photographs) ---------- */
+.hero--cinematic {
+  height: 92vh;
+  height: 92svh;
+  min-height: 600px;
+  max-height: 980px;
+}
+
+.hero--cinematic .hero__backdrop {
+  top: 0;
+  bottom: 0;
+  animation: none;
+}
+
+.hero__backdrop .hero__slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: none;
+  transform: none;
+  transition: opacity 1.35s var(--ease);
+  will-change: opacity;
+  pointer-events: none;
+}
+
+.hero__backdrop .hero__slide.is-active {
+  opacity: 1;
+  z-index: 1;
+}
+
+.hero__slides-nav {
+  position: absolute;
+  right: clamp(1rem, calc((100vw - 72rem) / 2 + 1rem), 5rem);
+  bottom: 1.5rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(22, 16, 12, 0.36);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(242, 230, 210, 0.22);
+}
+
+.hero__slide-dot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 36px;
+  padding: 0 0.2rem;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero__slide-bar {
+  display: block;
+  width: 14px;
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(242, 230, 210, 0.46);
+  transition: width 0.35s var(--ease), background-color 0.35s var(--ease);
+}
+
+.hero__slide-dot:hover .hero__slide-bar {
+  background: rgba(255, 253, 250, 0.85);
+}
+
+.hero__slide-dot.is-active .hero__slide-bar {
+  width: 28px;
+  background: var(--primary);
+}
+
+.hero__slide-dot:focus-visible {
+  outline: 2px solid var(--palette-sand);
+  outline-offset: -2px;
+  border-radius: 999px;
+}
+
+@media (min-width: 960px) {
+  .hero__slides-nav {
+    right: clamp(3.5rem, calc((100vw - 72rem) / 2 + 3.75rem), 7.5rem);
+    bottom: 2.35rem;
+  }
+}
+
+@media (hover: none), (max-width: 639px) {
+  .hero__slides-nav {
+    left: 1rem;
+    right: auto;
+    bottom: 0.9rem;
+  }
+
+  .hero__slide-dot {
+    min-width: 32px;
+    min-height: 44px;
+  }
+
+  .hero--cinematic .hero__overlay {
+    margin-bottom: 4.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__backdrop .hero__slide {
+    transition: none;
+    animation: none !important;
+  }
+}

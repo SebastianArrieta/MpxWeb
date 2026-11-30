@@ -1,4 +1,4 @@
-import { useMemo, useRef } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from '../components/LocaleLink'
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import AudiencePrompt from '../components/AudiencePrompt'
@@ -7,7 +7,53 @@ import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Filigrana from '../components/Filigrana'
 
-const mompoxHero = 'media/images/hero-mompox.jpg'
+type HeroSlide = {
+  src: string
+  position: string
+  altEs: string
+  altEn: string
+}
+
+const HERO_SLIDES: HeroSlide[] = [
+  {
+    src: 'media/images/hero/hero-01-iglesia-atardecer.webp',
+    position: '50% 100%',
+    altEs: 'Iglesia colonial y farol encendido al atardecer en Santa Cruz de Mompox',
+    altEn: 'Colonial church and lit street lantern at sunset in Santa Cruz de Mompox',
+  },
+  {
+    src: 'media/images/hero/hero-02-inmaculada.webp',
+    position: '50% 58%',
+    altEs: 'Iglesia de la Inmaculada Concepción en el centro histórico de Mompox',
+    altEn: 'Church of the Immaculate Conception in the historic center of Mompox',
+  },
+  {
+    src: 'media/images/hero/hero-03-mercado-noche.webp',
+    position: '50% 96%',
+    altEs: 'Plaza y arquitectura colonial iluminada al anochecer en Mompox',
+    altEn: 'Illuminated colonial plaza and arches at dusk in Mompox',
+  },
+  {
+    src: 'media/images/hero/hero-04-santa-barbara-farol.webp',
+    position: '50% 44%',
+    altEs: 'Iglesia de Santa Bárbara y su torre octogonal tras un farol colonial',
+    altEn: 'Church of Santa Bárbara and its octagonal tower framed by a colonial lantern',
+  },
+  {
+    src: 'media/images/hero/hero-05-santa-barbara-cielo.webp',
+    position: '50% 0%',
+    altEs: 'Iglesia de Santa Bárbara bajo un cielo luminoso sobre Mompox',
+    altEn: 'Church of Santa Bárbara beneath towering clouds over Mompox',
+  },
+  {
+    src: 'media/images/hero/hero-06-albarrada-rio.webp',
+    position: '50% 44%',
+    altEs: 'Atardecer sobre el río Magdalena desde la albarrada de Mompox',
+    altEn: 'Sunset over the Magdalena River from the riverfront in Mompox',
+  },
+]
+
+const HERO_ROTATE_MS = 6500
 
 function WordReveal({ text, delay = 0 }: { text: string; delay?: number }) {
   const words = text.split(' ')
@@ -122,25 +168,58 @@ function CapituloBloque({ c, i }: { c: Capitulo; i: number }) {
 }
 
 export default function Home() {
-  const { labels } = useApp()
+  const { labels, lang } = useApp()
   const heroRef = useRef<HTMLElement | null>(null)
+  const reduceMotion = useReducedMotion()
   const { scrollYProgress } = useScroll({ target: heroRef, offset: ['start start', 'end start'] })
-  const imgY = useTransform(scrollYProgress, [0, 1], ['0%', '12%'])
   const overlayOpacity = useTransform(scrollYProgress, [0, 0.8], [1, 0.4])
+
+  const [activeSlide, setActiveSlide] = useState(0)
+  const [paused, setPaused] = useState(false)
+  const [loadedSlides, setLoadedSlides] = useState<number[]>([0, 1])
+
+  // Preload the next slide quietly before transition so crossfades never flash blank
+  useEffect(() => {
+    const nextIdx = (activeSlide + 1) % HERO_SLIDES.length
+    setLoadedSlides((prev) => {
+      if (prev.includes(activeSlide) && prev.includes(nextIdx)) return prev
+      return Array.from(new Set([...prev, activeSlide, nextIdx]))
+    })
+  }, [activeSlide])
+
+  useEffect(() => {
+    if (reduceMotion || paused) return
+    const timer = window.setInterval(() => {
+      if (document.visibilityState === 'visible') {
+        setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length)
+      }
+    }, HERO_ROTATE_MS)
+    return () => window.clearInterval(timer)
+  }, [reduceMotion, paused])
 
   const portada = labels.inicio.portada
 
   return (
     <div className="page home">
       <section className="hero hero--cinematic" ref={heroRef} style={{ position: 'relative' }}>
-        <motion.div className="hero__backdrop" style={{ y: imgY }}>
-          <img
-            src={mediaUrl(mompoxHero)}
-            alt={labels.site.fullName}
-            loading="eager"
-            decoding="async"
-          />
-        </motion.div>
+        <div className="hero__backdrop">
+          {HERO_SLIDES.map((slide, idx) => {
+            if (!loadedSlides.includes(idx)) return null
+            const isActive = idx === activeSlide
+            return (
+              <img
+                key={slide.src}
+                src={mediaUrl(slide.src)}
+                alt={isActive ? (lang === 'en' ? slide.altEn : slide.altEs) : ''}
+                aria-hidden={!isActive}
+                className={`hero__slide${isActive ? ' is-active' : ''}`}
+                style={{ objectPosition: slide.position }}
+                loading={idx === 0 ? 'eager' : 'lazy'}
+                decoding="async"
+              />
+            )
+          })}
+        </div>
         <div className="hero__shade" aria-hidden="true" />
         <motion.div className="hero__overlay" style={{ opacity: overlayOpacity }}>
           <motion.p
@@ -192,6 +271,28 @@ export default function Home() {
             <Proximo portada={portada} />
           </motion.div>
         </motion.div>
+        <div
+          className="hero__slides-nav"
+          role="group"
+          aria-label={lang === 'en' ? 'Hero photos' : 'Fotos de portada'}
+          onMouseEnter={() => setPaused(true)}
+          onMouseLeave={() => setPaused(false)}
+          onFocus={() => setPaused(true)}
+          onBlur={() => setPaused(false)}
+        >
+          {HERO_SLIDES.map((slide, idx) => (
+            <button
+              key={slide.src}
+              type="button"
+              className={`hero__slide-dot${idx === activeSlide ? ' is-active' : ''}`}
+              aria-label={lang === 'en' ? `Show photo ${idx + 1} of ${HERO_SLIDES.length}` : `Ver foto ${idx + 1} de ${HERO_SLIDES.length}`}
+              aria-pressed={idx === activeSlide}
+              onClick={() => setActiveSlide(idx)}
+            >
+              <span className="hero__slide-bar" aria-hidden="true" />
+            </button>
+          ))}
+        </div>
         <div className="hero__scroll-cue" aria-hidden="true">
           <span className="hero__scroll-dot" />
           <span className="hero__scroll-line" />
