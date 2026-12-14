@@ -8,8 +8,9 @@ Esta guía describe el sistema visual **tal como está implementado** en `src/st
 
 ## 1. Identidad
 
-- **Tono:** editorial, cálido, pausado. El sitio se siente como una guía impresa: tipografía con serifa para los títulos, fotos grandes de la ciudad y mucho aire.
+- **Tono:** editorial, cálido, pausado. El sitio se siente como una guía impresa: tipografía con serifa de aire clásico para los títulos, fotos grandes de la ciudad y mucho aire.
 - **Materiales de referencia:** la **cal** de las fachadas (fondo crema), el **ocre** de las casonas (acción principal), la **teja** de techos y ladrillo (acento), la **ceiba y el río** (verde profundo), el **barro** de la albarrada (texto secundario).
+- **Ícono:** el favicon es el blasón central del escudo de Mompox (cruz, palma y champán sobre el río), recortado para que se lea a 16 px. El escudo completo se usa como `apple-touch-icon` sobre fondo cal.
 - **Lo que no es:** ni un sitio de agencia de viajes con azules corporativos, ni un folleto saturado. Un solo color fuerte por pantalla.
 
 ## 2. Color
@@ -52,12 +53,12 @@ Los colores de categoría del mapa están en `src/pages/Mapa.tsx` (`categoryColo
 
 ## 3. Tipografía
 
-Se cargan desde Google Fonts en `index.html`.
+Alojadas en el propio sitio (`src/assets/fonts/`, declaradas en `src/styles/fonts.css`, subconjuntos latin y latin-ext). No se cargan desde Google Fonts.
 
 | Familia | Token | Pesos | Uso |
 |---|---|---|---|
-| **Bodoni Moda** (serifa de alto contraste) | `--font-serif` | 400, 500, 600 | `h1`–`h4`, logo, eslogan en itálica, títulos de tarjetas. Peso por defecto **500**. |
-| **Karla** (sans humanista) | `--font-sans` | 300–700 | Cuerpo, navegación, botones, formularios, etiquetas. |
+| **Cormorant Garamond** (garalda clásica) | `--font-serif` | 400–700 + itálica | `h1`–`h4`, logo, eslogan en itálica, títulos de tarjetas. Peso por defecto **500**. Lleva `size-adjust: 112%` en su `@font-face` para compensar su ojo medio pequeño: los tamaños de la escala no cambian. |
+| **Mulish** (sans humanista) | `--font-sans` | 300–700 + itálica | Cuerpo, navegación, botones, formularios, etiquetas. |
 
 Escala en uso:
 
@@ -69,8 +70,9 @@ Escala en uso:
 | Cuerpo | `1rem` (16px) | `line-height: 1.55`, máx. ~65 caracteres por línea. |
 | Eyebrow / etiqueta | `0.72–0.78rem` | MAYÚSCULAS, `letter-spacing: 0.14–0.25em`, peso 700. |
 
-- No uses Bodoni por debajo de ~18px: sus trazos finos se pierden.
-- El eslogan *"La tierra de Dios…"* siempre en Bodoni itálica.
+- No uses Cormorant por debajo de ~18px: sus trazos finos se pierden. Para textos chicos, Mulish.
+- El eslogan *"La tierra de Dios…"* siempre en Cormorant itálica.
+- Si una regla pide itálica, comprueba que el peso y el estilo estén declarados en `fonts.css`: el navegador inventa una itálica falsa si no lo están.
 
 ## 4. Forma, espacio y sombra
 
@@ -119,7 +121,7 @@ Escala en uso:
 
 **Sí**
 - Usar el ocre para **una** acción principal por pantalla.
-- Mantener los títulos en Bodoni 500 y el cuerpo en Karla.
+- Mantener los títulos en Cormorant Garamond 500 y el cuerpo en Mulish.
 - Escribir todo texto nuevo en `content/es` y `content/en` (nunca en el componente).
 
 **No**

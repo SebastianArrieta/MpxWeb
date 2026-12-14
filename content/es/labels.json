@@ -159,8 +159,8 @@
       "Red Turística de Pueblos Patrimonio",
       "Destino Turístico Sostenible — ICONTEC"
     ],
-    "introTitle": "Río, cal y memoria viva.",
-    "introLead": "Santa Cruz de Mompox se lee despacio: el casco UNESCO, las procesiones y el jazz sobre el malecón. Empieza por una ruta y deja que el pueblo ordene el resto.",
+    "introTitle": "«Si a Caracas debo la vida, a Mompox debo la gloria.»",
+    "introLead": "Así recordó Simón Bolívar a los momposinos que se sumaron a su Campaña Admirable de 1813. Hoy Santa Cruz de Mompox se lee despacio: el casco UNESCO, las procesiones y el jazz sobre el malecón. Empieza por una ruta y deja que el pueblo ordene el resto.",
     "eventsTitle": "Calendario vivo",
     "eventsLead": "Dos celebraciones marcan el año. Entra a cada una sin salir de la misma página.",
     "ctaEventos": "Ver eventos",
@@ -287,7 +287,7 @@
           "title": "Una ciudad que mira al agua",
           "text": "Mompox creció a orillas del brazo de Mompós del río Magdalena, por donde subía y bajaba el comercio de la Colonia. Hoy el río marca el ritmo: canoas al amanecer, ciénagas llenas de aves y atardeceres desde la Albarrada.",
           "image": "media/images/rio-magdalena.jpg",
-          "alt": "Canoa en el río Magdalena al atardecer",
+          "alt": "Atardecer dorado sobre el río Magdalena en Mompox, con la orilla arbolada reflejada en el agua",
           "links": [
             {
               "to": "/que-ver",
@@ -304,8 +304,8 @@
           "eyebrow": "La calle",
           "title": "Cal, rejas y mecedoras",
           "text": "Casonas encaladas, ventanas con rejas de hierro forjado y portones de madera. Al caer la tarde las mecedoras salen a la puerta y la calle se vuelve sala de visitas.",
-          "image": "media/images/mompox-casas-coloniales.jpg",
-          "alt": "Calle de casas blancas coloniales en Mompox",
+          "image": "media/images/calle-real-del-medio.jpg",
+          "alt": "Calle Real del Medio de Mompox: casas encaladas con portadas de color ocre, faroles de hierro y bicicletas al fondo",
           "links": [
             {
               "to": "/galeria",
@@ -322,8 +322,8 @@
           "eyebrow": "La fe",
           "title": "Once días de procesiones",
           "text": "Una de las Semanas Santas más antiguas de América. Los cargueros llevan los pasos con su vaivén al compás de las bandas, y el pueblo entero sale a la calle.",
-          "image": "media/images/semana-santa.jpg",
-          "alt": "Procesión de Semana Santa por una calle de Mompox de noche",
+          "image": "media/images/semana-santa/pasos/paso-robado.webp",
+          "alt": "El Paso Robao en procesión nocturna del Jueves de Dolores, entre faroles y nazarenos",
           "links": [
             {
               "to": "/semana-santa",
@@ -341,7 +341,7 @@
           "title": "Jazz frente a los templos",
           "text": "Cada año, casi siempre en septiembre, el Festival de Jazz convierte la ciudad colonial en escenario abierto: jazz, música del Caribe y sonidos del río bajo las estrellas.",
           "image": "media/images/jazz.jpg",
-          "alt": "Músicos de jazz en tarima frente a una iglesia colonial",
+          "alt": "Banda en el escenario del Festival de Jazz de Mompox, de noche",
           "links": [
             {
               "to": "/festival-jazz",
@@ -507,7 +507,7 @@
         "value": "UTC −5"
       }
     ],
-    "imagenesCredit": "Fotografías de Mompox — autores varios, vía Wikimedia Commons (dominio público y CC BY / BY-SA)."
+    "imagenesCredit": "Fotografías de Mompox — autores varios, vía Wikimedia Commons (dominio público y CC BY / BY-SA), entre ellas «Atardecer en el Río Magdalena - Mompox» de Edwinvar (CC BY-SA 4.0), «Festival De Jazz Mompox» de Micaribelider (CC BY-SA 4.0) y «Calle real 4» de cesar pineda (CC BY-SA 3.0)."
   },
   "semanaSanta": {
     "title": "Semana Santa",
@@ -565,8 +565,6 @@
     "programaIntro": "En Mompox la Semana Santa empieza antes que en el resto del país: arranca el Jueves de Dolores y se despide el Lunes de Pascua. Estos son los días y los pasos que salen en cada procesión:",
     "programaPasosLabel": "Pasos que salen",
     "programaDiasLabel": "Días de la Semana Santa",
-    "programaDiaDe": "Día {n} de {total}",
-    "programaPasoTag": "Paso",
     "programa": [
       {
         "dia": "Jueves de Dolores",
@@ -583,15 +581,19 @@
             "nombre": "El Palio",
             "descripcion": "Dosel de terciopelo morado bordado en oro, con la cruz de Jerusalén, que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Viernes de Dolores",
         "texto": "Santo Viacrucis y procesión del Encuentro.",
         "recorrido": "Atrio de la Inmaculada Concepción, al anochecer.",
-        "pasos": [],
-        "tono": "dolores"
+        "pasos": [
+          {
+            "id": "el-encuentro",
+            "nombre": "El Encuentro",
+            "descripcion": "Jesús, con la cruz a cuestas, se encuentra con su madre camino del Calvario. La Virgen, coronada de plata, lo mira de frente mientras un ángel acompaña la escena: es la cuarta estación del Viacrucis."
+          }
+        ]
       },
       {
         "dia": "Sábado de Dolores",
@@ -608,8 +610,7 @@
             "nombre": "Jesús Caído",
             "descripcion": "Jesús caído bajo el peso de la cruz, camino del Calvario, como recuerda la tradición del Viacrucis."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Domingo de Ramos",
@@ -621,8 +622,7 @@
             "nombre": "Jesús en el Burrito",
             "descripcion": "Jesús entra a Jerusalén montado en un burrito y el pueblo lo recibe con ramos. Abre la Semana Mayor con un tono de fiesta, antes de la Pasión."
           }
-        ],
-        "tono": "ramos"
+        ]
       },
       {
         "dia": "Lunes Santo",
@@ -634,8 +634,7 @@
             "nombre": "Nuestro Padre Jesús Nazareno",
             "descripcion": "Jesús cargando la cruz rumbo al Calvario. Los momposinos le dicen con cariño el «Pae Jesús» y es una de las imágenes más veneradas del pueblo."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Martes Santo",
@@ -652,15 +651,13 @@
             "nombre": "Nuestra Señora de las Angustias",
             "descripcion": "La Virgen en su angustia por la Pasión de su hijo. Acompaña al Ecce Homo en la procesión del Martes Santo."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Miércoles Santo",
         "texto": "No hay procesión: al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música para la serenata a los difuntos. En la noche, concurso de nazarenos corneteros, y en San Francisco se exhiben los pasos del Jueves Santo.",
         "recorrido": "",
-        "pasos": [],
-        "tono": "noche"
+        "pasos": []
       },
       {
         "dia": "Jueves Santo",
@@ -737,8 +734,7 @@
             "nombre": "La Dolorosa",
             "descripcion": "La Virgen María en su dolor de madre. Cierra la procesión del Jueves Santo."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Viernes Santo",
@@ -755,8 +751,7 @@
             "nombre": "Virgen de la Soledad",
             "descripcion": "La Virgen, sola tras la muerte de su hijo, sigue al Santo Sepulcro en el cortejo fúnebre."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Sábado Santo",
@@ -768,8 +763,7 @@
             "nombre": "Virgen de la Soledad",
             "descripcion": "María en su soledad. La procesión sale de madrugada y en silencio, mientras el pueblo acompaña su luto."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Domingo de Resurrección",
@@ -781,8 +775,7 @@
             "nombre": "Señor Resucitado",
             "descripcion": "Cristo vivo, vencedor de la muerte. Su salida cambia el luto por la alegría de la Pascua."
           }
-        ],
-        "tono": "gloria"
+        ]
       },
       {
         "dia": "Lunes de Pascua",
@@ -794,8 +787,7 @@
             "nombre": "Nuestro Padre Jesús Nazareno",
             "descripcion": "Después de acompañar toda la semana, el Nazareno vuelve a su altar. Su regreso cierra la Semana Santa momposina."
           }
-        ],
-        "tono": "gloria"
+        ]
       }
     ],
     "programaNota": "Horarios y recorridos cambian cada año: consulta la programación oficial de la Alcaldía antes de viajar.",

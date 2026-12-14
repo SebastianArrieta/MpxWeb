@@ -1,10 +1,11 @@
 {
   "paso-robado": "media/images/semana-santa/pasos/paso-robado.webp",
   "palio": "media/images/semana-santa/pasos/palio.webp",
+  "el-encuentro": "media/images/semana-santa/pasos/el-encuentro.webp",
   "lagrimas": "",
   "jesus-caido": "",
-  "burrito": "",
-  "nazareno": "",
+  "burrito": "media/images/semana-santa/pasos/burrito.webp",
+  "nazareno": "media/images/semana-santa/pasos/nazareno.webp",
   "ecce-homo": "",
   "angustias": "",
   "cena": "",

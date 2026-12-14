@@ -4,8 +4,6 @@ import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
 import pasosFotos from '../../content/pasos-fotos.json'
 
-type Tono = 'dolores' | 'ramos' | 'noche' | 'gloria'
-
 type Paso = {
   id: string
   nombre: string
@@ -16,18 +14,11 @@ type ProgramaDia = {
   dia: string
   texto: string
   recorrido: string
-  tono: Tono
   pasos: readonly Paso[]
 }
 
 /** Photo path per paso id, shared by every language. Empty string = no photo yet. */
 const PASO_FOTOS: Record<string, string> = pasosFotos
-
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'] as const
-
-function roman(i: number) {
-  return ROMAN[i] ?? String(i + 1)
-}
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
@@ -113,7 +104,7 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
         {rule}
       </div>
 
-      <div className={`sse-stage sse-stage--${dia.tono}`}>
+      <div className="sse-stage">
         <div className="sse-days">
           <div className="sse-days__strip" role="tablist" aria-label={event.programaDiasLabel}>
             {dias.map((d, i) => (
@@ -145,15 +136,13 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
             role="tabpanel"
             aria-labelledby={`sse-tab-${active}`}
             className="sse-panel"
-            initial={{ opacity: 0, y: reduce ? 0 : 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: reduce ? 0 : -8 }}
-            transition={{ duration: reduce ? 0.01 : 0.35, ease: EASE }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: reduce ? 0.01 : 0.25, ease: EASE }}
           >
             <div className="sse-intro">
-              <p className="sse-intro__eyebrow">
-                {event.programaDiaDe.replace('{n}', roman(active)).replace('{total}', roman(total - 1))}
-              </p>
+              <h3 className="sse-intro__title">{dia.dia}</h3>
               <p className="sse-intro__text">{dia.texto}</p>
               {dia.recorrido && (
                 <p className="sse-intro__route">
@@ -173,15 +162,10 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
 
             {dia.pasos.length > 0 && (
               <div className="sse-pasos">
-                <div className="sse-pasos__head">
-                  <p className="sse-pasos__label">
-                    {event.programaPasosLabel} <span aria-hidden="true">· {dia.pasos.length}</span>
-                  </p>
-                </div>
-
                 <ol
                   ref={railRef}
                   className="sse-rail"
+                  aria-label={event.programaPasosLabel}
                   onPointerDown={onRailPointerDown}
                   onPointerMove={onRailPointerMove}
                   onPointerUp={endRailDrag}
@@ -194,23 +178,29 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
                       <motion.li
                         key={paso.id}
                         className={`sse-card${foto ? '' : ' is-empty'}`}
-                        initial={reduce ? false : { opacity: 0, x: 24 }}
-                        animate={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.5, delay: reduce ? 0 : 0.1 + Math.min(n, 4) * 0.08, ease: EASE }}
+                        initial={reduce ? false : { opacity: 0, y: 12 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.5, delay: reduce ? 0 : 0.08 + Math.min(n, 4) * 0.06, ease: EASE }}
                       >
-                        {foto ? (
-                          <img className="sse-card__img" src={mediaUrl(foto)} alt={paso.nombre} loading="lazy" decoding="async" draggable={false} />
-                        ) : (
-                          <svg className="sse-card__candle" viewBox="0 0 24 48" aria-hidden="true">
-                            <path d="M12 3c2.6 3.4 3.2 6.2 0 9.5C8.8 9.2 9.4 6.4 12 3Z" fill="currentColor" />
-                            <rect x="8.5" y="15" width="7" height="30" rx="1.2" fill="none" stroke="currentColor" strokeWidth="1.3" />
-                          </svg>
-                        )}
-                        <div className="sse-card__copy">
-                          <span className="sse-card__tag">
-                            {String(n + 1).padStart(2, '0')} · {event.programaPasoTag}
-                          </span>
-                          <h3 className="sse-card__name">{paso.nombre}</h3>
+                        <div className="sse-card__media">
+                          {foto && (
+                            <img
+                              className="sse-card__img"
+                              src={mediaUrl(foto)}
+                              alt={paso.nombre}
+                              loading="lazy"
+                              decoding="async"
+                              draggable={false}
+                            />
+                          )}
+                        </div>
+                        <div className="sse-card__caption">
+                          {dia.pasos.length > 1 && (
+                            <span className="sse-card__num" aria-hidden="true">
+                              {String(n + 1).padStart(2, '0')}
+                            </span>
+                          )}
+                          <h4 className="sse-card__name">{paso.nombre}</h4>
                           <p className="sse-card__desc">{paso.descripcion}</p>
                         </div>
                       </motion.li>

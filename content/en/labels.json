@@ -159,8 +159,8 @@
       "Heritage Towns Network",
       "Sustainable Tourism Destination — ICONTEC"
     ],
-    "introTitle": "River, lime and living memory.",
-    "introLead": "Santa Cruz de Mompox is meant to be read slowly: the UNESCO center, the processions and jazz on the riverfront. Pick a route and let the town order the rest.",
+    "introTitle": "“If to Caracas I owe my life, to Mompox I owe my glory.”",
+    "introLead": "Simón Bolívar’s words for the people of Mompox who joined his Admirable Campaign of 1813. Today Santa Cruz de Mompox is meant to be read slowly: the UNESCO center, the processions and jazz on the riverfront. Pick a route and let the town order the rest.",
     "eventsTitle": "Living calendar",
     "eventsLead": "Two celebrations shape the year. Open each one without leaving the same page.",
     "ctaEventos": "See events",
@@ -287,7 +287,7 @@
           "title": "A town that faces the water",
           "text": "Mompox grew on the banks of the Mompós branch of the Magdalena River, the route for colonial trade up and down the country. The river still sets the pace: canoes at dawn, marshes full of birds and sunsets from the Albarrada.",
           "image": "media/images/rio-magdalena.jpg",
-          "alt": "Canoe on the Magdalena River at sunset",
+          "alt": "Golden sunset over the Magdalena River in Mompox, with the wooded bank reflected in the water",
           "links": [
             {
               "to": "/que-ver",
@@ -304,8 +304,8 @@
           "eyebrow": "The street",
           "title": "Whitewash, ironwork and rocking chairs",
           "text": "Whitewashed mansions, windows with wrought-iron grilles and heavy wooden doors. As the afternoon fades, rocking chairs come out to the doorstep and the street becomes a living room.",
-          "image": "media/images/mompox-casas-coloniales.jpg",
-          "alt": "Street of white colonial houses in Mompox",
+          "image": "media/images/calle-real-del-medio.jpg",
+          "alt": "Calle Real del Medio in Mompox: whitewashed houses with ochre doorways, iron lanterns and bicycles in the distance",
           "links": [
             {
               "to": "/galeria",
@@ -322,8 +322,8 @@
           "eyebrow": "The faith",
           "title": "Eleven days of processions",
           "text": "One of the oldest Holy Weeks in the Americas. The bearers carry the floats, swaying to the rhythm of the bands, and the whole town takes to the streets.",
-          "image": "media/images/semana-santa.jpg",
-          "alt": "Holy Week procession on a Mompox street at night",
+          "image": "media/images/semana-santa/pasos/paso-robado.webp",
+          "alt": "The Paso Robao in its night procession on Jueves de Dolores, among lanterns and Nazarenes",
           "links": [
             {
               "to": "/semana-santa",
@@ -341,7 +341,7 @@
           "title": "Jazz in front of the churches",
           "text": "Every year, usually in September, the Jazz Festival turns the colonial town into an open-air stage: jazz, Caribbean music and the sounds of the river under the stars.",
           "image": "media/images/jazz.jpg",
-          "alt": "Jazz musicians on stage in front of a colonial church",
+          "alt": "A band on stage at the Mompox Jazz Festival, at night",
           "links": [
             {
               "to": "/festival-jazz",
@@ -507,7 +507,7 @@
         "value": "UTC −5"
       }
     ],
-    "imagenesCredit": "Photos of Mompox — various authors, via Wikimedia Commons (public domain and CC BY / BY-SA)."
+    "imagenesCredit": "Photographs of Mompox — various authors, via Wikimedia Commons (public domain and CC BY / BY-SA), including “Atardecer en el Río Magdalena - Mompox” by Edwinvar (CC BY-SA 4.0), “Festival De Jazz Mompox” by Micaribelider (CC BY-SA 4.0) and “Calle real 4” by cesar pineda (CC BY-SA 3.0)."
   },
   "semanaSanta": {
     "title": "Holy Week",
@@ -565,8 +565,6 @@
     "programaIntro": "In Mompox, Holy Week starts earlier than in the rest of the country: it begins on Jueves de Dolores and ends on Easter Monday. These are the days and the pasos (processional floats) that go out in each procession:",
     "programaPasosLabel": "Floats (pasos)",
     "programaDiasLabel": "Days of Holy Week",
-    "programaDiaDe": "Day {n} of {total}",
-    "programaPasoTag": "Float",
     "programa": [
       {
         "dia": "Jueves de Dolores",
@@ -583,15 +581,19 @@
             "nombre": "The Canopy (Palio)",
             "descripcion": "A purple velvet canopy embroidered in gold with the Jerusalem cross, carried on poles by the Nazarenes. In processions it is a sign of honour and respect."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Viernes de Dolores",
         "texto": "Stations of the Cross and the Procession of the Encounter.",
         "recorrido": "Atrium of the Immaculate Conception, at nightfall.",
-        "pasos": [],
-        "tono": "dolores"
+        "pasos": [
+          {
+            "id": "el-encuentro",
+            "nombre": "The Encounter (El Encuentro)",
+            "descripcion": "Jesus, carrying the cross, meets his mother on the way to Calvary. The Virgin, crowned in silver, faces him while an angel keeps them company: it is the fourth Station of the Cross."
+          }
+        ]
       },
       {
         "dia": "Sábado de Dolores",
@@ -608,8 +610,7 @@
             "nombre": "The Fallen Jesus (Jesús Caído)",
             "descripcion": "Jesus fallen under the weight of the cross on the way to Calvary, as the Stations of the Cross recall."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Palm Sunday",
@@ -621,8 +622,7 @@
             "nombre": "Jesus on the Donkey (El Burrito)",
             "descripcion": "Jesus enters Jerusalem riding a donkey and the people greet him with palms. It opens Holy Week on a festive note, before the Passion."
           }
-        ],
-        "tono": "ramos"
+        ]
       },
       {
         "dia": "Holy Monday",
@@ -634,8 +634,7 @@
             "nombre": "Our Father Jesus of Nazareth",
             "descripcion": "Jesus carrying the cross towards Calvary. Locals fondly call him “Pae Jesús”, and he is one of the town’s most venerated images."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Holy Tuesday",
@@ -652,15 +651,13 @@
             "nombre": "Our Lady of Sorrows (Las Angustias)",
             "descripcion": "The Virgin in anguish over her son’s Passion. She goes with the Ecce Homo in the Holy Tuesday procession."
           }
-        ],
-        "tono": "dolores"
+        ]
       },
       {
         "dia": "Holy Wednesday",
         "texto": "No procession: at sunset, locals go to the cemetery in their best clothes, with flowers, candles and music, for the serenade to the dead. At night, the contest of bugler Nazarenes, while the Maundy Thursday floats are put on display in San Francisco.",
         "recorrido": "",
-        "pasos": [],
-        "tono": "noche"
+        "pasos": []
       },
       {
         "dia": "Maundy Thursday",
@@ -737,8 +734,7 @@
             "nombre": "Our Lady of Sorrows (La Dolorosa)",
             "descripcion": "The Virgin Mary in a mother’s grief. She closes the Maundy Thursday procession."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Good Friday",
@@ -755,8 +751,7 @@
             "nombre": "Our Lady of Solitude (La Soledad)",
             "descripcion": "The Virgin, alone after her son’s death, follows the Holy Sepulchre in the funeral procession."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Holy Saturday",
@@ -768,8 +763,7 @@
             "nombre": "Our Lady of Solitude (La Soledad)",
             "descripcion": "Mary in her solitude. The procession leaves before dawn, in silence, as the town keeps her company in mourning."
           }
-        ],
-        "tono": "noche"
+        ]
       },
       {
         "dia": "Easter Sunday",
@@ -781,8 +775,7 @@
             "nombre": "The Risen Lord",
             "descripcion": "The living Christ, victorious over death. His procession turns mourning into the joy of Easter."
           }
-        ],
-        "tono": "gloria"
+        ]
       },
       {
         "dia": "Easter Monday",
@@ -794,8 +787,7 @@
             "nombre": "Our Father Jesus of Nazareth",
             "descripcion": "After a whole week in procession, the Nazarene returns to his altar. His return closes Holy Week in Mompox."
           }
-        ],
-        "tono": "gloria"
+        ]
       }
     ],
     "programaNota": "Times and routes change every year: check the official programme from the town hall before you travel.",
