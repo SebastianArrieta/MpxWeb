@@ -1,4 +1,4 @@
-import { useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react'
+import { useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
@@ -35,7 +35,6 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
 
   const [active, setActive] = useState(0)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
-  const railRef = useRef<HTMLOListElement | null>(null)
 
   const total = dias.length
   const dia = dias[active]
@@ -44,6 +43,7 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
     const target = (next + total) % total
     if (target === active) return
     setActive(target)
+    setPasoIdx(0)
     const tab = tabRefs.current[target]
     if (!tab) return
     if (focus) tab.focus()
@@ -70,29 +70,39 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
     }
   }
 
-  // Mouse users get drag-to-scroll on the floats rail; touch and trackpads scroll natively.
-  const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null)
+  const [pasoIdx, setPasoIdx] = useState(0)
+  const thumbRefs = useRef<(HTMLButtonElement | null)[]>([])
 
-  const onRailPointerDown = (e: ReactPointerEvent<HTMLOListElement>) => {
-    if (e.pointerType !== 'mouse' || !railRef.current) return
-    drag.current = { x: e.clientX, left: railRef.current.scrollLeft, moved: false }
-  }
+  const pasos = dia.pasos
+  const paso = pasos[Math.min(pasoIdx, pasos.length - 1)]
+  const foto = paso ? PASO_FOTOS[paso.id] : ''
 
-  const onRailPointerMove = (e: ReactPointerEvent<HTMLOListElement>) => {
-    const rail = railRef.current
-    if (!drag.current || !rail) return
-    const dx = e.clientX - drag.current.x
-    if (!drag.current.moved && Math.abs(dx) > 4) {
-      drag.current.moved = true
-      rail.setPointerCapture(e.pointerId)
-      rail.classList.add('is-dragging')
+  const showPaso = (next: number, focus = false) => {
+    const target = (next + pasos.length) % pasos.length
+    setPasoIdx(target)
+    const thumb = thumbRefs.current[target]
+    if (!thumb) return
+    if (focus) thumb.focus()
+    const row = thumb.parentElement
+    if (row && row.scrollWidth > row.clientWidth) {
+      row.scrollTo({
+        left: thumb.offsetLeft - (row.clientWidth - thumb.offsetWidth) / 2,
+        behavior: reduce ? 'auto' : 'smooth',
+      })
     }
-    if (drag.current.moved) rail.scrollLeft = drag.current.left - dx
   }
 
-  const endRailDrag = () => {
-    drag.current = null
-    railRef.current?.classList.remove('is-dragging')
+  const onThumbKeyDown = (e: ReactKeyboardEvent<HTMLButtonElement>) => {
+    const moves: Record<string, number> = {
+      ArrowRight: pasoIdx + 1,
+      ArrowLeft: pasoIdx - 1,
+      Home: 0,
+      End: pasos.length - 1,
+    }
+    if (e.key in moves) {
+      e.preventDefault()
+      showPaso(moves[e.key], true)
+    }
   }
 
   return (
@@ -160,53 +170,69 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
               )}
             </div>
 
-            {dia.pasos.length > 0 && (
-              <div className="sse-pasos">
-                <ol
-                  ref={railRef}
-                  className="sse-rail"
-                  aria-label={event.programaPasosLabel}
-                  onPointerDown={onRailPointerDown}
-                  onPointerMove={onRailPointerMove}
-                  onPointerUp={endRailDrag}
-                  onPointerCancel={endRailDrag}
-                  onPointerLeave={endRailDrag}
-                >
-                  {dia.pasos.map((paso, n) => {
-                    const foto = PASO_FOTOS[paso.id]
-                    return (
-                      <motion.li
-                        key={paso.id}
-                        className={`sse-card${foto ? '' : ' is-empty'}`}
-                        initial={reduce ? false : { opacity: 0, y: 12 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.5, delay: reduce ? 0 : 0.08 + Math.min(n, 4) * 0.06, ease: EASE }}
-                      >
-                        <div className="sse-card__media">
-                          {foto && (
-                            <img
-                              className="sse-card__img"
-                              src={mediaUrl(foto)}
-                              alt={paso.nombre}
-                              loading="lazy"
-                              decoding="async"
-                              draggable={false}
-                            />
+            {paso && (
+              <div className="sse-viewer">
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.figure
+                    key={paso.id}
+                    className="sse-figure"
+                    initial={reduce ? false : { opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: reduce ? 0.01 : 0.3, ease: EASE }}
+                  >
+                    <div className={`sse-figure__media${foto ? '' : ' is-empty'}`}>
+                      {foto ? (
+                        <img src={mediaUrl(foto)} alt={paso.nombre} decoding="async" />
+                      ) : (
+                        <span className="sse-figure__placeholder" aria-hidden="true">
+                          {paso.nombre}
+                        </span>
+                      )}
+                    </div>
+                    <figcaption className="sse-figure__caption">
+                      <div>
+                        {pasos.length > 1 && (
+                          <span className="sse-figure__num">
+                            {String(pasoIdx + 1).padStart(2, '0')} / {String(pasos.length).padStart(2, '0')}
+                          </span>
+                        )}
+                        <h4 className="sse-figure__name">{paso.nombre}</h4>
+                      </div>
+                      <p className="sse-figure__desc">{paso.descripcion}</p>
+                    </figcaption>
+                  </motion.figure>
+                </AnimatePresence>
+
+                {pasos.length > 1 && (
+                  <div className="sse-thumbs" role="group" aria-label={event.programaPasosLabel}>
+                    {pasos.map((p, n) => {
+                      const thumb = PASO_FOTOS[p.id]
+                      const current = n === pasoIdx
+                      return (
+                        <button
+                          key={p.id}
+                          ref={(el) => {
+                            thumbRefs.current[n] = el
+                          }}
+                          type="button"
+                          className={`sse-thumb${current ? ' is-active' : ''}${thumb ? '' : ' is-empty'}`}
+                          aria-label={p.nombre}
+                          aria-current={current ? 'true' : undefined}
+                          tabIndex={current ? 0 : -1}
+                          onClick={() => showPaso(n)}
+                          onKeyDown={onThumbKeyDown}
+                        >
+                          {thumb ? (
+                            <img src={mediaUrl(thumb)} alt="" loading="lazy" decoding="async" />
+                          ) : (
+                            <span aria-hidden="true">{String(n + 1).padStart(2, '0')}</span>
                           )}
-                        </div>
-                        <div className="sse-card__caption">
-                          {dia.pasos.length > 1 && (
-                            <span className="sse-card__num" aria-hidden="true">
-                              {String(n + 1).padStart(2, '0')}
-                            </span>
-                          )}
-                          <h4 className="sse-card__name">{paso.nombre}</h4>
-                          <p className="sse-card__desc">{paso.descripcion}</p>
-                        </div>
-                      </motion.li>
-                    )
-                  })}
-                </ol>
+                        </button>
+                      )
+                    })}
+                  </div>
+                )}
               </div>
             )}
           </motion.div>
