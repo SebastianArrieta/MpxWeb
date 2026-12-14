@@ -10,6 +10,7 @@ import {
 import { Link } from './LocaleLink'
 import { useApp } from '../context/AppContext'
 import MarchasPlayer from './MarchasPlayer'
+import SemanaSantaProgram from './SemanaSantaProgram'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 
@@ -38,8 +39,6 @@ type AfichesData = {
   placeholderNote: string
   items: readonly AficheItem[]
 }
-
-const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII'] as const
 
 const LERP_FACTOR = 0.085
 const STOP_EPSILON = 0.35
@@ -439,32 +438,7 @@ export default function SemanaSantaExperience() {
         </Reveal>
       </section>
 
-      <section className="ss-program" aria-labelledby="ss-programa-title">
-        <Reveal className="ss-program__sheet">
-          <div className="ss-program__head">
-            <p className="page-header__eyebrow">{colophon}</p>
-            <h2 id="ss-programa-title">{event.programaTitle}</h2>
-            <p>{event.programaIntro}</p>
-            <FiligreeRule />
-          </div>
-
-          <ol className="ss-program__list">
-            {event.programa.map((item, i) => (
-              <li key={item.dia} className="ss-program__row">
-                <span className="ss-program__roman" aria-hidden="true">
-                  {ROMAN[i] ?? String(i + 1)}
-                </span>
-                <strong className="ss-program__day">{item.dia}</strong>
-                <span className="ss-program__desc">{item.texto}</span>
-              </li>
-            ))}
-          </ol>
-
-          <p className="ss-program__note">
-            <span aria-hidden="true">✦</span> {event.programaNota}
-          </p>
-        </Reveal>
-      </section>
+      <SemanaSantaProgram colophon={colophon} rule={<FiligreeRule />} />
 
       <MarchasPlayer />
 

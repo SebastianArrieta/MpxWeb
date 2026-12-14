@@ -528,7 +528,7 @@
       },
       {
         "title": "Los días grandes",
-        "text": "Jueves y Viernes Santo concentran las procesiones más largas: salen de la Iglesia de la Concepción y San Agustín y no terminan hasta la madrugada, entre velas y silencio."
+        "text": "Jueves y Viernes Santo concentran las procesiones más largas: la del jueves sale de San Francisco con catorce pasos y la del viernes, de San Agustín con el Santo Sepulcro. Ninguna termina antes de la madrugada, entre velas y silencio."
       }
     ],
     "consejosTitle": "Cómo vivirla",
@@ -561,36 +561,241 @@
         "caption": "Semana Santa — procesión 4"
       }
     ],
-    "programaTitle": "Once días, una procesión cada día",
-    "programaIntro": "En Mompox la Semana Santa empieza antes que en el resto del país: arranca el Jueves de Dolores y termina el Domingo de Resurrección. Así suele organizarse:",
+    "programaTitle": "Día por día, paso por paso",
+    "programaIntro": "En Mompox la Semana Santa empieza antes que en el resto del país: arranca el Jueves de Dolores y se despide el Lunes de Pascua. Estos son los días y los pasos que salen en cada procesión:",
+    "programaPasosLabel": "Pasos que salen",
+    "programaDiasLabel": "Días de la Semana Santa",
+    "programaDiaDe": "Día {n} de {total}",
+    "programaPasoTag": "Paso",
     "programa": [
       {
         "dia": "Jueves de Dolores",
-        "texto": "Comienza la Semana Santa momposina, a la medianoche."
+        "texto": "Arranca la Semana Santa momposina con la procesión del Paso Robao (o del Despedimento), que recuerda un hecho de la época colonial. Se marcha toda la noche.",
+        "recorrido": "Sale de San Francisco a la medianoche y regresa al amanecer.",
+        "pasos": [
+          {
+            "id": "paso-robado",
+            "nombre": "El Paso Robao",
+            "descripcion": "Jesús con la cruz a cuestas, escoltado por soldados romanos: uno anuncia la marcha con la trompeta y otro porta la lanza. Abre la Semana Santa momposina en la medianoche del Jueves de Dolores y recrea un hecho de la época colonial."
+          },
+          {
+            "id": "palio",
+            "nombre": "El Palio",
+            "descripcion": "Dosel de terciopelo morado bordado en oro, con la cruz de Jerusalén, que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto."
+          }
+        ],
+        "tono": "dolores"
+      },
+      {
+        "dia": "Viernes de Dolores",
+        "texto": "Santo Viacrucis y procesión del Encuentro.",
+        "recorrido": "Atrio de la Inmaculada Concepción, al anochecer.",
+        "pasos": [],
+        "tono": "dolores"
+      },
+      {
+        "dia": "Sábado de Dolores",
+        "texto": "Procesión de Nuestra Señora de las Lágrimas y Jesús Caído.",
+        "recorrido": "",
+        "pasos": [
+          {
+            "id": "lagrimas",
+            "nombre": "Nuestra Señora de las Lágrimas",
+            "descripcion": "La Virgen llorando por su hijo. Su procesión abre los días de Dolores, dedicados al sufrimiento de María."
+          },
+          {
+            "id": "jesus-caido",
+            "nombre": "Jesús Caído",
+            "descripcion": "Jesús caído bajo el peso de la cruz, camino del Calvario, como recuerda la tradición del Viacrucis."
+          }
+        ],
+        "tono": "dolores"
       },
       {
         "dia": "Domingo de Ramos",
-        "texto": "Procesión del Burrito."
+        "texto": "Bendición de los ramos y procesión del Burrito, que recuerda la entrada de Jesús a Jerusalén.",
+        "recorrido": "De Santa Bárbara a la Inmaculada Concepción, en la mañana.",
+        "pasos": [
+          {
+            "id": "burrito",
+            "nombre": "Jesús en el Burrito",
+            "descripcion": "Jesús entra a Jerusalén montado en un burrito y el pueblo lo recibe con ramos. Abre la Semana Mayor con un tono de fiesta, antes de la Pasión."
+          }
+        ],
+        "tono": "ramos"
       },
       {
         "dia": "Lunes Santo",
-        "texto": "Procesión de Jesús de Nazaret."
+        "texto": "Procesión de Nuestro Padre Jesús Nazareno, el «Pae Jesús», una de las imágenes más queridas del pueblo.",
+        "recorrido": "Al anochecer.",
+        "pasos": [
+          {
+            "id": "nazareno",
+            "nombre": "Nuestro Padre Jesús Nazareno",
+            "descripcion": "Jesús cargando la cruz rumbo al Calvario. Los momposinos le dicen con cariño el «Pae Jesús» y es una de las imágenes más veneradas del pueblo."
+          }
+        ],
+        "tono": "dolores"
       },
       {
         "dia": "Martes Santo",
-        "texto": "Nuestra Señora de las Angustias y el Santo Ecce Homo."
+        "texto": "Procesión del Santo Ecce Homo y Nuestra Señora de las Angustias, bajo el Santo Palio.",
+        "recorrido": "De la Inmaculada Concepción a Santo Domingo, al anochecer.",
+        "pasos": [
+          {
+            "id": "ecce-homo",
+            "nombre": "Santo Ecce Homo",
+            "descripcion": "«Ecce Homo» significa «He aquí el hombre»: las palabras de Pilato al presentar ante el pueblo a Jesús azotado y coronado de espinas."
+          },
+          {
+            "id": "angustias",
+            "nombre": "Nuestra Señora de las Angustias",
+            "descripcion": "La Virgen en su angustia por la Pasión de su hijo. Acompaña al Ecce Homo en la procesión del Martes Santo."
+          }
+        ],
+        "tono": "dolores"
       },
       {
         "dia": "Miércoles Santo",
-        "texto": "Serenata a los difuntos: al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música."
+        "texto": "No hay procesión: al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música para la serenata a los difuntos. En la noche, concurso de nazarenos corneteros, y en San Francisco se exhiben los pasos del Jueves Santo.",
+        "recorrido": "",
+        "pasos": [],
+        "tono": "noche"
       },
       {
-        "dia": "Jueves y Viernes Santo",
-        "texto": "Los días grandes: procesiones nocturnas con los pasos de la Pasión que se prolongan hasta la madrugada."
+        "dia": "Jueves Santo",
+        "texto": "La procesión de la Pasión: catorce pasos que se marchan toda la noche, en un recorrido de ocho a nueve horas. La Cena, el paso más pesado, no se marcha: los cargueros lo llevan al trote.",
+        "recorrido": "De San Francisco a Santa Bárbara: sale al anochecer y entra de madrugada.",
+        "pasos": [
+          {
+            "id": "cena",
+            "nombre": "La Cena",
+            "descripcion": "Jesús comparte con sus doce apóstoles la Última Cena, la noche antes de morir. En Mompox la mesa lleva frutas de la región, y es el paso más pesado de todos."
+          },
+          {
+            "id": "cruz-de-mompox",
+            "nombre": "La Cruz de Mompox",
+            "descripcion": "El emblema de la ciudad: una cruz con 25 cruces recruzadas y los símbolos de la Pasión. Santa Cruz de Mompox lleva la cruz en su propio nombre."
+          },
+          {
+            "id": "huerto",
+            "nombre": "Jesús en el Huerto de los Olivos",
+            "descripcion": "Jesús ora en el huerto de Getsemaní antes de ser arrestado. Un ángel le presenta el cáliz, símbolo del sufrimiento que acepta."
+          },
+          {
+            "id": "beso-de-judas",
+            "nombre": "El Beso de Judas",
+            "descripcion": "Judas entrega a Jesús a los soldados y lo señala con un beso. Es el momento de la traición."
+          },
+          {
+            "id": "negacion",
+            "nombre": "La Negación de San Pedro",
+            "descripcion": "Pedro niega tres veces conocer a Jesús antes de que cante el gallo, tal como Él se lo había anunciado."
+          },
+          {
+            "id": "herodes",
+            "nombre": "Jesús ante Herodes",
+            "descripcion": "Jesús es llevado ante el rey Herodes, que se burla de Él y lo devuelve a Pilato vestido con un manto."
+          },
+          {
+            "id": "caifas",
+            "nombre": "Jesús ante Caifás",
+            "descripcion": "Jesús ante el sumo sacerdote Caifás y el Sanedrín, que lo acusan de blasfemia."
+          },
+          {
+            "id": "columna",
+            "nombre": "La Columna o Flagelación",
+            "descripcion": "Jesús, atado a una columna, es azotado por los soldados romanos."
+          },
+          {
+            "id": "coronacion",
+            "nombre": "La Coronación",
+            "descripcion": "Los soldados se burlan de Jesús: le ponen una corona de espinas, un manto y una caña como cetro."
+          },
+          {
+            "id": "pilatos",
+            "nombre": "Jesús ante Pilatos",
+            "descripcion": "Pilato, el gobernador romano, juzga a Jesús y se lava las manos antes de entregarlo para ser crucificado."
+          },
+          {
+            "id": "paso-grande",
+            "nombre": "Jesús con la Cruz a Cuestas (Paso Grande)",
+            "descripcion": "Jesús carga la cruz camino del Calvario. Los momposinos lo conocen como el «Paso Grande»."
+          },
+          {
+            "id": "san-juan",
+            "nombre": "San Juan",
+            "descripcion": "Juan, el discípulo amado, el único de los apóstoles que acompañó a Jesús hasta la cruz."
+          },
+          {
+            "id": "veronica-magdalena",
+            "nombre": "La Verónica y la Magdalena",
+            "descripcion": "Verónica, que según la tradición limpió el rostro de Jesús con un paño, y María Magdalena, que lo siguió hasta el sepulcro."
+          },
+          {
+            "id": "dolorosa",
+            "nombre": "La Dolorosa",
+            "descripcion": "La Virgen María en su dolor de madre. Cierra la procesión del Jueves Santo."
+          }
+        ],
+        "tono": "noche"
       },
       {
-        "dia": "Sábado y Domingo",
-        "texto": "Vigilia Pascual y Domingo de Resurrección."
+        "dia": "Viernes Santo",
+        "texto": "Sermón de las Siete Palabras en San Agustín y, al caer la tarde, la procesión del Santo Sepulcro, la más solemne del año. Para cargar el Sepulcro hacen falta unos sesenta nazarenos.",
+        "recorrido": "De San Agustín a San Francisco, entrando antes a San Juan de Dios.",
+        "pasos": [
+          {
+            "id": "santo-sepulcro",
+            "nombre": "Santo Sepulcro",
+            "descripcion": "Cristo muerto, yacente en su sepulcro. Es el paso más venerado: para cargarlo hacen falta unos sesenta nazarenos, aunque solo doce se ven desde la calle."
+          },
+          {
+            "id": "soledad",
+            "nombre": "Virgen de la Soledad",
+            "descripcion": "La Virgen, sola tras la muerte de su hijo, sigue al Santo Sepulcro en el cortejo fúnebre."
+          }
+        ],
+        "tono": "noche"
+      },
+      {
+        "dia": "Sábado Santo",
+        "texto": "En la madrugada, la silenciosa procesión de la Soledad de María. En la noche, serenata al Santo Sepulcro.",
+        "recorrido": "De San Francisco a San Agustín, de madrugada.",
+        "pasos": [
+          {
+            "id": "soledad",
+            "nombre": "Virgen de la Soledad",
+            "descripcion": "María en su soledad. La procesión sale de madrugada y en silencio, mientras el pueblo acompaña su luto."
+          }
+        ],
+        "tono": "noche"
+      },
+      {
+        "dia": "Domingo de Resurrección",
+        "texto": "Procesión del Señor Resucitado y, en la mañana, la Procesión de la Minerva o «de Cuadra», con el Santísimo Sacramento.",
+        "recorrido": "La Minerva sale de Santa Bárbara.",
+        "pasos": [
+          {
+            "id": "resucitado",
+            "nombre": "Señor Resucitado",
+            "descripcion": "Cristo vivo, vencedor de la muerte. Su salida cambia el luto por la alegría de la Pascua."
+          }
+        ],
+        "tono": "gloria"
+      },
+      {
+        "dia": "Lunes de Pascua",
+        "texto": "Jesús Nazareno vuelve a salir y regresa a su altar: es la última procesión de la semana.",
+        "recorrido": "De San Francisco a la Inmaculada Concepción, al anochecer.",
+        "pasos": [
+          {
+            "id": "nazareno",
+            "nombre": "Nuestro Padre Jesús Nazareno",
+            "descripcion": "Después de acompañar toda la semana, el Nazareno vuelve a su altar. Su regreso cierra la Semana Santa momposina."
+          }
+        ],
+        "tono": "gloria"
       }
     ],
     "programaNota": "Horarios y recorridos cambian cada año: consulta la programación oficial de la Alcaldía antes de viajar.",
