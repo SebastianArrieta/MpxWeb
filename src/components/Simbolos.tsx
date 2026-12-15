@@ -6,6 +6,9 @@ import { mediaUrl } from '../helpers/mediaUrl'
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 const EASE = [0.22, 1, 0.36, 1] as const
 
+/** Years stay plain (1537); large counts get the locale's thousands separator. */
+const formatFigure = (n: number, locale: string) => (n >= 10000 ? n.toLocaleString(locale) : String(n))
+
 /** Counts from 0 to `value` once it scrolls into view; static under reduced motion. */
 function CountUp({ value, locale }: { value: number; locale: string }) {
   const ref = useRef<HTMLSpanElement | null>(null)
@@ -31,11 +34,9 @@ function CountUp({ value, locale }: { value: number; locale: string }) {
     return () => cancelAnimationFrame(frame)
   }, [inView, reduce, value])
 
-  // Plain numbers (years) skip the thousands separator.
-  const text = value >= 10000 ? shown.toLocaleString(locale) : String(shown)
   return (
     <span ref={ref} aria-hidden="true">
-      {text}
+      {formatFigure(shown, locale)}
     </span>
   )
 }
@@ -44,6 +45,7 @@ export default function Simbolos() {
   const { labels, lang } = useApp()
   const { bandera, escudo, himno, cifras, datos, datosTitle, datosEyebrow, creditsTitle } = labels.simbolos
   const locale = lang === 'en' ? 'en-US' : 'es-CO'
+  const reduce = useReducedMotion()
   // -1 shows the intro card; 0..n-1 the selected part of the shield.
   const [active, setActive] = useState(-1)
   const current = active < 0 ? escudo.intro : escudo.parts[active]
@@ -138,7 +140,7 @@ export default function Simbolos() {
           {himno.estrofas.map((estrofa, i) => (
             <motion.li
               key={i}
-              initial={{ opacity: 0, y: 16 }}
+              initial={reduce ? false : { opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.8, ease: EASE }}
@@ -159,7 +161,7 @@ export default function Simbolos() {
             <div key={cifra.label} className="simbolos-cifra">
               <dt>{cifra.label}</dt>
               <dd className="simbolos-cifra__valor">
-                <span className="simbolos-sr">{`${cifra.value.toLocaleString(locale)} ${cifra.unit}`.trim()}</span>
+                <span className="simbolos-sr">{`${formatFigure(cifra.value, locale)} ${cifra.unit}`.trim()}</span>
                 <CountUp value={cifra.value} locale={locale} />
                 {cifra.unit && <small aria-hidden="true">{cifra.unit}</small>}
               </dd>

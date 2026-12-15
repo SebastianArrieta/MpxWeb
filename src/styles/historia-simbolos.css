@@ -22,7 +22,7 @@
   width: 100vw;
   height: clamp(9rem, 26vh, 16rem);
   margin-inline: calc(50% - 50vw);
-  background: linear-gradient(180deg, #0b0806 0%, color-mix(in oklch, #0b0806 55%, var(--background)) 38%, var(--background) 100%);
+  background: linear-gradient(180deg, #0b0806 0%, #3b2a1e 30%, #a8916f 62%, var(--background) 100%);
 }
 
 .simbolos-sr {
@@ -407,6 +407,8 @@
   .simbolos-cifra:nth-child(3) { border-left: 0; }
   .simbolos-cifra:nth-child(n + 3) { border-top: 1px solid var(--border); }
   .simbolos-datos__menores { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .simbolos-himno__estrofas li { grid-template-columns: 1.9rem 1fr; gap: 0.25rem; }
+  .simbolos-himno__estrofas p { font-size: 1.1rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
