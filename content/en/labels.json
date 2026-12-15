@@ -1568,7 +1568,7 @@
   "queVer": {
     "title": "What to see",
     "eyebrow": "The Mompox album",
-    "tagline": "Eleven cards to collect as you walk around town. Flip each one to learn its story and tick it off when you visit.",
+    "tagline": "Cards to collect as you walk around town. Flip each one to learn its story and tick it off when you visit.",
     "progreso": "{n} of {total} cards",
     "completo": "Album complete! Now you really know Mompox.",
     "reiniciar": "Empty the album",
@@ -1631,11 +1631,27 @@
         "visita": "15–20 min"
       },
       {
+        "lugar": "san-juan-de-dios",
+        "cat": "templos",
+        "historia": "Founded in 1550, it belonged to the neighboring hospital, run from 1663 by the Brothers Hospitallers.",
+        "dato": "Its hospital is considered the oldest in the Americas still working in its original building.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "capilla-cementerio",
+        "cat": "templos",
+        "mapa": "cementerio",
+        "historia": "It stands at the center of the cemetery, surrounded by walls of white vaults stacked up to six high.",
+        "dato": "The cemetery cats take shelter inside when it rains or the sun gets too strong.",
+        "visita": "10 min",
+        "momento": "In the afternoon"
+      },
+      {
         "lugar": "albarrada",
         "cat": "rio",
         "foto": "media/images/hero/hero-06-albarrada-rio.webp",
         "historia": "For centuries this wall has protected the town from the Magdalena's floods, and today it is the riverside promenade.",
-        "dato": "On his way through Mompox, Alexander von Humboldt stayed in a house at the Portales de la Marquesa, on the Albarrada.",
+        "dato": "During the 2010 rainy season, the Magdalena swept away part of the walls that had held back the river for four centuries.",
         "visita": "No rush",
         "momento": "At sunset"
       },
@@ -1652,7 +1668,28 @@
         "lugar": "piedra-bolivar",
         "cat": "memoria",
         "historia": "It records the comings and goings of Simón Bolívar. In 1812 he recruited about 400 men here for the Admirable Campaign.",
-        "dato": "Mompox was the first town in Colombia to declare full independence from Spain, on August 6, 1810.",
+        "dato": "The stone keeps the log of the Liberator's eight visits to Mompox.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "estatua-bolivar",
+        "cat": "memoria",
+        "historia": "Statue of the Liberator in Bolívar Park, inscribed “Mompox a Bolívar” (Mompox to Bolívar).",
+        "dato": "Every August 6, the independence parade ends at the Bolívar monument with military honors and a floral offering.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "cruz-libertad",
+        "cat": "memoria",
+        "historia": "In this square the people of Mompox gathered on August 6, 1810 to declare full independence from Spain, under the cry “Be free or die”.",
+        "dato": "The flag of Mompox, red with a white cross in the center, dates from that same year, 1810.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "portales-marquesa",
+        "cat": "memoria",
+        "historia": "Two late-17th-century mansions with inner courtyards: the Marquise of Torre Hoyos lived in one and the Marquis of Santa Coa in the other.",
+        "dato": "On his way through Mompox, Alexander von Humboldt stayed in a house under these arcades.",
         "visita": "10 min"
       },
       {
@@ -1708,6 +1745,18 @@
       {
         "label": "Radio Nacional — Filigrana momposina",
         "url": "https://radionacional.co/cultura/tradiciones/filigrana-hilos-que-tejen-historias-y-siglos-de-oro-en-mompox"
+      },
+      {
+        "label": "Nomadic Niko — Mompox historic center",
+        "url": "https://nomadicniko.com/2019/06/25/mompox-historic-town-center/"
+      },
+      {
+        "label": "La República — Mompox, 600 colonial houses",
+        "url": "https://www.larepublica.co/ocio/conozca-a-mompox-el-pueblo-con-600-casas-coloniales-y-escenario-del-festijazz-3952179"
+      },
+      {
+        "label": "Las2orillas — The Albarrada and the 2010 floods",
+        "url": "https://www.las2orillas.co/?p=112816"
       }
     ]
   },
