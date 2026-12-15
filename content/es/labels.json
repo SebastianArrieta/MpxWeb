@@ -988,7 +988,7 @@
   },
   "comoLlegarPagina": {
     "title": "Cómo llegar a Mompox",
-    "tagline": "Mompox está en el departamento de Bolívar, a orillas del río Magdalena. Llegar es parte de la aventura.",
+    "tagline": "Mompox queda en una isla del río Magdalena, en Bolívar, y llegar es más fácil de lo que parece: por carretera desde la costa o en vuelo directo desde Medellín.",
     "ctaMapa": "Ver hoteles y servicios en el mapa",
     "nota": "Las rutas, frecuencias, tarifas y horarios pueden cambiar. Esta guía es orientativa: confirma cada trayecto directamente con la empresa o la terminal antes de viajar.",
     "empresasTitle": "Empresas para consultar",
@@ -997,16 +997,30 @@
       {
         "nombre": "SATENA",
         "tipo": "Vuelos regionales",
-        "detalle": "Consulta vuelos hacia Mompox, ciudades de origen disponibles, días de operación y equipaje incluido.",
+        "detalle": "Vuelo directo Medellín (Olaya Herrera) – Mompox (San Bernardo). Consulta días de operación y equipaje incluido.",
         "web": "https://www.satena.com/",
         "webLabel": "Consultar SATENA"
       },
       {
+        "nombre": "Unitransco",
+        "tipo": "Bus directo",
+        "detalle": "Bus directo entre la Terminal de Cartagena y Mompox; también opera desde Barranquilla y Santa Marta.",
+        "web": "https://www.unitransco.com/",
+        "webLabel": "Consultar Unitransco"
+      },
+      {
         "nombre": "Expreso Brasilia",
         "tipo": "Transporte terrestre",
-        "detalle": "Consulta opciones desde Cartagena, Barranquilla, Santa Marta u otras terminales, además de posibles conexiones hacia Mompox.",
+        "detalle": "Consulta salidas desde Cartagena, Barranquilla, Santa Marta o Medellín, y si el trayecto es directo o con conexión.",
         "web": "https://www.expresobrasilia.com/",
         "webLabel": "Consultar Brasilia"
+      },
+      {
+        "nombre": "Rápido Ochoa",
+        "tipo": "Bus directo",
+        "detalle": "Bus directo desde la Terminal del Norte de Medellín hasta Mompox.",
+        "web": "https://www.rapidoochoa.com.co/",
+        "webLabel": "Consultar Rápido Ochoa"
       },
       {
         "nombre": "Coopetran",
@@ -1016,55 +1030,141 @@
         "webLabel": "Consultar Coopetran"
       }
     ],
-    "secciones": [
+    "ctaGuia": "Clima, dinero, comida típica y más consejos en la Guía práctica",
+    "eyebrow": "Rumbo a Mompox",
+    "senal": "Mompox",
+    "mapaEyebrow": "Elige desde dónde sales",
+    "mapaTitle": "Tu ruta hasta Mompox",
+    "mapaNota": "Esquema orientativo, no está a escala.",
+    "tiempoLabel": "Cómo llegar y cuánto tarda",
+    "rutaLabel": "La ruta",
+    "origenes": [
       {
-        "title": "Dónde queda",
-        "items": [
-          "A unos 300 km de Cartagena y a unos 250 km de Barranquilla.",
-          "Es una ciudad insular rodeada de ciénagas y ríos, en el departamento de Bolívar."
+        "id": "cartagena",
+        "nombre": "Cartagena",
+        "texto": "¡Claro que se puede! Desde la Terminal de Cartagena sale bus directo a Mompox, y en carro la mejor ruta va hasta Magangué y cruza el río Magdalena por el puente Yatí–Bodega. Llegas a la isla por carretera, sin trasbordos.",
+        "ruta": [
+          "Cartagena",
+          "Magangué",
+          "Puente Yatí–Bodega",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Bus directo o carro",
+            "tiempo": "5 a 6 h"
+          }
         ]
       },
       {
-        "title": "Desde Cartagena",
-        "items": [
-          "Ruta común: bus desde la terminal de Cartagena hacia Magangué o Mompox.",
-          "El trayecto terrestre puede durar entre 4 y 6 horas, según el vehículo y la temporada.",
-          "También puedes combinar bus y lancha por el río."
+        "id": "barranquilla",
+        "nombre": "Barranquilla",
+        "texto": "Hay buses diarios desde la Terminal de Barranquilla hacia Mompox. En carro también se llega por carretera hasta la isla, cruzando el Magdalena por los puentes.",
+        "ruta": [
+          "Barranquilla",
+          "Carretera hacia el sur",
+          "Puentes sobre el Magdalena",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Bus o carro",
+            "tiempo": "6 a 7 h"
+          }
         ]
       },
       {
-        "title": "Desde Barranquilla o Santa Marta",
-        "items": [
-          "Viaja en bus hacia Magangué o El Banco y continúa con otro bus o transporte alternativo a Mompox.",
-          "Calcula entre 5 y 7 horas en total, según las conexiones."
+        "id": "santa-marta",
+        "nombre": "Santa Marta",
+        "texto": "Desde Santa Marta hay buses y servicios puerta a puerta hacia Mompox. Pregunta en la terminal por la salida directa o la conexión que más te convenga.",
+        "ruta": [
+          "Santa Marta",
+          "Carretera del Caribe",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Bus o puerta a puerta",
+            "tiempo": "7 a 9 h"
+          }
         ]
       },
       {
-        "title": "Desde Bogotá",
-        "items": [
-          "Puedes consultar vuelos directos a Mompox o volar a Cartagena, Montería o Corozal y continuar por carretera.",
-          "La combinación aérea y terrestre suele tomar entre 5 y 8 horas, según las conexiones y la disponibilidad."
+        "id": "medellin",
+        "nombre": "Medellín",
+        "texto": "Tienes dos opciones. La más rápida es el vuelo directo de SATENA desde el aeropuerto Olaya Herrera hasta el aeropuerto San Bernardo de Mompox, a pocos minutos del centro histórico; opera varios días a la semana. Si prefieres carretera, hay bus directo desde la Terminal del Norte.",
+        "ruta": [
+          "Olaya Herrera (Medellín)",
+          "Vuelo SATENA",
+          "San Bernardo (Mompox)"
+        ],
+        "opciones": [
+          {
+            "tipo": "avion",
+            "label": "Vuelo directo (SATENA)",
+            "tiempo": "1 h 20 min"
+          },
+          {
+            "tipo": "bus",
+            "label": "Bus directo",
+            "tiempo": "12 a 13 h"
+          }
         ]
       },
       {
-        "title": "Por aire y por río",
-        "items": [
-          "Revisa con SATENA si hay vuelos disponibles desde tu ciudad para las fechas del viaje.",
-          "También puedes combinar bus con transporte fluvial según el punto de conexión y el nivel del río.",
-          "Pregunta siempre por el punto exacto de llegada y el traslado final hasta el centro de Mompox."
-        ]
-      },
-      {
-        "title": "Consejos prácticos",
-        "items": [
-          "Reserva alojamiento con anticipación en temporada alta, como Semana Santa y el Festival de Jazz.",
-          "Lleva efectivo: no todos los comercios aceptan tarjeta.",
-          "Empaca ropa fresca, protector solar, repelente y zapatos cómodos para caminar sobre calles empedradas.",
-          "Pregunta por los horarios de buses antes de viajar; varían según la temporada."
+        "id": "bogota",
+        "nombre": "Bogotá",
+        "texto": "Lo más cómodo es volar a Medellín y tomar el vuelo directo de SATENA a Mompox; también puedes volar a Cartagena y seguir unas 5 a 6 horas por carretera. Si prefieres tierra, hay buses y la ruta en carro es de unas 13 a 15 horas.",
+        "ruta": [
+          "Bogotá",
+          "Medellín o Cartagena",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "avion",
+            "label": "Vuelo a Medellín + vuelo a Mompox",
+            "tiempo": "Según la conexión"
+          },
+          {
+            "tipo": "bus",
+            "label": "Bus o carro",
+            "tiempo": "13 a 15 h"
+          }
         ]
       }
     ],
-    "ctaGuia": "Clima, dinero, comida típica y más consejos en la Guía práctica"
+    "mediosEyebrow": "Elige cómo viajar",
+    "mediosTitle": "Por tierra o por aire",
+    "medios": [
+      {
+        "id": "carretera",
+        "title": "Por carretera",
+        "text": "La opción más usada. Hay buses directos desde Cartagena, Barranquilla y Medellín, y la isla se conecta por puentes sobre el Magdalena."
+      },
+      {
+        "id": "aire",
+        "title": "Por aire",
+        "text": "SATENA vuela directo de Medellín (Olaya Herrera) a Mompox (San Bernardo) en alrededor de 1 h 20 min. Los días y horarios cambian: consúltalos al reservar."
+      }
+    ],
+    "consejosTitle": "Antes de arrancar",
+    "consejos": [
+      "Revisa horarios y compra el pasaje con anticipación en temporada alta.",
+      "Lleva efectivo para el último tramo y para el pueblo.",
+      "Agua, gafas de sol y algo de comer para la carretera.",
+      "Al llegar, todo el centro se recorre a pie."
+    ],
+    "mar": "Mar Caribe",
+    "rio": "Río Magdalena",
+    "lejos": "lejos",
+    "iconos": {
+      "bus": "En bus o carro",
+      "avion": "En avión"
+    }
   },
   "itinerariosPagina": {
     "title": "Itinerarios sugeridos",
@@ -1428,11 +1528,11 @@
     "faq": [
       {
         "q": "¿Cuántos días necesito para conocer Mompox?",
-        "a": "Mínimo dos días con una noche. Llegar desde la costa toma más de cinco horas por carretera, así que vale la pena quedarse al menos una noche para ver el pueblo con calma y vivir el atardecer en el río. En Itinerarios hay rutas para uno y dos días."
+        "a": "Con un día alcanzas a recorrer el centro histórico, pero lo ideal son dos días con una noche: así vives el atardecer en el río y ves el pueblo con calma cuando baja el calor. En Itinerarios hay rutas para uno y dos días."
       },
       {
         "q": "¿Se puede ir en el día desde Cartagena?",
-        "a": "Es posible, pero no lo recomendamos: son unos 270 km y más de cinco horas por trayecto. Pasarías casi todo el día en la carretera."
+        "a": "¡Claro que sí! Son unas 5 a 6 horas por carretera. La mejor ruta va de Cartagena a Magangué y cruza el río Magdalena por el puente Yatí–Bodega hasta Mompox, y también hay bus directo desde la Terminal de Cartagena. Tú eliges a qué hora salir; y si el atardecer en el río te atrapa, quédate una noche."
       },
       {
         "q": "¿Cuál es la mejor época para ir?",
