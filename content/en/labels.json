@@ -1498,27 +1498,147 @@
   },
   "queVer": {
     "title": "What to see",
-    "tagline": "Four ways to understand Mompox: its architecture, river, traditions and artisan hands.",
-    "sights": [
+    "eyebrow": "The Mompox album",
+    "tagline": "Eleven cards to collect as you walk around town. Flip each one to learn its story and tick it off when you visit.",
+    "progreso": "{n} of {total} cards",
+    "completo": "Album complete! Now you really know Mompox.",
+    "reiniciar": "Empty the album",
+    "guardado": "Your album is saved in this browser.",
+    "filtros": {
+      "todos": "All",
+      "templos": "Churches",
+      "memoria": "Memory",
+      "rio": "River",
+      "oficios": "Crafts"
+    },
+    "voltear": "Flip",
+    "volver": "Back to front",
+    "historiaLabel": "History",
+    "datoLabel": "Fun fact",
+    "visitaLabel": "Visit",
+    "momentoLabel": "Best time",
+    "verMapa": "See on the map",
+    "marcar": "I've been here",
+    "marcada": "Visited",
+    "laminaLabel": "Card",
+    "laminas": [
       {
-        "title": "Colonial and religious architecture",
-        "text": "Six churches, cobbled streets and houses with cool courtyards. Santa Bárbara's octagonal tower is unique in the Americas.",
-        "image": "media/images/que-ver/santa-barbara-atardecer.webp"
+        "lugar": "santa-barbara",
+        "cat": "templos",
+        "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
+        "historia": "The first church, made of mud and straw, was finished in 1613. The building you see today was completed in 1733.",
+        "dato": "Its baroque tower has a balcony, and the façade is decorated with palms, flowers and lions.",
+        "visita": "20–30 min",
+        "momento": "At sunset"
       },
       {
-        "title": "Magdalena River and ecotourism",
-        "text": "Canoe trips through the wetlands, birdwatching and sunsets from the riverfront.",
-        "image": "media/images/rio-magdalena.jpg"
+        "lugar": "concepcion",
+        "cat": "templos",
+        "foto": "media/images/hero/hero-02-inmaculada.webp",
+        "historia": "It stands on the old Plaza Mayor, where the first Spanish settlement of Mompox began. The current church was built between 1843 and 1931.",
+        "dato": "It is one of the town's three great squares, along with those of San Francisco and Santa Bárbara.",
+        "visita": "20 min",
+        "momento": "In the morning"
       },
       {
-        "title": "Magical realism and traditions",
-        "text": "The cemetery, its legends and Gabriel García Márquez's connection to Mompox as literary territory.",
-        "image": "media/images/que-ver/procesion-semana-santa.webp"
+        "lugar": "san-agustin",
+        "cat": "templos",
+        "historia": "Built in 1606 next to the Augustinian convent, it was made a minor basilica in 2012.",
+        "dato": "It keeps the Holy Sepulchre and a Holy Christ that, according to tradition, came from Quito.",
+        "visita": "20 min"
       },
       {
-        "title": "Momposino filigree",
-        "text": "Goldsmiths weave silver threads by hand. Visit workshops and watch a piece of jewelry take shape.",
-        "image": "media/images/filigrana.jpg"
+        "lugar": "san-francisco",
+        "cat": "templos",
+        "historia": "It was first built in 1564, and Friar Francisco Gonzaga founded the convent in 1580.",
+        "dato": "It is considered the oldest of the churches of Mompox.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "santo-domingo",
+        "cat": "templos",
+        "historia": "A colonial church on the way to the cemetery, with gilded altarpieces and the image of Saint Louis Bertrand.",
+        "dato": "Next to the original church stood the Tribunal of the Holy Office of the Inquisition, destroyed during the Independence era.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "albarrada",
+        "cat": "rio",
+        "foto": "media/images/hero/hero-06-albarrada-rio.webp",
+        "historia": "For centuries this wall has protected the town from the Magdalena's floods, and today it is the riverside promenade.",
+        "dato": "On his way through Mompox, Alexander von Humboldt stayed in a house at the Portales de la Marquesa, on the Albarrada.",
+        "visita": "No rush",
+        "momento": "At sunset"
+      },
+      {
+        "lugar": "cienaga-pijino",
+        "cat": "rio",
+        "ilus": "media/illustrations/garza.webp",
+        "historia": "A wetland downriver explored by boat, among waterbirds, iguanas and howler monkeys.",
+        "dato": "The ride back usually meets the sunset over the Magdalena.",
+        "visita": "About 2 h",
+        "momento": "In the afternoon"
+      },
+      {
+        "lugar": "piedra-bolivar",
+        "cat": "memoria",
+        "historia": "It records the comings and goings of Simón Bolívar. In 1812 he recruited about 400 men here for the Admirable Campaign.",
+        "dato": "Mompox was the first town in Colombia to declare full independence from Spain, on August 6, 1810.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "cementerio",
+        "cat": "memoria",
+        "historia": "A colonial cemetery of white tombs, mausoleums and Masonic symbols, resting place of the town's historic families.",
+        "dato": "Dozens of cats 'guard' its tombs. They began arriving after the death of a young man the town called 'El Gato' (the Cat).",
+        "visita": "30–45 min",
+        "momento": "In the afternoon"
+      },
+      {
+        "lugar": "casa-cultura",
+        "cat": "memoria",
+        "historia": "A mansion on the Calle Real del Medio with exhibitions on the history of Mompox and its cultural program.",
+        "dato": "The Calle Real del Medio is one of the three streets running parallel to the river on which the town was laid out.",
+        "visita": "30 min"
+      },
+      {
+        "lugar": "tienda-filigrana",
+        "cat": "oficios",
+        "foto": "media/images/filigrana.jpg",
+        "historia": "Filigree arrived with colonial goldsmiths: ultra-fine threads of gold and silver woven by hand into jewelry.",
+        "dato": "It is a craft more than 300 years old, passed down within families from generation to generation.",
+        "visita": "20 min"
+      }
+    ],
+    "fuentesTitle": "Sources",
+    "fuentes": [
+      {
+        "label": "UNESCO — Centro histórico de Santa Cruz de Mompox",
+        "url": "https://whc.unesco.org/es/list/742"
+      },
+      {
+        "label": "Wikipedia — Santa Cruz de Mompox",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz_de_Mompox"
+      },
+      {
+        "label": "World Monuments Fund — Historic Center of Mompox",
+        "url": "https://www.wmf.org/node/13567"
+      },
+      {
+        "label": "Nomadic Niko — Iglesias de Mompox",
+        "url": "https://nomadicniko.com/2019/06/25/churches-in-mompox/"
+      },
+      {
+        "label": "Revista Agustiniana — San Agustín de Mompox, basílica",
+        "url": "https://revistas.agustinosvalladolid.es/index.php/archivo/article/download/1225/1235/1680"
+      },
+      {
+        "label": "El Heraldo — Los gatos del cementerio de Mompox",
+        "url": "https://www.elheraldo.co/bolivar/2017/10/18/pacto-con-el-diablo-gatos-cuidan-tumbas-en-el-cementerio-de-mompox-413343/"
+      },
+      {
+        "label": "Radio Nacional — Filigrana momposina",
+        "url": "https://radionacional.co/cultura/tradiciones/filigrana-hilos-que-tejen-historias-y-siglos-de-oro-en-mompox"
       }
     ]
   },

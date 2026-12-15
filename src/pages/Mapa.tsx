@@ -47,7 +47,10 @@ export default function Mapa() {
   const [mapReady, setMapReady] = useState(false)
   const [query, setQuery] = useState('')
   const [cat, setCat] = useState('todos')
-  const [selectedId, setSelectedId] = useState<string | null>(null)
+  // ?lugar=<id> abre el mapa con ese lugar seleccionado (enlaces desde Qué ver)
+  const [selectedId, setSelectedId] = useState<string | null>(() =>
+    typeof window === 'undefined' ? null : new URLSearchParams(window.location.search).get('lugar'),
+  )
   const [mobileView, setMobileView] = useState<MobileView>('mapa')
   const mappedPlaces = placesData.items.filter(
     (place): place is MappedPlace =>

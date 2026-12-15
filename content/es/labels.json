@@ -1498,27 +1498,147 @@
   },
   "queVer": {
     "title": "Qué ver",
-    "tagline": "Cuatro maneras de entender Mompox: su arquitectura, su río, sus tradiciones y sus manos artesanas.",
-    "sights": [
+    "eyebrow": "Álbum de Mompox",
+    "tagline": "Once láminas para coleccionar mientras recorres el pueblo. Voltea cada una para conocer su historia y márcala cuando la visites.",
+    "progreso": "{n} de {total} láminas",
+    "completo": "¡Álbum completo! Ya conoces Mompox de verdad.",
+    "reiniciar": "Vaciar el álbum",
+    "guardado": "Tu álbum se guarda en este navegador.",
+    "filtros": {
+      "todos": "Todas",
+      "templos": "Templos",
+      "memoria": "Memoria",
+      "rio": "Río",
+      "oficios": "Oficios"
+    },
+    "voltear": "Voltear",
+    "volver": "Volver al frente",
+    "historiaLabel": "Historia",
+    "datoLabel": "Dato curioso",
+    "visitaLabel": "Visita",
+    "momentoLabel": "Mejor momento",
+    "verMapa": "Ver en el mapa",
+    "marcar": "Ya la visité",
+    "marcada": "Visitada",
+    "laminaLabel": "Lámina",
+    "laminas": [
       {
-        "title": "Arquitectura colonial y religiosa",
-        "text": "Seis iglesias, calles empedradas y casonas de patios frescos. La torre octogonal de Santa Bárbara es única en América.",
-        "image": "media/images/que-ver/santa-barbara-atardecer.webp"
+        "lugar": "santa-barbara",
+        "cat": "templos",
+        "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
+        "historia": "La primera iglesia, de barro y paja, se terminó en 1613. El templo que ves hoy se completó en 1733.",
+        "dato": "Su torre barroca tiene un balcón, y la fachada está decorada con palmas, flores y leones.",
+        "visita": "20–30 min",
+        "momento": "Al atardecer"
       },
       {
-        "title": "Río Magdalena y ecoturismo",
-        "text": "Recorridos en canoa por las ciénagas, avistamiento de aves y atardeceres desde la albarrada.",
-        "image": "media/images/rio-magdalena.jpg"
+        "lugar": "concepcion",
+        "cat": "templos",
+        "foto": "media/images/hero/hero-02-inmaculada.webp",
+        "historia": "Está en la antigua Plaza Mayor, donde nació el primer asentamiento español de Mompox. El templo actual se levantó entre 1843 y 1931.",
+        "dato": "Es una de las tres grandes plazas de la ciudad, junto a las de San Francisco y Santa Bárbara.",
+        "visita": "20 min",
+        "momento": "En la mañana"
       },
       {
-        "title": "Realismo mágico y tradiciones",
-        "text": "El cementerio, sus leyendas y la huella de Gabriel García Márquez, que hizo de Mompox territorio literario.",
-        "image": "media/images/que-ver/procesion-semana-santa.webp"
+        "lugar": "san-agustin",
+        "cat": "templos",
+        "historia": "Construida en 1606 junto al convento de los agustinos, en 2012 fue elevada a basílica menor.",
+        "dato": "Custodia el Santo Sepulcro y un Santo Cristo que, según la tradición, llegó desde Quito.",
+        "visita": "20 min"
       },
       {
-        "title": "Filigrana momposina",
-        "text": "Orfebres que tejen hilos de plata a mano. Puedes entrar a los talleres y ver nacer una joya.",
-        "image": "media/images/filigrana.jpg"
+        "lugar": "san-francisco",
+        "cat": "templos",
+        "historia": "Su primera construcción es de 1564, y el convento lo fundó fray Francisco Gonzaga en 1580.",
+        "dato": "Se considera la más antigua de las iglesias de Mompox.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "santo-domingo",
+        "cat": "templos",
+        "historia": "Templo colonial en el camino hacia el cementerio, con retablos dorados y la imagen de San Luis Beltrán.",
+        "dato": "Junto a la iglesia original funcionó el Tribunal del Santo Oficio de la Inquisición, destruido en la época de la Independencia.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "albarrada",
+        "cat": "rio",
+        "foto": "media/images/hero/hero-06-albarrada-rio.webp",
+        "historia": "Es el muro que desde hace siglos protege a la ciudad de las crecientes del Magdalena, y hoy es su paseo frente al río.",
+        "dato": "En su paso por Mompox, Alexander von Humboldt se alojó en una casa de los Portales de la Marquesa, sobre la Albarrada.",
+        "visita": "Sin prisa",
+        "momento": "Al atardecer"
+      },
+      {
+        "lugar": "cienaga-pijino",
+        "cat": "rio",
+        "ilus": "media/illustrations/garza.webp",
+        "historia": "Humedal río abajo que se recorre en lancha, entre aves acuáticas, iguanas y monos aulladores.",
+        "dato": "El regreso suele coincidir con la puesta de sol sobre el Magdalena.",
+        "visita": "Unas 2 h",
+        "momento": "En la tarde"
+      },
+      {
+        "lugar": "piedra-bolivar",
+        "cat": "memoria",
+        "historia": "Recuerda las llegadas y salidas de Simón Bolívar. En 1812 reclutó aquí cerca de 400 momposinos para la Campaña Admirable.",
+        "dato": "Mompox fue el primer pueblo de Colombia en declarar su independencia absoluta de España, el 6 de agosto de 1810.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "cementerio",
+        "cat": "memoria",
+        "historia": "Cementerio colonial de tumbas blancas, mausoleos y símbolos masones, donde reposan familias históricas del pueblo.",
+        "dato": "Decenas de gatos «cuidan» sus tumbas. Empezaron a llegar tras la muerte de un joven al que en el pueblo llamaban «El Gato».",
+        "visita": "30–45 min",
+        "momento": "En la tarde"
+      },
+      {
+        "lugar": "casa-cultura",
+        "cat": "memoria",
+        "historia": "Casona sobre la Calle Real del Medio con exposiciones sobre la historia de Mompox y su agenda cultural.",
+        "dato": "La Calle Real del Medio es una de las tres calles paralelas al río sobre las que se trazó la ciudad.",
+        "visita": "30 min"
+      },
+      {
+        "lugar": "tienda-filigrana",
+        "cat": "oficios",
+        "foto": "media/images/filigrana.jpg",
+        "historia": "La filigrana llegó con los orfebres de la Colonia: hilos finísimos de oro y plata tejidos a mano hasta formar una joya.",
+        "dato": "Es un oficio de más de 300 años que se hereda en familia, de generación en generación.",
+        "visita": "20 min"
+      }
+    ],
+    "fuentesTitle": "Fuentes",
+    "fuentes": [
+      {
+        "label": "UNESCO — Centro histórico de Santa Cruz de Mompox",
+        "url": "https://whc.unesco.org/es/list/742"
+      },
+      {
+        "label": "Wikipedia — Santa Cruz de Mompox",
+        "url": "https://en.wikipedia.org/wiki/Santa_Cruz_de_Mompox"
+      },
+      {
+        "label": "World Monuments Fund — Centro histórico de Mompox",
+        "url": "https://www.wmf.org/node/13567"
+      },
+      {
+        "label": "Nomadic Niko — Iglesias de Mompox",
+        "url": "https://nomadicniko.com/2019/06/25/churches-in-mompox/"
+      },
+      {
+        "label": "Revista Agustiniana — San Agustín de Mompox, basílica",
+        "url": "https://revistas.agustinosvalladolid.es/index.php/archivo/article/download/1225/1235/1680"
+      },
+      {
+        "label": "El Heraldo — Los gatos del cementerio de Mompox",
+        "url": "https://www.elheraldo.co/bolivar/2017/10/18/pacto-con-el-diablo-gatos-cuidan-tumbas-en-el-cementerio-de-mompox-413343/"
+      },
+      {
+        "label": "Radio Nacional — Filigrana momposina",
+        "url": "https://radionacional.co/cultura/tradiciones/filigrana-hilos-que-tejen-historias-y-siglos-de-oro-en-mompox"
       }
     ]
   },
