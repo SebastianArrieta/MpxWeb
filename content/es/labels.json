@@ -420,7 +420,204 @@
     "simbolosEyebrow": "Identidad",
     "simbolosTitle": "Símbolos de Mompox",
     "simbolosIntro": "La bandera, el escudo y el himno que dan identidad a Santa Cruz de Mompox, junto con los datos esenciales del municipio.",
-    "creditos": "Créditos"
+    "creditos": "Créditos",
+    "relato": {
+      "ariaLabel": "Relato de la historia de Santa Cruz de Mompox",
+      "scrollCue": "Desliza",
+      "cta": "Qué ver en Mompox",
+      "credits": "Fotografías vía Wikimedia Commons: «Bootsfahrt am Rio Magdalena» 16, 21 y 26 de Burkhard Mücke (CC BY-SA 4.0); «Albarrada del rio» de cesar pineda (CC BY-SA 3.0); «Antiguo mercado Mompox 01» de Yair Alfonso Murillo Rincón (CC BY-SA 4.0); «Baile de cumbia en Fiestas de independencia de Colombia, Mompox, Bolívar» de NatalyG2 (CC BY-SA 4.0). Mapa: «Carte du Rio Grande de la Magdalena», de Alexander von Humboldt (dominio público).",
+      "scenes": [
+        {
+          "image": "",
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "chapter": "La filigrana",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "Santa Cruz de Mompox",
+              "text": "Aquí todo se teje fino.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Como el oro de su filigrana. Como su historia. Entra.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/rio-ramas-ceiba.jpg",
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "chapter": "El río",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Antes de la ciudad, estaba el río.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "El Magdalena: selva a lado y lado y agua color de tierra.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/rio-lancha.jpg",
+          "focal": [
+            0.4,
+            0.44
+          ],
+          "chapter": "El río",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Por aquí subía y bajaba casi todo.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Mercancías, noticias y viajeros: Mompox era parada obligada del Magdalena.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/albarrada-rio.jpg",
+          "focal": [
+            0.14,
+            0.62
+          ],
+          "chapter": "El origen",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "1537",
+              "text": "Una isla entre brazos del río.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Según la tradición, la villa nace el 3 de mayo, tras la batalla contra el cacique Kimbay.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/mercado-antiguo.jpg",
+          "focal": [
+            0.53,
+            0.58
+          ],
+          "chapter": "El esplendor",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "Siglos XVII y XVIII",
+              "text": "El río la hizo rica.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Comercio, templos y conventos levantan una de las villas más prósperas del Caribe.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/mompox-casas-coloniales.jpg",
+          "focal": [
+            0.31,
+            0.55
+          ],
+          "chapter": "La rebeldía",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "6 de agosto de 1810",
+              "text": "Y la riqueza la volvió rebelde.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "«Si a Caracas debo la vida, a Mompox debo la gloria.» — Simón Bolívar",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/mapa-humboldt-mompox.jpg",
+          "focal": [
+            0.53,
+            0.52
+          ],
+          "chapter": "El silencio",
+          "map": true,
+          "lines": [
+            {
+              "kicker": "Siglo XIX",
+              "text": "Un día, el río se fue.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Desde mediados del siglo XIX, los sedimentos fueron cerrando el brazo de Mompox y la navegación buscó otro cauce. La ciudad se quedó sola.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/ceiba-albarrada.jpg",
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "chapter": "La memoria",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Y en ese silencio, se quedó quieta.",
+              "big": true
+            },
+            {
+              "kicker": "1959 · 1995",
+              "text": "Monumento Nacional y, después, Patrimonio de la Humanidad.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/cumbia-independencia.jpg",
+          "focal": [
+            0.5,
+            0.45
+          ],
+          "chapter": "Hoy",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Pero nunca dejó de bailar.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Ahora te toca recorrerla.",
+              "big": false
+            }
+          ]
+        }
+      ]
+    }
   },
   "timelineUi": {
     "close": "Cerrar",

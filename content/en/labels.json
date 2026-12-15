@@ -420,7 +420,204 @@
     "simbolosEyebrow": "Identity",
     "simbolosTitle": "Symbols of Mompox",
     "simbolosIntro": "The flag, the coat of arms and the anthem that give identity to Santa Cruz de Mompox, together with the essential facts of the municipality.",
-    "creditos": "Credits"
+    "creditos": "Credits",
+    "relato": {
+      "ariaLabel": "The story of Santa Cruz de Mompox",
+      "scrollCue": "Scroll",
+      "cta": "What to see in Mompox",
+      "credits": "Photographs via Wikimedia Commons: “Bootsfahrt am Rio Magdalena” 16, 21 and 26 by Burkhard Mücke (CC BY-SA 4.0); “Albarrada del rio” by cesar pineda (CC BY-SA 3.0); “Antiguo mercado Mompox 01” by Yair Alfonso Murillo Rincón (CC BY-SA 4.0); “Baile de cumbia en Fiestas de independencia de Colombia, Mompox, Bolívar” by NatalyG2 (CC BY-SA 4.0). Map: “Carte du Rio Grande de la Magdalena” by Alexander von Humboldt (public domain).",
+      "scenes": [
+        {
+          "image": "",
+          "focal": [
+            0.5,
+            0.5
+          ],
+          "chapter": "The filigree",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "Santa Cruz de Mompox",
+              "text": "Here, everything is finely woven.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Like the gold of its filigree. Like its history. Step in.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/rio-ramas-ceiba.jpg",
+          "focal": [
+            0.5,
+            0.42
+          ],
+          "chapter": "The river",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Before the town, there was the river.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "The Magdalena: jungle on both banks and water the colour of earth.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/rio-lancha.jpg",
+          "focal": [
+            0.4,
+            0.44
+          ],
+          "chapter": "The river",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "Almost everything came up and down this way.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Goods, news and travellers: Mompox was a required stop on the Magdalena.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/albarrada-rio.jpg",
+          "focal": [
+            0.14,
+            0.62
+          ],
+          "chapter": "The origin",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "1537",
+              "text": "An island between arms of the river.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "According to tradition, the town was founded on 3 May, after the battle against the cacique Kimbay.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/mercado-antiguo.jpg",
+          "focal": [
+            0.53,
+            0.58
+          ],
+          "chapter": "The golden age",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "17th and 18th centuries",
+              "text": "The river made it rich.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Trade, churches and convents raised one of the most prosperous towns in the Caribbean.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/mompox-casas-coloniales.jpg",
+          "focal": [
+            0.31,
+            0.55
+          ],
+          "chapter": "The rebellion",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "6 August 1810",
+              "text": "And wealth made it rebellious.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "“If to Caracas I owe my life, to Mompox I owe my glory.” — Simón Bolívar",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/mapa-humboldt-mompox.jpg",
+          "focal": [
+            0.53,
+            0.52
+          ],
+          "chapter": "The silence",
+          "map": true,
+          "lines": [
+            {
+              "kicker": "19th century",
+              "text": "One day, the river left.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "From the mid-19th century, sediment slowly closed the Mompox arm and boats took another channel. The town was left alone.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/ceiba-albarrada.jpg",
+          "focal": [
+            0.6,
+            0.5
+          ],
+          "chapter": "The memory",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "And in that silence, it stood still.",
+              "big": true
+            },
+            {
+              "kicker": "1959 · 1995",
+              "text": "National Monument, and later a World Heritage Site.",
+              "big": false
+            }
+          ]
+        },
+        {
+          "image": "media/images/historia/cumbia-independencia.jpg",
+          "focal": [
+            0.5,
+            0.45
+          ],
+          "chapter": "Today",
+          "map": false,
+          "lines": [
+            {
+              "kicker": "",
+              "text": "But it never stopped dancing.",
+              "big": true
+            },
+            {
+              "kicker": "",
+              "text": "Now it is your turn to walk it.",
+              "big": false
+            }
+          ]
+        }
+      ]
+    }
   },
   "timelineUi": {
     "close": "Close",
