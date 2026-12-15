@@ -988,7 +988,7 @@
   },
   "comoLlegarPagina": {
     "title": "Getting to Mompox",
-    "tagline": "Mompox lies in the Bolívar department, on the banks of the Magdalena River. Getting here is part of the adventure.",
+    "tagline": "Mompox sits on an island in the Magdalena River, in Bolívar, and getting there is easier than it looks: by road from the coast or on a direct flight from Medellín.",
     "ctaMapa": "View hotels and services on the map",
     "nota": "Routes, frequencies, fares and schedules can change. This guide is for orientation only: confirm every trip directly with the operator or terminal before traveling.",
     "empresasTitle": "Operators to check",
@@ -997,16 +997,30 @@
       {
         "nombre": "SATENA",
         "tipo": "Regional flights",
-        "detalle": "Check flights to Mompox, available departure cities, operating days and baggage allowance.",
+        "detalle": "Direct flight Medellín (Olaya Herrera) – Mompox (San Bernardo). Check operating days and included baggage.",
         "web": "https://www.satena.com/",
         "webLabel": "Check SATENA"
       },
       {
+        "nombre": "Unitransco",
+        "tipo": "Direct bus",
+        "detalle": "Direct bus between the Cartagena terminal and Mompox; it also runs from Barranquilla and Santa Marta.",
+        "web": "https://www.unitransco.com/",
+        "webLabel": "Check Unitransco"
+      },
+      {
         "nombre": "Expreso Brasilia",
         "tipo": "Ground transportation",
-        "detalle": "Check options from Cartagena, Barranquilla, Santa Marta and other terminals, as well as possible connections to Mompox.",
+        "detalle": "Check departures from Cartagena, Barranquilla, Santa Marta or Medellín, and whether the trip is direct or with a connection.",
         "web": "https://www.expresobrasilia.com/",
         "webLabel": "Check Brasilia"
+      },
+      {
+        "nombre": "Rápido Ochoa",
+        "tipo": "Direct bus",
+        "detalle": "Direct bus from Medellín's North Terminal to Mompox.",
+        "web": "https://www.rapidoochoa.com.co/",
+        "webLabel": "Check Rápido Ochoa"
       },
       {
         "nombre": "Coopetran",
@@ -1016,55 +1030,141 @@
         "webLabel": "Check Coopetran"
       }
     ],
-    "secciones": [
+    "ctaGuia": "Weather, money, local food and more tips in the Practical guide",
+    "eyebrow": "Heading to Mompox",
+    "senal": "Mompox",
+    "mapaEyebrow": "Pick where you're leaving from",
+    "mapaTitle": "Your route to Mompox",
+    "mapaNota": "Approximate diagram, not to scale.",
+    "tiempoLabel": "How to get there and how long it takes",
+    "rutaLabel": "The route",
+    "origenes": [
       {
-        "title": "Where it is",
-        "items": [
-          "About 300 km from Cartagena and around 250 km from Barranquilla.",
-          "An island town surrounded by wetlands and rivers in the Bolívar department."
+        "id": "cartagena",
+        "nombre": "Cartagena",
+        "texto": "Absolutely! A direct bus leaves the Cartagena bus terminal for Mompox, and by car the best route goes to Magangué and crosses the Magdalena River on the Yatí–Bodega bridge. You reach the island by road, with no transfers.",
+        "ruta": [
+          "Cartagena",
+          "Magangué",
+          "Yatí–Bodega bridge",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Direct bus or car",
+            "tiempo": "5 to 6 h"
+          }
         ]
       },
       {
-        "title": "From Cartagena",
-        "items": [
-          "A common route is a bus from Cartagena terminal toward Magangué or Mompox.",
-          "The road journey can take 4 to 6 hours depending on vehicle and season.",
-          "You can also combine a bus trip with a river boat."
+        "id": "barranquilla",
+        "nombre": "Barranquilla",
+        "texto": "There are daily buses from the Barranquilla terminal to Mompox. By car you can also drive all the way to the island, crossing the Magdalena on the bridges.",
+        "ruta": [
+          "Barranquilla",
+          "Road south",
+          "Bridges over the Magdalena",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Bus or car",
+            "tiempo": "6 to 7 h"
+          }
         ]
       },
       {
-        "title": "From Barranquilla or Santa Marta",
-        "items": [
-          "Take a bus toward Magangué or El Banco, then continue by bus or alternative transport to Mompox.",
-          "Allow 5 to 7 hours in total depending on connections."
+        "id": "santa-marta",
+        "nombre": "Santa Marta",
+        "texto": "From Santa Marta there are buses and door-to-door shuttles to Mompox. Ask at the terminal for the direct departure or the connection that suits you best.",
+        "ruta": [
+          "Santa Marta",
+          "Caribbean highway",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "bus",
+            "label": "Bus or door-to-door shuttle",
+            "tiempo": "7 to 9 h"
+          }
         ]
       },
       {
-        "title": "From Bogotá",
-        "items": [
-          "Check for direct flights to Mompox, or fly to Cartagena, Montería or Corozal and continue by road.",
-          "The air-and-road connection usually takes 5 to 8 hours, depending on connections and availability."
+        "id": "medellin",
+        "nombre": "Medellín",
+        "texto": "You have two options. The fastest is SATENA's direct flight from Olaya Herrera airport to San Bernardo airport in Mompox, a few minutes from the historic center; it operates several days a week. If you prefer the road, there's a direct bus from the North Terminal.",
+        "ruta": [
+          "Olaya Herrera (Medellín)",
+          "SATENA flight",
+          "San Bernardo (Mompox)"
+        ],
+        "opciones": [
+          {
+            "tipo": "avion",
+            "label": "Direct flight (SATENA)",
+            "tiempo": "1 h 20 min"
+          },
+          {
+            "tipo": "bus",
+            "label": "Direct bus",
+            "tiempo": "12 to 13 h"
+          }
         ]
       },
       {
-        "title": "By air and by river",
-        "items": [
-          "Check with SATENA for available flights from your city on your travel dates.",
-          "You can also combine a bus with river transportation depending on the connection point and river levels.",
-          "Always ask for the exact arrival point and the final transfer into central Mompox."
-        ]
-      },
-      {
-        "title": "Practical tips",
-        "items": [
-          "Book accommodation early during peak season, including Holy Week and the Jazz Festival.",
-          "Bring cash: not every shop accepts cards.",
-          "Pack light clothing, sunscreen, insect repellent and comfortable shoes for cobbled streets.",
-          "Check bus schedules before traveling; they vary by season."
+        "id": "bogota",
+        "nombre": "Bogotá",
+        "texto": "The easiest way is to fly to Medellín and take SATENA's direct flight to Mompox; you can also fly to Cartagena and continue about 5 to 6 hours by road. If you'd rather go overland, there are buses and the drive takes about 13 to 15 hours.",
+        "ruta": [
+          "Bogotá",
+          "Medellín or Cartagena",
+          "Mompox"
+        ],
+        "opciones": [
+          {
+            "tipo": "avion",
+            "label": "Flight to Medellín + flight to Mompox",
+            "tiempo": "Depends on the connection"
+          },
+          {
+            "tipo": "bus",
+            "label": "Bus or car",
+            "tiempo": "13 to 15 h"
+          }
         ]
       }
     ],
-    "ctaGuia": "Weather, money, local food and more tips in the Practical guide"
+    "mediosEyebrow": "Choose how to travel",
+    "mediosTitle": "By land or by air",
+    "medios": [
+      {
+        "id": "carretera",
+        "title": "By road",
+        "text": "The most common option. There are direct buses from Cartagena, Barranquilla and Medellín, and the island connects by bridges across the Magdalena."
+      },
+      {
+        "id": "aire",
+        "title": "By air",
+        "text": "SATENA flies direct from Medellín (Olaya Herrera) to Mompox (San Bernardo) in about 1 h 20 min. Days and times change: check them when you book."
+      }
+    ],
+    "consejosTitle": "Before you set off",
+    "consejos": [
+      "Check schedules and buy your ticket in advance in high season.",
+      "Bring cash for the last stretch and for the town.",
+      "Water, sunglasses and a snack for the road.",
+      "Once you arrive, the whole center is walkable."
+    ],
+    "mar": "Caribbean Sea",
+    "rio": "Magdalena River",
+    "lejos": "far away",
+    "iconos": {
+      "bus": "By bus or car",
+      "avion": "By plane"
+    }
   },
   "itinerariosPagina": {
     "title": "Suggested itineraries",
@@ -1428,11 +1528,11 @@
     "faq": [
       {
         "q": "How many days do I need in Mompox?",
-        "a": "At least two days with one night. Getting there from the coast takes more than five hours by road, so it is worth staying at least one night to see the town at an easy pace and enjoy sunset on the river. Itineraries has routes for one and two days."
+        "a": "One day is enough to walk the historic center, but two days with a night is ideal: you'll catch the sunset on the river and see the town at an easy pace once the heat drops. Itineraries has routes for one and two days."
       },
       {
         "q": "Can I visit as a day trip from Cartagena?",
-        "a": "It is possible, but we do not recommend it: it is about 270 km and more than five hours each way. You would spend most of the day on the road."
+        "a": "Of course! It's about 5 to 6 hours by road. The best route goes from Cartagena to Magangué and crosses the Magdalena River on the Yatí–Bodega bridge to Mompox, and there's also a direct bus from the Cartagena terminal. You choose when to leave; and if the river sunset wins you over, stay the night."
       },
       {
         "q": "When is the best time to go?",

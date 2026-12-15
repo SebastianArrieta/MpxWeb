@@ -17,6 +17,7 @@ import './styles/semana-santa.css'
 import './styles/marchas.css'
 import './styles/portada.css'
 import './styles/guia.css'
+import './styles/como-llegar.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
