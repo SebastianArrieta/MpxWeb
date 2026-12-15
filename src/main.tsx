@@ -18,6 +18,7 @@ import './styles/marchas.css'
 import './styles/portada.css'
 import './styles/guia.css'
 import './styles/como-llegar.css'
+import './styles/itinerarios.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

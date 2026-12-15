@@ -1167,83 +1167,135 @@
     }
   },
   "itinerariosPagina": {
+    "eyebrow": "Walker's map",
     "title": "Suggested itineraries",
-    "tagline": "Ready-made routes to make the most of Mompox, whatever time you have.",
-    "ctaMapa": "See these places on the map",
+    "tagline": "Mompox is explored on foot. Choose how much time you have and follow the route drawn on the map of the historic center.",
+    "ctaMapa": "Open the full map",
+    "planoNota": "Approximate map of the historic center. Stops are shown at their real location.",
+    "planoRio": "Magdalena River",
+    "planoEscala": "100 m",
+    "fueraPlano": "off the map",
+    "momentos": {
+      "manana": "Morning",
+      "mediodia": "Midday",
+      "tarde": "Afternoon",
+      "atardecer": "Sunset",
+      "noche": "Evening"
+    },
     "rutas": [
       {
-        "titulo": "Mompox in 1 day",
-        "duracion": "6 to 8 hours",
-        "paradas": [
+        "id": "un-dia",
+        "tab": "One day",
+        "titulo": "Mompox in one day",
+        "resumen": "On foot, from the tower of Santa Bárbara to sunset on the Albarrada.",
+        "dias": [
           {
-            "nombre": "Church of Santa Bárbara and its octagonal tower",
-            "nota": "Begin among the facades and streets of the historic center."
-          },
-          {
-            "nombre": "La Albarrada street and the Magdalena River",
-            "nota": "Walk along the river and learn how it shaped the town."
-          },
-          {
-            "nombre": "Caribbean lunch",
-            "nota": "Take a break to taste regional flavors."
-          },
-          {
-            "nombre": "Filigree workshop",
-            "nota": "See the local goldsmithing craft at work."
-          },
-          {
-            "nombre": "Sunset from La Albarrada",
-            "nota": "End the day facing the Magdalena."
+            "paradas": [
+              {
+                "lugar": "santa-barbara",
+                "momento": "manana",
+                "nota": "Start here: the postcard of Mompox."
+              },
+              {
+                "lugar": "albarrada",
+                "momento": "manana",
+                "nota": "Walk north along the riverbank."
+              },
+              {
+                "lugar": "san-agustin",
+                "momento": "manana",
+                "nota": ""
+              },
+              {
+                "lugar": "piedra-bolivar",
+                "momento": "manana",
+                "nota": ""
+              },
+              {
+                "lugar": "plaza-concepcion",
+                "momento": "mediodia",
+                "nota": "With the Church of the Concepción in front."
+              },
+              {
+                "lugar": "",
+                "nombre": "Lunch",
+                "momento": "mediodia",
+                "nota": "There are places to eat around the square: see them on the map."
+              },
+              {
+                "lugar": "tienda-filigrana",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "santo-domingo",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "cementerio",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "albarrada",
+                "momento": "atardecer",
+                "nota": "Head back to the riverbank to watch the sun go down."
+              }
+            ]
           }
         ]
       },
       {
-        "titulo": "Mompox in 2 days",
-        "duracion": "Weekend",
-        "paradas": [
+        "id": "dos-dias",
+        "tab": "Two days",
+        "titulo": "Mompox in two days",
+        "resumen": "Day one, the center on foot; day two, the marsh and the north of town.",
+        "dias": [
           {
-            "nombre": "Day 1: historic center",
-            "nota": "Churches, filigree and colonial architecture."
+            "titulo": "Day 1",
+            "ref": "un-dia",
+            "texto": "Follow the one-day route."
           },
           {
-            "nombre": "Day 1: local dinner",
-            "nota": "Discover Momposino cuisine."
-          },
-          {
-            "nombre": "Day 2: Magdalena River",
-            "nota": "Plan a canoe trip along the river."
-          },
-          {
-            "nombre": "Day 2: Pijiño wetlands",
-            "nota": "Ask about local birdwatching options."
-          },
-          {
-            "nombre": "Day 2: catch-of-the-day lunch",
-            "nota": "Check availability when you arrive."
+            "titulo": "Day 2",
+            "paradas": [
+              {
+                "lugar": "cienaga-pijino",
+                "momento": "manana",
+                "nota": "Boat tour with a local guide."
+              },
+              {
+                "lugar": "san-francisco",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "casa-cultura",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "plaza-concepcion",
+                "momento": "noche",
+                "nota": "The square at night, once the heat drops."
+              }
+            ]
           }
         ]
+      }
+    ],
+    "verRuta": "See the one-day route",
+    "fiestasTitle": "Going during Holy Week or the Jazz Festival?",
+    "fiestasText": "Those days the town changes pace: plan your walk around the program.",
+    "fiestasLinks": [
+      {
+        "to": "/semana-santa",
+        "label": "Holy Week"
       },
       {
-        "titulo": "Cultural weekend",
-        "duracion": "Seasonal",
-        "paradas": [
-          {
-            "nombre": "Arrive a day early",
-            "nota": "Book accommodation ahead for Holy Week and the Jazz Festival."
-          },
-          {
-            "nombre": "Procession or concert",
-            "nota": "Choose according to the event calendar and official program."
-          },
-          {
-            "nombre": "Morning city tour",
-            "nota": "Explore the historic center with a local guide."
-          },
-          {
-            "nombre": "Filigree workshop",
-            "nota": "Discover the town's artisan craft."
-          }
-        ]
+        "to": "/festival-jazz",
+        "label": "Jazz Festival"
       }
     ]
   },

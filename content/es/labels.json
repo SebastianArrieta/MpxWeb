@@ -1167,83 +1167,135 @@
     }
   },
   "itinerariosPagina": {
+    "eyebrow": "Plano del caminante",
     "title": "Itinerarios sugeridos",
-    "tagline": "Rutas listas para aprovechar Mompox según el tiempo que tengas.",
-    "ctaMapa": "Ver estos lugares en el mapa",
+    "tagline": "Mompox se recorre a pie. Elige cuánto tiempo tienes y sigue la ruta trazada sobre el plano del centro histórico.",
+    "ctaMapa": "Abrir el mapa completo",
+    "planoNota": "Plano orientativo del centro histórico. Las paradas están en su ubicación real.",
+    "planoRio": "Río Magdalena",
+    "planoEscala": "100 m",
+    "fueraPlano": "fuera del plano",
+    "momentos": {
+      "manana": "Mañana",
+      "mediodia": "Mediodía",
+      "tarde": "Tarde",
+      "atardecer": "Atardecer",
+      "noche": "Noche"
+    },
     "rutas": [
       {
-        "titulo": "Mompox en 1 día",
-        "duracion": "6 a 8 horas",
-        "paradas": [
+        "id": "un-dia",
+        "tab": "Un día",
+        "titulo": "Mompox en un día",
+        "resumen": "A pie, de la torre de Santa Bárbara al atardecer en la Albarrada.",
+        "dias": [
           {
-            "nombre": "Iglesia de Santa Bárbara y su torre octogonal",
-            "nota": "Empieza entre las fachadas y las calles del centro histórico."
-          },
-          {
-            "nombre": "Calle de la Albarrada y el río Magdalena",
-            "nota": "Camina junto a la ribera y conoce la relación del pueblo con el río."
-          },
-          {
-            "nombre": "Almuerzo costeño",
-            "nota": "Haz una pausa para probar sabores de la región."
-          },
-          {
-            "nombre": "Taller de filigrana",
-            "nota": "Observa el oficio artesanal de la orfebrería momposina."
-          },
-          {
-            "nombre": "Atardecer desde la albarrada",
-            "nota": "Cierra el recorrido frente al Magdalena."
+            "paradas": [
+              {
+                "lugar": "santa-barbara",
+                "momento": "manana",
+                "nota": "Empieza aquí: la postal de Mompox."
+              },
+              {
+                "lugar": "albarrada",
+                "momento": "manana",
+                "nota": "Camina la orilla hacia el norte."
+              },
+              {
+                "lugar": "san-agustin",
+                "momento": "manana",
+                "nota": ""
+              },
+              {
+                "lugar": "piedra-bolivar",
+                "momento": "manana",
+                "nota": ""
+              },
+              {
+                "lugar": "plaza-concepcion",
+                "momento": "mediodia",
+                "nota": "Con la Iglesia de la Concepción al frente."
+              },
+              {
+                "lugar": "",
+                "nombre": "Almuerzo",
+                "momento": "mediodia",
+                "nota": "Alrededor de la plaza hay dónde comer: míralos en el mapa."
+              },
+              {
+                "lugar": "tienda-filigrana",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "santo-domingo",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "cementerio",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "albarrada",
+                "momento": "atardecer",
+                "nota": "Vuelve a la orilla para ver caer el sol."
+              }
+            ]
           }
         ]
       },
       {
-        "titulo": "Mompox en 2 días",
-        "duracion": "Fin de semana",
-        "paradas": [
+        "id": "dos-dias",
+        "tab": "Dos días",
+        "titulo": "Mompox en dos días",
+        "resumen": "El primer día, el centro a pie; el segundo, la ciénaga y el norte del pueblo.",
+        "dias": [
           {
-            "nombre": "Día 1: centro histórico",
-            "nota": "Iglesias, filigrana y arquitectura colonial."
+            "titulo": "Día 1",
+            "ref": "un-dia",
+            "texto": "Haz la ruta de un día."
           },
           {
-            "nombre": "Día 1: cena típica",
-            "nota": "Descubre la gastronomía momposina."
-          },
-          {
-            "nombre": "Día 2: río Magdalena",
-            "nota": "Planea una salida en canoa por el río."
-          },
-          {
-            "nombre": "Día 2: ciénaga de Pijiño",
-            "nota": "Pregunta por las opciones de avistamiento de aves."
-          },
-          {
-            "nombre": "Día 2: almuerzo de pesca del día",
-            "nota": "Consulta la disponibilidad al llegar."
+            "titulo": "Día 2",
+            "paradas": [
+              {
+                "lugar": "cienaga-pijino",
+                "momento": "manana",
+                "nota": "Tour en lancha con guía local."
+              },
+              {
+                "lugar": "san-francisco",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "casa-cultura",
+                "momento": "tarde",
+                "nota": ""
+              },
+              {
+                "lugar": "plaza-concepcion",
+                "momento": "noche",
+                "nota": "La plaza de noche, cuando baja el calor."
+              }
+            ]
           }
         ]
+      }
+    ],
+    "verRuta": "Ver la ruta de un día",
+    "fiestasTitle": "¿Vas en Semana Santa o en el Festival de Jazz?",
+    "fiestasText": "Esos días el pueblo cambia de ritmo: arma tu recorrido alrededor de la programación.",
+    "fiestasLinks": [
+      {
+        "to": "/semana-santa",
+        "label": "Semana Santa"
       },
       {
-        "titulo": "Fin de semana cultural",
-        "duracion": "Según temporada",
-        "paradas": [
-          {
-            "nombre": "Llega un día antes",
-            "nota": "En Semana Santa y Jazz, anticipa la reserva de alojamiento."
-          },
-          {
-            "nombre": "Procesión o concierto",
-            "nota": "Elige según el calendario del evento y la programación oficial."
-          },
-          {
-            "nombre": "City tour por la mañana",
-            "nota": "Recorre el centro histórico con guía local."
-          },
-          {
-            "nombre": "Taller de filigrana",
-            "nota": "Conoce el oficio artesanal de la ciudad."
-          }
-        ]
+        "to": "/festival-jazz",
+        "label": "Festival de Jazz"
       }
     ]
   },
