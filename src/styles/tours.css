@@ -142,24 +142,14 @@
   box-shadow: 0 6px 12px rgba(30, 20, 12, 0.2);
 }
 
-/* ---------- Muelle con el planchón ---------- */
+/* ---------- Muelle con los planchones (acuarela) ---------- */
 .tb-muelle { margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; }
-.tb-muelle svg {
+.tb-muelle__grande {
   display: block;
   width: 100%;
-  height: clamp(200px, 26vw, 330px);
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--border);
-  box-shadow: 0 14px 30px rgba(40, 28, 18, 0.14);
+  height: auto;
 }
-.tb-muelle figcaption { margin-top: 0.6rem; font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--muted-foreground); }
-.planchon__bote { transform-box: view-box; transform-origin: 620px 230px; animation: pl-mecer 5s ease-in-out infinite; }
-.planchon__canoa { transform-box: view-box; transform-origin: 776px 258px; animation: pl-mecer 4s ease-in-out infinite reverse; }
-.planchon__reflejo { animation: pl-reflejo 5s ease-in-out infinite; }
-.planchon__ondas { animation: pl-ondas 9s linear infinite; }
-@keyframes pl-mecer { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(2.5px) rotate(0.35deg); } }
-@keyframes pl-reflejo { 0%, 100% { transform: scaleY(1); } 50% { transform: translateY(2px) scaleY(0.9); } }
-@keyframes pl-ondas { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+.tb-muelle figcaption { margin-top: 0.4rem; text-align: center; font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--muted-foreground); }
 
 /* ---------- Tablero de corcho ---------- */
 .tb-corcho-wrap { margin: clamp(4rem, 8vw, 6rem) 0 0; }
@@ -282,10 +272,6 @@
   .tb-funcion__cta { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .planchon__bote,
-  .planchon__canoa,
-  .planchon__reflejo,
-  .planchon__ondas { animation: none; }
   .tb-nota,
   .tb-funcion__play { transition: none; }
 }
