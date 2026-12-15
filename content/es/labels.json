@@ -1875,7 +1875,13 @@
           "detail": "Salida para conocer la ciénaga y su entorno natural. Consulta directamente la duración, el precio, el punto de encuentro y lo que incluye."
         }
       ]
-    }
+    },
+    "eyebrow": "Mompox · Experiencias locales",
+    "pizarraTitle": "Salidas de la tarde",
+    "pizarraNota": "Pregunta por duración, precio y punto de encuentro antes de reservar.",
+    "presencialesLead": "Recorridos con guías del pueblo. Escríbenos y armamos el plan contigo.",
+    "virtualesLead": "Para conocer Mompox antes de llegar, o para volver a él desde donde estés.",
+    "verTour": "Ver"
   },
   "autor": {
     "title": "Sobre nosotros",
