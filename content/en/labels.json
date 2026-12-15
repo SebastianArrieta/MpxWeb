@@ -1503,7 +1503,195 @@
         "url": "https://colombia.travel/en/mompox/take-daytrip-pijino"
       }
     ],
-    "cta": "See the town map"
+    "cta": "See the town map",
+    "heroImage": "media/images/mompox-albarrada.jpg",
+    "esencialTitle": "The essentials at a glance",
+    "esencial": [
+      {
+        "valor": "34 °C",
+        "label": "Hot all year",
+        "nota": "Walk early or once the sun goes down."
+      },
+      {
+        "valor": "2 days",
+        "label": "Recommended minimum",
+        "nota": "With one night for the sunset on the river."
+      },
+      {
+        "valor": "Cash",
+        "label": "Bring pesos",
+        "nota": "There are few ATMs and they run out."
+      },
+      {
+        "valor": "On foot",
+        "label": "The center is walkable",
+        "nota": "Everything is a few blocks away."
+      },
+      {
+        "valor": "Dec – Mar",
+        "label": "Dry season",
+        "nota": "These are the least rainy months."
+      }
+    ],
+    "cuandoEyebrow": "Pick your month",
+    "cuandoTitle": "When are you going?",
+    "cuandoLead": "Tap a month to see what Mompox is usually like: rain, how busy it gets and what's happening in town.",
+    "lluviaLabel": "Rain",
+    "genteLabel": "Visitors",
+    "niveles": {
+      "baja": "Low",
+      "media": "Normal",
+      "alta": "High"
+    },
+    "meses": [
+      {
+        "corto": "Jan",
+        "nombre": "January",
+        "lluvia": "baja",
+        "gente": "alta",
+        "nota": "Dry season and holidays: the town is lively and booking ahead is wise."
+      },
+      {
+        "corto": "Feb",
+        "nombre": "February",
+        "lluvia": "baja",
+        "gente": "baja",
+        "nota": "The hottest month, with highs near 38 °C, and one of the quietest."
+      },
+      {
+        "corto": "Mar",
+        "nombre": "March",
+        "lluvia": "baja",
+        "gente": "baja",
+        "nota": "Holy Week 2027: March 18 to 28, with the town full. Outside those dates, March is quiet.",
+        "evento": "Holy Week",
+        "to": "/semana-santa"
+      },
+      {
+        "corto": "Apr",
+        "nombre": "April",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "The dry months end. In some years Holy Week falls in April."
+      },
+      {
+        "corto": "May",
+        "nombre": "May",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "An in-between month: heat, some rain and the town at its usual pace."
+      },
+      {
+        "corto": "Jun",
+        "nombre": "June",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "An in-between month. Sunsets on the Albarrada are still the best plan."
+      },
+      {
+        "corto": "Jul",
+        "nombre": "July",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "An in-between month. A good time for the Pijiño marsh and its birds."
+      },
+      {
+        "corto": "Aug",
+        "nombre": "August",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "An in-between month, before the rainy season."
+      },
+      {
+        "corto": "Sep",
+        "nombre": "September",
+        "lluvia": "alta",
+        "gente": "alta",
+        "nota": "Jazz Festival month (in 2026 it ran September 3 to 5). The rains begin.",
+        "evento": "Jazz Festival",
+        "to": "/festival-jazz"
+      },
+      {
+        "corto": "Oct",
+        "nombre": "October",
+        "lluvia": "alta",
+        "gente": "baja",
+        "nota": "One of the rainiest and quietest months."
+      },
+      {
+        "corto": "Nov",
+        "nombre": "November",
+        "lluvia": "alta",
+        "gente": "media",
+        "nota": "Rainy, but the mildest month: highs around 32 °C."
+      },
+      {
+        "corto": "Dec",
+        "nombre": "December",
+        "lluvia": "baja",
+        "gente": "alta",
+        "nota": "The dry season and the holidays begin: book early."
+      }
+    ],
+    "eventoLabel": "See",
+    "seccionesEyebrow": "Before you arrive",
+    "seccionesTitle": "Good to know",
+    "verDetalles": "See details",
+    "claves": {
+      "clima": "Hot all year: walk early or once the sun goes down.",
+      "fechas": "Holy Week and the Jazz Festival fill the town: book months ahead.",
+      "comida": "Queso de capa, corozo wine and Mompox butifarra.",
+      "dinero": "Bring cash: ATMs are few and run out.",
+      "moverse": "The center is best explored on foot or by bike.",
+      "salud": "Hat, water, repellent and a yellow fever vaccine.",
+      "naturaleza": "A boat ride at sunset and the Pijiño marsh."
+    },
+    "maleta": {
+      "eyebrow": "Before you leave",
+      "title": "Your packing list for Mompox",
+      "lead": "Tick what you already have. It's saved in this browser.",
+      "progreso": "{n} of {total} ready",
+      "listo": "All set for Mompox!",
+      "reiniciar": "Start over",
+      "items": [
+        "Light cotton clothes",
+        "Hat or cap",
+        "Sunscreen",
+        "Insect repellent",
+        "Water bottle",
+        "Cash in pesos",
+        "Comfortable shoes for the cobblestones",
+        "Yellow fever vaccine (10 days before)",
+        "Lodging booked if you travel in high season"
+      ]
+    },
+    "postal": {
+      "matasellos": "Mompox · Bolívar",
+      "sello": "Colombia",
+      "pie": "Greetings from the Albarrada"
+    },
+    "pasaje": {
+      "titulo": "Ticket to Mompox",
+      "desde": "From",
+      "desdeValor": "Your city",
+      "hacia": "To",
+      "haciaValor": "Santa Cruz de Mompox",
+      "talon": "Bon voyage",
+      "clase": "Class: unhurried traveler"
+    },
+    "sellos": {
+      "clima": "Weather",
+      "fechas": "Dates",
+      "comida": "Flavors",
+      "dinero": "Money",
+      "moverse": "On foot",
+      "salud": "Health",
+      "naturaleza": "River"
+    },
+    "etiqueta": {
+      "titulo": "Luggage",
+      "destino": "Destination: Mompox"
+    }
   },
   "marchas": {
     "eyebrow": "Sound of the procession",
