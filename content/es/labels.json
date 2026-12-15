@@ -1568,7 +1568,7 @@
   "queVer": {
     "title": "Qué ver",
     "eyebrow": "Álbum de Mompox",
-    "tagline": "Once láminas para coleccionar mientras recorres el pueblo. Voltea cada una para conocer su historia y márcala cuando la visites.",
+    "tagline": "Láminas para coleccionar mientras recorres el pueblo. Voltea cada una para conocer su historia y márcala cuando la visites.",
     "progreso": "{n} de {total} láminas",
     "completo": "¡Álbum completo! Ya conoces Mompox de verdad.",
     "reiniciar": "Vaciar el álbum",
@@ -1631,11 +1631,27 @@
         "visita": "15–20 min"
       },
       {
+        "lugar": "san-juan-de-dios",
+        "cat": "templos",
+        "historia": "Fundada en 1550, perteneció al hospital vecino, que desde 1663 administró la orden de los Hermanos Hospitalarios.",
+        "dato": "Su hospital se considera el más antiguo de América que sigue funcionando en su edificio original.",
+        "visita": "15–20 min"
+      },
+      {
+        "lugar": "capilla-cementerio",
+        "cat": "templos",
+        "mapa": "cementerio",
+        "historia": "Está en el centro del cementerio, rodeada por muros de bóvedas blancas que llegan a apilarse de seis en seis.",
+        "dato": "Los gatos del cementerio se refugian en ella cuando llueve o el sol aprieta.",
+        "visita": "10 min",
+        "momento": "En la tarde"
+      },
+      {
         "lugar": "albarrada",
         "cat": "rio",
         "foto": "media/images/hero/hero-06-albarrada-rio.webp",
         "historia": "Es el muro que desde hace siglos protege a la ciudad de las crecientes del Magdalena, y hoy es su paseo frente al río.",
-        "dato": "En su paso por Mompox, Alexander von Humboldt se alojó en una casa de los Portales de la Marquesa, sobre la Albarrada.",
+        "dato": "Con la ola invernal de 2010, el Magdalena se llevó parte de los muros que llevaban cuatro siglos conteniendo el río.",
         "visita": "Sin prisa",
         "momento": "Al atardecer"
       },
@@ -1652,7 +1668,28 @@
         "lugar": "piedra-bolivar",
         "cat": "memoria",
         "historia": "Recuerda las llegadas y salidas de Simón Bolívar. En 1812 reclutó aquí cerca de 400 momposinos para la Campaña Admirable.",
-        "dato": "Mompox fue el primer pueblo de Colombia en declarar su independencia absoluta de España, el 6 de agosto de 1810.",
+        "dato": "La piedra guarda la bitácora de las ocho visitas del Libertador a Mompox.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "estatua-bolivar",
+        "cat": "memoria",
+        "historia": "Estatua del Libertador en el Parque Bolívar, con la inscripción «Mompox a Bolívar».",
+        "dato": "Cada 6 de agosto, el desfile por la independencia termina frente al monumento a Bolívar con honores militares y una ofrenda floral.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "cruz-libertad",
+        "cat": "memoria",
+        "historia": "En esta plaza los momposinos se reunieron el 6 de agosto de 1810 para declarar la independencia absoluta de España, al grito de «Ser libres o morir».",
+        "dato": "La bandera de Mompox, roja con una cruz blanca en el centro, viene de ese mismo año 1810.",
+        "visita": "10 min"
+      },
+      {
+        "lugar": "portales-marquesa",
+        "cat": "memoria",
+        "historia": "Dos casonas de finales del siglo XVII con patios interiores: en una vivió la marquesa de Torre Hoyos y en la otra el marqués de Santa Coa.",
+        "dato": "En su paso por Mompox, Alexander von Humboldt se alojó en una casa de estos portales.",
         "visita": "10 min"
       },
       {
@@ -1708,6 +1745,18 @@
       {
         "label": "Radio Nacional — Filigrana momposina",
         "url": "https://radionacional.co/cultura/tradiciones/filigrana-hilos-que-tejen-historias-y-siglos-de-oro-en-mompox"
+      },
+      {
+        "label": "Nomadic Niko — Centro histórico de Mompox",
+        "url": "https://nomadicniko.com/2019/06/25/mompox-historic-town-center/"
+      },
+      {
+        "label": "La República — Mompox, 600 casas coloniales",
+        "url": "https://www.larepublica.co/ocio/conozca-a-mompox-el-pueblo-con-600-casas-coloniales-y-escenario-del-festijazz-3952179"
+      },
+      {
+        "label": "Las2orillas — La Albarrada y la ola invernal de 2010",
+        "url": "https://www.las2orillas.co/?p=112816"
       }
     ]
   },

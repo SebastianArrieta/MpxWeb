@@ -26,6 +26,52 @@ function Grabado({ cat, lugar }: { cat: Cat; lugar: string }) {
         <path d="M18 82v-18a8 8 0 0 1 16 0v18M66 82v-18a8 8 0 0 1 16 0v18" />
       </g>
     )
+  if (lugar === 'capilla-cementerio')
+    // capilla pequeña con espadaña entre bóvedas
+    return (
+      <g>
+        <path d="M34 86V54l16-12 16 12v32Z" />
+        <path d="M44 42V30h12v12" />
+        <path d="M50 22v8M46 25h8" />
+        <path d="M45 86V74a5 5 0 0 1 10 0v12" />
+        <path d="M10 86V60h18v26M72 86V60h18v26" />
+        <path d="M10 70h18M10 78h18M72 70h18M72 78h18" />
+        <path d="M6 88h88" />
+      </g>
+    )
+  if (lugar === 'estatua-bolivar')
+    // figura de pie sobre pedestal
+    return (
+      <g>
+        <circle cx="50" cy="20" r="6" />
+        <path d="M43 30h14l3 22H40Z" />
+        <path d="M43 32l-7 14M57 32l6 10 6-6" />
+        <path d="M44 52v12M56 52v12" />
+        <path d="M34 64h32v8H34ZM30 72h40v14H30Z" />
+        <path d="M38 79h24" />
+        <path d="M20 88h60" />
+      </g>
+    )
+  if (lugar === 'cruz-libertad')
+    // cruz sobre base escalonada
+    return (
+      <g>
+        <path d="M45 14h10v18h16v10H55v30H45V42H29V32h16Z" />
+        <path d="M36 72h28v6H36ZM30 78h40v6H30Z" />
+        <path d="M18 88h64" />
+      </g>
+    )
+  if (lugar === 'portales-marquesa')
+    // arcada de portales
+    return (
+      <g>
+        <path d="M8 34h84v6H8Z" />
+        <path d="M12 40v46M88 40v46" />
+        <path d="M12 86V58a10 10 0 0 1 20 0v28M32 86V58a10 10 0 0 1 20 0v28M52 86V58a10 10 0 0 1 20 0v28M72 86V58a8 8 0 0 1 16 0" />
+        <path d="M14 26l36-12 36 12" />
+        <path d="M4 88h92" />
+      </g>
+    )
   if (lugar === 'piedra-bolivar')
     return (
       <g>
@@ -242,7 +288,7 @@ export default function QueVer() {
                     >
                       {visitada ? `✓ ${l.marcada}` : l.marcar}
                     </button>
-                    <Link to={`/mapa?lugar=${x.lugar}`} className="lamina__mapa" tabIndex={vuelta ? 0 : -1}>
+                    <Link to={`/mapa?lugar=${'mapa' in x ? (x as { mapa?: string }).mapa : x.lugar}`} className="lamina__mapa" tabIndex={vuelta ? 0 : -1}>
                       {l.verMapa} →
                     </Link>
                   </div>
