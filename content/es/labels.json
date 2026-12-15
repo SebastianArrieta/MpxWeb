@@ -1881,7 +1881,9 @@
     "pizarraNota": "Pregunta por duración, precio y punto de encuentro antes de reservar.",
     "presencialesLead": "Recorridos con guías del pueblo. Escríbenos y armamos el plan contigo.",
     "virtualesLead": "Para conocer Mompox antes de llegar, o para volver a él desde donde estés.",
-    "verTour": "Ver"
+    "verTour": "Ver",
+    "muelleLabel": "Ilustración de un planchón de Valerosa Tours atracado frente al pueblo, con una canoa al lado.",
+    "muelleCaption": "Así salen: en planchones techados, para ver el pueblo desde el agua sin prisa."
   },
   "autor": {
     "title": "Sobre nosotros",

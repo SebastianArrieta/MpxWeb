@@ -1,6 +1,7 @@
 import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
+import PlanchonValerosa from '../components/PlanchonValerosa'
 
 /* Tours — "El tablón del pueblo"
    Como la entrada de una oficina de guías: una pizarra de tiza con las
@@ -73,6 +74,12 @@ export default function Tours() {
           <p className="tb-pizarra__recomendado">★ {v.recommended}</p>
         </section>
       </header>
+
+      {/* Muelle: el planchón de Valerosa */}
+      <figure className="tb-muelle">
+        <PlanchonValerosa label={l.muelleLabel} />
+        <figcaption>{l.muelleCaption}</figcaption>
+      </figure>
 
       {/* Presenciales: tablero de corcho */}
       <section className="tb-corcho-wrap" aria-labelledby="tb-presenciales-title">
