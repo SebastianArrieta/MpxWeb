@@ -1503,7 +1503,195 @@
         "url": "https://colombia.travel/en/mompox/take-daytrip-pijino"
       }
     ],
-    "cta": "Ver el mapa de la ciudad"
+    "cta": "Ver el mapa de la ciudad",
+    "heroImage": "media/images/mompox-albarrada.jpg",
+    "esencialTitle": "Lo esencial en un vistazo",
+    "esencial": [
+      {
+        "valor": "34 °C",
+        "label": "Calor todo el año",
+        "nota": "Camina temprano o al caer el sol."
+      },
+      {
+        "valor": "2 días",
+        "label": "Mínimo recomendado",
+        "nota": "Con una noche para el atardecer en el río."
+      },
+      {
+        "valor": "Efectivo",
+        "label": "Lleva pesos",
+        "nota": "Hay pocos cajeros y se agotan."
+      },
+      {
+        "valor": "A pie",
+        "label": "El centro se camina",
+        "nota": "Todo queda a pocas cuadras."
+      },
+      {
+        "valor": "Dic – Mar",
+        "label": "Temporada seca",
+        "nota": "Llueve menos en estos meses."
+      }
+    ],
+    "cuandoEyebrow": "Elige tu mes",
+    "cuandoTitle": "¿Cuándo vas a ir?",
+    "cuandoLead": "Toca un mes y te contamos cómo suele estar Mompox: lluvia, cuánta gente hay y qué pasa en el pueblo.",
+    "lluviaLabel": "Lluvia",
+    "genteLabel": "Visitantes",
+    "niveles": {
+      "baja": "Poca",
+      "media": "Normal",
+      "alta": "Mucha"
+    },
+    "meses": [
+      {
+        "corto": "Ene",
+        "nombre": "Enero",
+        "lluvia": "baja",
+        "gente": "alta",
+        "nota": "Temporada seca y de vacaciones: el pueblo está animado y conviene reservar."
+      },
+      {
+        "corto": "Feb",
+        "nombre": "Febrero",
+        "lluvia": "baja",
+        "gente": "baja",
+        "nota": "El mes más caluroso, con máximas cercanas a 38 °C, y de los más tranquilos."
+      },
+      {
+        "corto": "Mar",
+        "nombre": "Marzo",
+        "lluvia": "baja",
+        "gente": "baja",
+        "nota": "Semana Santa 2027: del 18 al 28 de marzo, con el pueblo lleno. Fuera de esas fechas, marzo es tranquilo.",
+        "evento": "Semana Santa",
+        "to": "/semana-santa"
+      },
+      {
+        "corto": "Abr",
+        "nombre": "Abril",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "Terminan los meses secos. Algunos años la Semana Santa cae en abril."
+      },
+      {
+        "corto": "May",
+        "nombre": "Mayo",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "Mes intermedio: calor, algo de lluvia y un pueblo en su ritmo de siempre."
+      },
+      {
+        "corto": "Jun",
+        "nombre": "Junio",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "Mes intermedio. Los atardeceres en la Albarrada siguen siendo el mejor plan."
+      },
+      {
+        "corto": "Jul",
+        "nombre": "Julio",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "Mes intermedio. Buen momento para la Ciénaga de Pijiño y sus aves."
+      },
+      {
+        "corto": "Ago",
+        "nombre": "Agosto",
+        "lluvia": "media",
+        "gente": "media",
+        "nota": "Mes intermedio, antes de la temporada de lluvias."
+      },
+      {
+        "corto": "Sep",
+        "nombre": "Septiembre",
+        "lluvia": "alta",
+        "gente": "alta",
+        "nota": "Mes del Festival de Jazz (en 2026 fue del 3 al 5 de septiembre). Empiezan las lluvias.",
+        "evento": "Festival de Jazz",
+        "to": "/festival-jazz"
+      },
+      {
+        "corto": "Oct",
+        "nombre": "Octubre",
+        "lluvia": "alta",
+        "gente": "baja",
+        "nota": "De los meses más lluviosos y más tranquilos."
+      },
+      {
+        "corto": "Nov",
+        "nombre": "Noviembre",
+        "lluvia": "alta",
+        "gente": "media",
+        "nota": "Lluvioso, pero el mes más suave: máximas alrededor de 32 °C."
+      },
+      {
+        "corto": "Dic",
+        "nombre": "Diciembre",
+        "lluvia": "baja",
+        "gente": "alta",
+        "nota": "Empieza la temporada seca y la de vacaciones: reserva con tiempo."
+      }
+    ],
+    "eventoLabel": "Ver",
+    "seccionesEyebrow": "Antes de llegar",
+    "seccionesTitle": "Lo que conviene saber",
+    "verDetalles": "Ver detalles",
+    "claves": {
+      "clima": "Calor todo el año: camina temprano o cuando cae el sol.",
+      "fechas": "Semana Santa y el Jazz llenan el pueblo: reserva con meses.",
+      "comida": "Queso de capa, vino de corozo y butifarra momposina.",
+      "dinero": "Lleva efectivo: los cajeros son pocos y se agotan.",
+      "moverse": "El centro se recorre a pie o en bicicleta.",
+      "salud": "Sombrero, agua, repelente y vacuna de fiebre amarilla.",
+      "naturaleza": "Lancha al atardecer y la Ciénaga de Pijiño."
+    },
+    "maleta": {
+      "eyebrow": "Antes de salir",
+      "title": "Tu maleta para Mompox",
+      "lead": "Marca lo que ya tienes. Se guarda en este navegador.",
+      "progreso": "{n} de {total} listos",
+      "listo": "¡Todo listo para Mompox!",
+      "reiniciar": "Empezar de nuevo",
+      "items": [
+        "Ropa fresca y de algodón",
+        "Sombrero o gorra",
+        "Protector solar",
+        "Repelente",
+        "Botella de agua",
+        "Efectivo en pesos",
+        "Zapatos cómodos para el empedrado",
+        "Vacuna de fiebre amarilla (10 días antes)",
+        "Alojamiento reservado si vas en temporada alta"
+      ]
+    },
+    "postal": {
+      "matasellos": "Mompox · Bolívar",
+      "sello": "Colombia",
+      "pie": "Saludos desde la Albarrada"
+    },
+    "pasaje": {
+      "titulo": "Pasaje a Mompox",
+      "desde": "Desde",
+      "desdeValor": "Tu ciudad",
+      "hacia": "Hacia",
+      "haciaValor": "Santa Cruz de Mompox",
+      "talon": "Buen viaje",
+      "clase": "Clase: viajero sin prisa"
+    },
+    "sellos": {
+      "clima": "Clima",
+      "fechas": "Fechas",
+      "comida": "Sabores",
+      "dinero": "Dinero",
+      "moverse": "A pie",
+      "salud": "Salud",
+      "naturaleza": "Río"
+    },
+    "etiqueta": {
+      "titulo": "Equipaje",
+      "destino": "Destino: Mompox"
+    }
   },
   "marchas": {
     "eyebrow": "Sonido de la procesión",
