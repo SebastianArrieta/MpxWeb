@@ -16,10 +16,17 @@
 
 /* ---------- Hero: más grande y con la próxima fiesta ---------- */
 .home .hero--cinematic {
-  height: 94vh;
-  height: 94svh;
-  max-height: 1040px;
+  /* Content-driven height: on short viewports (in-app browsers, small phones)
+     the hero grows instead of pushing its copy up under the fixed header. */
+  height: auto;
+  min-height: clamp(510px, 94vh, 1040px);
+  min-height: clamp(510px, 94svh, 1040px);
+  max-height: none;
+  padding-top: calc(var(--header-h) + 2.5rem);
 }
+/* index.css makes every hero child position: relative; the slide dots must
+   stay pinned to the hero corner instead of joining the flex row. */
+.home .hero--cinematic > .hero__slides-nav { position: absolute; }
 .home .hero--cinematic .hero__title {
   font-size: clamp(4.2rem, 11vw, 9.5rem);
   line-height: 0.92;
