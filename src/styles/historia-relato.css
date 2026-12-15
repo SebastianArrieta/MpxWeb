@@ -252,15 +252,6 @@
   background: var(--relato-gold);
 }
 
-.relato__credits {
-  max-width: 60rem;
-  margin: 1rem auto clamp(3rem, 7vw, 5rem);
-  padding: 0 1rem;
-  font-size: 0.75rem;
-  line-height: 1.55;
-  color: var(--muted-foreground);
-}
-
 @media (max-width: 880px) {
   .relato {
     margin-top: calc(-1 * (var(--header-h) + 16px));

@@ -418,8 +418,8 @@
     "intro": "Recorre los hitos confirmados de Santa Cruz de Mompox en una línea de tiempo. Desliza, usa las flechas o toca un año.",
     "desplaza": "Desplaza",
     "simbolosEyebrow": "Identidad",
-    "simbolosTitle": "Símbolos de Mompox",
-    "simbolosIntro": "La bandera, el escudo y el himno que dan identidad a Santa Cruz de Mompox, junto con los datos esenciales del municipio.",
+    "simbolosTitle": "Los símbolos de Mompox",
+    "simbolosIntro": "El escudo que firmó un rey, la bandera que se alzó en 1810 y el himno que la ciudad todavía canta.",
     "creditos": "Créditos",
     "relato": {
       "ariaLabel": "Relato de la historia de Santa Cruz de Mompox",
@@ -640,20 +640,74 @@
       "title": "Bandera",
       "image": "media/images/bandera-mompox.svg",
       "alt": "Bandera de Santa Cruz de Mompox: cruz blanca latina sobre fondo rojo",
-      "description": "Rectangular, roja con una cruz blanca latina al centro. El rojo representa la sangre derramada por los próceres momposinos y la cruz blanca la religiosidad heredada de España. Fue oficializada en 1810; por eso el parecido con la bandera de Suiza, instaurada en 1848, es coincidencia.",
-      "credit": "Bandera de Mompox — BrCaLeTo, vía Wikimedia Commons (CC BY-SA 3.0)"
+      "description": "Roja, con una cruz blanca latina al centro. El rojo representa la sangre derramada por los próceres momposinos y la cruz blanca, la religiosidad heredada de España.",
+      "credit": "Bandera de Mompox — BrCaLeTo, vía Wikimedia Commons (CC BY-SA 3.0)",
+      "year": "1810",
+      "noteTitle": "¿Te recuerda a Suiza?",
+      "note": "Es coincidencia: la de Mompox se oficializó en 1810; la suiza, en 1848.",
+      "eyebrow": "La bandera"
     },
     "escudo": {
       "title": "Escudo",
       "image": "media/images/escudo-mompox.svg",
       "alt": "Escudo de armas de Santa Cruz de Mompox",
-      "description": "Concedido por el Rey de España en 1561. De forma rectangular con ángulo en la parte inferior, se divide en tres cuarteles: en los superiores, sobre campo de oro, una cruz latina y una palmera; en el inferior, sobre azul que evoca el río, flota un champán, símbolo de la navegación. Lo flanquean la Justicia (espada y balanza) y la Prudencia (serpiente y lámpara encendida), y a sus pies un perro blanco, símbolo de la fidelidad.",
-      "credit": "Escudo de Mompox — SajoR, vía Wikimedia Commons (CC BY-SA 2.5)"
+      "credit": "Escudo de Mompox — SajoR, vía Wikimedia Commons (CC BY-SA 2.5)",
+      "year": "1561",
+      "eyebrow": "Escudo",
+      "intro": {
+        "label": "El escudo",
+        "title": "Concedido por un rey",
+        "text": "Lo otorgó el Rey de España en 1561. Rectangular, con ángulo en la parte inferior, se divide en tres cuarteles. Toca los puntos para descubrir qué significa cada figura."
+      },
+      "parts": [
+        {
+          "label": "Cruz",
+          "title": "La cruz latina",
+          "text": "En el cuartel superior izquierdo, sobre campo de oro: la fe que dio nombre a Santa Cruz de Mompox.",
+          "x": 39,
+          "y": 44
+        },
+        {
+          "label": "Palmera",
+          "title": "La palmera",
+          "text": "En el cuartel superior derecho, también sobre campo de oro, junto a la cruz.",
+          "x": 60,
+          "y": 43
+        },
+        {
+          "label": "Champán",
+          "title": "El champán",
+          "text": "Sobre el azul que evoca el río flota un champán, la embarcación techada del Magdalena: símbolo de la navegación que hizo grande a Mompox.",
+          "x": 49,
+          "y": 66
+        },
+        {
+          "label": "Justicia",
+          "title": "La Justicia",
+          "text": "A la izquierda, con la espada y la balanza, flanquea el escudo.",
+          "x": 25,
+          "y": 32
+        },
+        {
+          "label": "Prudencia",
+          "title": "La Prudencia",
+          "text": "A la derecha, con la serpiente enroscada en el brazo y la lámpara encendida en alto.",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "label": "Fidelidad",
+          "title": "A sus pies",
+          "text": "Echado a los pies del escudo, el animal que simboliza la fidelidad.",
+          "x": 72,
+          "y": 76
+        }
+      ],
+      "partsLabel": "Partes del escudo"
     },
     "himno": {
       "title": "Himno",
       "author": "Manuel Isaac Ribón Morón",
-      "note": "Letra del himno de Santa Cruz de Mompox.",
       "coroTitle": "Coro",
       "coro": "Loor al noble pueblo que altivo osó el primero, del fausto seis de Agosto al esplendente sol. De independencia o muerte lanzar el grito fiero, la saña desafiando del déspota español.",
       "estrofas": [
@@ -663,14 +717,13 @@
         "Al juramento fieles ardiendo en sacra llama, se arrojan al combate de Bolívar en pos, y vencedor el héroe agradecido exclama: «Caracas dióme cuna; me dio glorias Mompox».",
         "Tenaz, sangrienta y larga fue aquella lucha cruda, que mudo el universo atónito admiró, más la justicia santa que a los libres escuda, del triunfo las coronas al oprimido dio.",
         "Colombia, la guerra hija de la victoria, ostentase ante el mundo con noble majestad, el mundo entusiasmado contempla su alta gloria y digna la proclama de paz y libertad."
-      ]
+      ],
+      "heading": "Loor al noble pueblo",
+      "eyebrow": "Himno de Santa Cruz de Mompox",
+      "lyricsBy": "Letra de"
     },
-    "datosTitle": "Datos generales",
+    "datosTitle": "Mompox en cifras",
     "datos": [
-      {
-        "label": "Fundación",
-        "value": "3 de mayo de 1537 (tradicional)"
-      },
       {
         "label": "Erección",
         "value": "1540"
@@ -678,18 +731,6 @@
       {
         "label": "Departamento",
         "value": "Bolívar"
-      },
-      {
-        "label": "Superficie",
-        "value": "645,37 km²"
-      },
-      {
-        "label": "Altitud",
-        "value": "33 m s. n. m."
-      },
-      {
-        "label": "Población",
-        "value": "49.152 hab. (2025)"
       },
       {
         "label": "Gentilicio",
@@ -704,7 +745,35 @@
         "value": "UTC −5"
       }
     ],
-    "imagenesCredit": "Fotografías de Mompox — autores varios, vía Wikimedia Commons (dominio público y CC BY / BY-SA), entre ellas «Atardecer en el Río Magdalena - Mompox» de Edwinvar (CC BY-SA 4.0), «Festival De Jazz Mompox» de Micaribelider (CC BY-SA 4.0) y «Calle real 4» de cesar pineda (CC BY-SA 3.0)."
+    "imagenesCredit": "Fotografías de Mompox — autores varios, vía Wikimedia Commons (dominio público y CC BY / BY-SA), entre ellas «Atardecer en el Río Magdalena - Mompox» de Edwinvar (CC BY-SA 4.0), «Festival De Jazz Mompox» de Micaribelider (CC BY-SA 4.0) y «Calle real 4» de cesar pineda (CC BY-SA 3.0).",
+    "datosEyebrow": "Ficha del municipio",
+    "cifras": [
+      {
+        "value": 1537,
+        "unit": "",
+        "label": "Fundación",
+        "detail": "3 de mayo (tradicional)"
+      },
+      {
+        "value": 645,
+        "unit": "km²",
+        "label": "Superficie",
+        "detail": "645,37 km²"
+      },
+      {
+        "value": 33,
+        "unit": "m",
+        "label": "Altitud",
+        "detail": "sobre el nivel del mar"
+      },
+      {
+        "value": 49152,
+        "unit": "",
+        "label": "Habitantes",
+        "detail": "proyección 2025"
+      }
+    ],
+    "creditsTitle": "Créditos de imágenes"
   },
   "semanaSanta": {
     "title": "Semana Santa",

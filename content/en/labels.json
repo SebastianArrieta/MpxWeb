@@ -418,8 +418,8 @@
     "intro": "Explore the confirmed milestones of Santa Cruz de Mompox on a timeline. Swipe, use the arrows or tap a year.",
     "desplaza": "Scroll",
     "simbolosEyebrow": "Identity",
-    "simbolosTitle": "Symbols of Mompox",
-    "simbolosIntro": "The flag, the coat of arms and the anthem that give identity to Santa Cruz de Mompox, together with the essential facts of the municipality.",
+    "simbolosTitle": "The symbols of Mompox",
+    "simbolosIntro": "The coat of arms signed by a king, the flag raised in 1810 and the anthem the town still sings.",
     "creditos": "Credits",
     "relato": {
       "ariaLabel": "The story of Santa Cruz de Mompox",
@@ -640,20 +640,74 @@
       "title": "Flag",
       "image": "media/images/bandera-mompox.svg",
       "alt": "Flag of Santa Cruz de Mompox: white Latin cross on a red field",
-      "description": "Rectangular, red with a white Latin cross in the center. The red represents the blood shed by the momposino heroes and the white cross the religiosity inherited from Spain. It was made official in 1810; that is why its resemblance to the flag of Switzerland, established in 1848, is coincidental.",
-      "credit": "Flag of Mompox — BrCaLeTo, via Wikimedia Commons (CC BY-SA 3.0)"
+      "description": "Red, with a white Latin cross in the center. The red stands for the blood shed by the momposino heroes and the white cross for the faith inherited from Spain.",
+      "credit": "Flag of Mompox — BrCaLeTo, via Wikimedia Commons (CC BY-SA 3.0)",
+      "year": "1810",
+      "noteTitle": "Reminds you of Switzerland?",
+      "note": "A coincidence: Mompox made its flag official in 1810; Switzerland, in 1848.",
+      "eyebrow": "The flag"
     },
     "escudo": {
       "title": "Coat of arms",
       "image": "media/images/escudo-mompox.svg",
       "alt": "Coat of arms of Santa Cruz de Mompox",
-      "description": "Granted by the King of Spain in 1561. Rectangular with an angle at the base, it is divided into three quarters: in the upper ones, on a gold field, a Latin cross and a palm tree; in the lower one, on blue evoking the river, a champán (riverboat) floats, a symbol of navigation. It is flanked by Justice (sword and scales) and Prudence (snake and lit lamp), with a white dog at its feet, a symbol of fidelity.",
-      "credit": "Coat of arms of Mompox — SajoR, via Wikimedia Commons (CC BY-SA 2.5)"
+      "credit": "Coat of arms of Mompox — SajoR, via Wikimedia Commons (CC BY-SA 2.5)",
+      "year": "1561",
+      "eyebrow": "Coat of arms",
+      "intro": {
+        "label": "The coat of arms",
+        "title": "Granted by a king",
+        "text": "The King of Spain granted it in 1561. Rectangular with an angle at the base, it is divided into three quarters. Tap the dots to discover what each figure means."
+      },
+      "parts": [
+        {
+          "label": "Cross",
+          "title": "The Latin cross",
+          "text": "In the upper left quarter, on a gold field: the faith that gave Santa Cruz de Mompox its name.",
+          "x": 39,
+          "y": 44
+        },
+        {
+          "label": "Palm tree",
+          "title": "The palm tree",
+          "text": "In the upper right quarter, also on a gold field, beside the cross.",
+          "x": 60,
+          "y": 43
+        },
+        {
+          "label": "Champán",
+          "title": "The champán",
+          "text": "On the blue that evokes the river floats a champán, the roofed riverboat of the Magdalena: a symbol of the navigation that made Mompox great.",
+          "x": 49,
+          "y": 66
+        },
+        {
+          "label": "Justice",
+          "title": "Justice",
+          "text": "On the left, with sword and scales, she flanks the shield.",
+          "x": 25,
+          "y": 32
+        },
+        {
+          "label": "Prudence",
+          "title": "Prudence",
+          "text": "On the right, with the snake coiled around her arm and the lit lamp held high.",
+          "x": 90,
+          "y": 30
+        },
+        {
+          "label": "Fidelity",
+          "title": "At its feet",
+          "text": "Lying at the foot of the shield, the animal that stands for fidelity.",
+          "x": 72,
+          "y": 76
+        }
+      ],
+      "partsLabel": "Parts of the coat of arms"
     },
     "himno": {
       "title": "Anthem",
       "author": "Manuel Isaac Ribón Morón",
-      "note": "Lyrics of the anthem of Santa Cruz de Mompox (in Spanish).",
       "coroTitle": "Chorus",
       "coro": "Loor al noble pueblo que altivo osó el primero, del fausto seis de Agosto al esplendente sol. De independencia o muerte lanzar el grito fiero, la saña desafiando del déspota español.",
       "estrofas": [
@@ -663,14 +717,13 @@
         "Al juramento fieles ardiendo en sacra llama, se arrojan al combate de Bolívar en pos, y vencedor el héroe agradecido exclama: «Caracas dióme cuna; me dio glorias Mompox».",
         "Tenaz, sangrienta y larga fue aquella lucha cruda, que mudo el universo atónito admiró, más la justicia santa que a los libres escuda, del triunfo las coronas al oprimido dio.",
         "Colombia, la guerra hija de la victoria, ostentase ante el mundo con noble majestad, el mundo entusiasmado contempla su alta gloria y digna la proclama de paz y libertad."
-      ]
+      ],
+      "heading": "Loor al noble pueblo",
+      "eyebrow": "Anthem of Santa Cruz de Mompox",
+      "lyricsBy": "Lyrics by"
     },
-    "datosTitle": "General facts",
+    "datosTitle": "Mompox in numbers",
     "datos": [
-      {
-        "label": "Foundation",
-        "value": "May 3, 1537 (traditional)"
-      },
       {
         "label": "Erection",
         "value": "1540"
@@ -678,18 +731,6 @@
       {
         "label": "Department",
         "value": "Bolívar"
-      },
-      {
-        "label": "Area",
-        "value": "645.37 km²"
-      },
-      {
-        "label": "Elevation",
-        "value": "33 m a.s.l."
-      },
-      {
-        "label": "Population",
-        "value": "49,152 (2025)"
       },
       {
         "label": "Demonym",
@@ -704,7 +745,35 @@
         "value": "UTC −5"
       }
     ],
-    "imagenesCredit": "Photographs of Mompox — various authors, via Wikimedia Commons (public domain and CC BY / BY-SA), including “Atardecer en el Río Magdalena - Mompox” by Edwinvar (CC BY-SA 4.0), “Festival De Jazz Mompox” by Micaribelider (CC BY-SA 4.0) and “Calle real 4” by cesar pineda (CC BY-SA 3.0)."
+    "imagenesCredit": "Photographs of Mompox — various authors, via Wikimedia Commons (public domain and CC BY / BY-SA), including “Atardecer en el Río Magdalena - Mompox” by Edwinvar (CC BY-SA 4.0), “Festival De Jazz Mompox” by Micaribelider (CC BY-SA 4.0) and “Calle real 4” by cesar pineda (CC BY-SA 3.0).",
+    "datosEyebrow": "Town fact sheet",
+    "cifras": [
+      {
+        "value": 1537,
+        "unit": "",
+        "label": "Founded",
+        "detail": "May 3 (traditional)"
+      },
+      {
+        "value": 645,
+        "unit": "km²",
+        "label": "Area",
+        "detail": "645.37 km²"
+      },
+      {
+        "value": 33,
+        "unit": "m",
+        "label": "Elevation",
+        "detail": "above sea level"
+      },
+      {
+        "value": 49152,
+        "unit": "",
+        "label": "Inhabitants",
+        "detail": "2025 projection"
+      }
+    ],
+    "creditsTitle": "Image credits"
   },
   "semanaSanta": {
     "title": "Holy Week",

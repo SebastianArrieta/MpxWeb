@@ -385,7 +385,6 @@ function LiveRelato({ scenes, wires }: ViewProps) {
           </div>
         </div>
       </section>
-      <p className="relato__credits">{relato.credits}</p>
     </>
   )
 }
@@ -422,7 +421,6 @@ function StaticRelato({ scenes, wires }: ViewProps) {
       <Link to="/que-ver" className="relato__cta">
         {relato.cta} →
       </Link>
-      <p className="relato__credits">{relato.credits}</p>
     </section>
   )
 }
