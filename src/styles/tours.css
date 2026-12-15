@@ -149,7 +149,6 @@
   width: 100%;
   height: auto;
 }
-.tb-muelle figcaption { margin-top: 0.4rem; text-align: center; font-family: var(--font-serif); font-style: italic; font-size: 1.1rem; color: var(--muted-foreground); }
 
 /* ---------- Tablero de corcho ---------- */
 .tb-corcho-wrap { margin: clamp(4rem, 8vw, 6rem) 0 0; }

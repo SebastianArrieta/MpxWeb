@@ -85,7 +85,6 @@ export default function Tours() {
           height={520}
           loading="lazy"
         />
-        <figcaption>{l.muelleCaption}</figcaption>
       </figure>
 
       {/* Presenciales: tablero de corcho */}
