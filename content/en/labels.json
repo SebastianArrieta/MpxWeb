@@ -1213,6 +1213,82 @@
       }
     ],
     "programaNota": "Times and routes change every year: check the official programme from the town hall before you travel.",
+    "tradiciones": {
+      "cristos": {
+        "eyebrow": "A Mompox legend",
+        "title": "The three Christs",
+        "parrafos": ["Oral tradition says that in the 17th century three strangers arrived in Mompox, each carrying a wooden box, and rented a warehouse on the Albarrada. Neighbours heard strange noises, but the men were hardly ever seen in town.", "One day they vanished without a trace. When the warehouse was opened, three Christs carved in wood were found, each with its own destination: one would stay in Mompox and the other two would travel on, upriver and inland.", "The one that stayed is the Holy Christ venerated at San Agustín, which became the Basilica of the Most Holy Miraculous Christ in 2012. His feast is on 14 September, after nine nights of novena."],
+        "destinosTitle": "The three destinations",
+        "destinos": [
+          {"lugar": "Mompox", "region": "Bolívar", "nota": "The one that stayed"},
+          {"lugar": "San Benito Abad", "region": "Sucre", "nota": ""},
+          {"lugar": "Zaragoza", "region": "Antioquia", "nota": ""}
+        ],
+        "nota": "This is an oral legend: no documents confirm it, and the story changes depending on who tells it."
+      },
+      "vestimenta": {
+        "eyebrow": "Piece by piece",
+        "title": "What a nazareno wears",
+        "intro": "You can spot a Mompox nazareno from afar by the blue. Every garment has a meaning.",
+        "colorNombre": "Turquí blue",
+        "piezas": [
+          {"nombre": "Tunic", "texto": "Long and turquí blue, the same for every nazareno."},
+          {"nombre": "Capirote", "texto": "Covers the head and face, with only two small openings to see through."},
+          {"nombre": "Cord", "texto": "White, wound from the waist to the chest. Its ends reach the ankles and finish in five tassels, for the five wounds of Jesus. It hangs from the arm on the inner side of the procession."},
+          {"nombre": "Mantle", "texto": "White, over the back and shoulder, with a small cross made from the same blue cloth as the tunic."}
+        ]
+      },
+      "roles": {
+        "eyebrow": "Those who announce the pasos",
+        "title": "Trumpeters, bell ringers and matraca players",
+        "intro": "Some nazarenos neither carry nor walk in line: they announce. They dress differently, and their sound marks the most solemn moments of Holy Thursday.",
+        "items": [
+          {"id": "trompetero", "nombre": "Nazareno trumpeter", "viste": "Turquí blue tunic, a silver breastplate, purple ribbons hanging from the shoulders and white gloves.", "texto": "At noon on Holy Thursday he plays his three calls at San Francisco, where the pasos gather, then visits the other churches repeating them while praying quietly. The three calls announce “Jesus has died”. In the procession he repeats them in front of each paso.", "dato": "On Holy Wednesday at 8 p.m. there is a nazareno trumpeter contest in Plaza de Santa Bárbara."},
+          {"id": "campanero", "nombre": "Nazareno bell ringer", "viste": "Dressed just like the trumpeter.", "texto": "When the trumpeter finishes, he rings his bell. In the Holy Thursday procession, the number of rings changes with each paso.", "dato": ""},
+          {"id": "matraquero", "nombre": "Matraca player", "viste": "Carries the matraca.", "texto": "The matraca is a wooden instrument with a sound box holding two or more iron links; it makes a dry, loud rattle. It is a call to contemplation and goes along with the trumpeter's and bell ringer's calls.", "dato": ""},
+          {"id": "carguero", "nombre": "Nazareno bearer", "viste": "Tunic, capirote and the cord worn outward.", "texto": "Carries the pasos on his shoulders to the beat of the band, swaying slowly from left to right. Each Holy Thursday paso needs at least 30 bearers; the Paso Grande of Pae Jesús about 80; and the Holy Sepulchre about 60, only 12 of whom can be seen.", "dato": ""}
+        ],
+        "vesteLabel": "What they wear"
+      },
+      "santica": {
+        "eyebrow": "The children's Easter",
+        "title": "The Semana Santica",
+        "lead": "About fifteen days before Holy Week, the children of Mompox take to the streets with their own Holy Week: the Semana Santica, also called “the children's Easter”. It is a small-scale replica, down to the details.",
+        "datos": [
+          {"k": "Who", "v": "Little nazarenos aged 5 to 12, who ask their parents to sign them up every year."},
+          {"k": "When", "v": "In the week of Lazarus, about fifteen days before Holy Week."},
+          {"k": "How", "v": "They repeat the adults' processions — the way of marching, the departures and returns to Mompox and French marches — along shorter routes."},
+          {"k": "How many", "v": "More than 450 children carried the pasos in 2018, according to El Heraldo."}
+        ],
+        "momentosTitle": "Its days",
+        "momentos": ["Domingo de Ramitos", "Juevecito de Dolores, with the pasito Roba'o", "Jueves Santico", "Viernes Santico"],
+        "pasosTitle": "Some of the little pasos",
+        "pasos": ["The Last Supper", "Jesus in the Garden of Olives", "Jesus before Caiaphas", "Peter's Denial", "Jesus before Herod", "The pasito Roba'o", "The Dolorosa of Jueves Santico"],
+        "historiaTitle": "Where it comes from",
+        "historia": [
+          {"year": "1944", "texto": "The Archbishop of Cartagena limits procession hours: leave by 5 p.m. at the latest and return before 7 p.m."},
+          {"year": "1945", "texto": "The people of Mompox reject the rule, skip the official Holy Week and organise their own night-time “Semana Santica”. The archbishop responds with excommunications and places the town under interdict."},
+          {"year": "1997", "texto": "After years without it, a group led by Jesús Abuabara Martínez revives it as a children's tradition."}
+        ],
+        "cierre": "Today its purpose is to raise future nazarenos in the faith and carry on the adults' Holy Week."
+      },
+      "fuentes": {
+        "title": "Sources",
+        "credito": "Much of this information comes from the Mompox Colombia blog by Luis Alfredo Domínguez Hazbún, used with his permission.",
+        "boton": "See sources",
+        "items": [
+          {"label": "Mompox Colombia — Holy Week in Mompox", "url": "https://mompoxcolombia.blogspot.com/p/blog-page.html"},
+          {"label": "Mompox Colombia — Semana Santica", "url": "https://mompoxcolombia.blogspot.com/p/semana-santica.html"},
+          {"label": "Mompox Colombia — Other town traditions", "url": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html"},
+          {"label": "Mompox Colombia — Luis Alfredo Domínguez Hazbún's blog", "url": "https://mompoxcolombia.blogspot.com/"},
+          {"label": "Colombia.com — Holy Week tales from Mompox: the Holy Christ", "url": "https://www.colombia.com/paranormal/noticias/semana-santa-de-miedo-relatos-paranormales-que-estremecen-a-colombia-515815"},
+          {"label": "Revista Agustiniana — San Agustín in Mompox becomes a basilica (2012)", "url": "https://revistas.agustinosvalladolid.es/index.php/archivo/article/download/1225/1235/1680"},
+          {"label": "El Heraldo — More than 450 children opened Holy Week in Mompox (2018)", "url": "https://www.elheraldo.co/entretenimiento/2018/03/17/mas-de-450-ninos-fueron-antesala-de-la-semana-santa-en-mompox-471826/"},
+          {"label": "El Heraldo — Mompox opened the Semana Santica (2019)", "url": "https://www.elheraldo.co/entretenimiento/2019/03/29/mompox-dio-inicio-a-la-semana-santica-este-viernes-613694/"},
+          {"label": "Radio Nacional — Holy Week in Mompox: between tradition and the new normal", "url": "https://radionacional.co/actualidad/semana-santa-en-mompox-entre-la-tradicion-y-la-nueva-normalidad"}
+        ]
+      }
+    },
     "posterTitle": "Holy Week in Mompox",
     "colophon": "Santa Cruz de Mompox · Bolívar",
     "fotosDocumentales": {

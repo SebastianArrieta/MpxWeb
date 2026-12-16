@@ -1213,6 +1213,82 @@
       }
     ],
     "programaNota": "Horarios y recorridos cambian cada año: consulta la programación oficial de la Alcaldía antes de viajar.",
+    "tradiciones": {
+      "cristos": {
+        "eyebrow": "Leyenda momposina",
+        "title": "Los tres Cristos",
+        "parrafos": ["Cuenta la tradición oral que en el siglo XVII llegaron a Mompox tres forasteros, cada uno con una caja de madera, y alquilaron una bodega en la Albarrada. Los vecinos oían ruidos extraños, pero a ellos casi nunca se les veía por el pueblo.", "Un día desaparecieron sin dejar rastro. Al abrir la bodega aparecieron tres Cristos tallados en madera, y cada uno tenía su destino: uno se quedaría en Mompox y los otros dos seguirían río arriba y tierra adentro.", "El que se quedó es el Santísimo Cristo que se venera en San Agustín, convertida en Basílica del Santísimo Cristo Milagroso en 2012. Su fiesta es el 14 de septiembre, después de nueve noches de novena."],
+        "destinosTitle": "Los tres destinos",
+        "destinos": [
+          {"lugar": "Mompox", "region": "Bolívar", "nota": "El que se quedó"},
+          {"lugar": "San Benito Abad", "region": "Sucre", "nota": ""},
+          {"lugar": "Zaragoza", "region": "Antioquia", "nota": ""}
+        ],
+        "nota": "Es una leyenda de tradición oral: no hay documentos que la confirmen y el relato cambia según quién lo cuente."
+      },
+      "vestimenta": {
+        "eyebrow": "Pieza por pieza",
+        "title": "La vestimenta del nazareno",
+        "intro": "Al nazareno momposino se le reconoce de lejos por su azul. Cada prenda tiene un sentido.",
+        "colorNombre": "Azul turquí",
+        "piezas": [
+          {"nombre": "Túnica", "texto": "Larga y de color azul turquí, el mismo para todos los nazarenos."},
+          {"nombre": "Capirote", "texto": "Cubre la cabeza y el rostro; solo deja dos pequeñas aberturas para ver."},
+          {"nombre": "Cordón", "texto": "Blanco, se enrolla de la cintura al pecho. Sus puntas bajan hasta los tobillos y terminan en cinco borlas, por las cinco heridas de Jesús. Se lleva colgado del brazo que da hacia dentro de la procesión."},
+          {"nombre": "Manto", "texto": "Blanco, sobre la espalda y el hombro, con una pequeña cruz hecha con la misma tela azul de la túnica."}
+        ]
+      },
+      "roles": {
+        "eyebrow": "Los que anuncian el paso",
+        "title": "Trompeteros, campaneros y matraqueros",
+        "intro": "Entre los nazarenos hay algunos que no cargan ni marchan en fila: anuncian. Visten distinto y su sonido marca los momentos más solemnes del Jueves Santo.",
+        "items": [
+          {"id": "trompetero", "nombre": "Nazareno trompetero", "viste": "Túnica azul turquí, peto de plata en el pecho, cintas moradas que cuelgan de los hombros y guantes blancos.", "texto": "Al mediodía del Jueves Santo da sus tres toques en San Francisco, donde se reúnen los pasos, y luego recorre las demás iglesias repitiéndolos mientras reza en voz baja. Los tres toques anuncian «Ya murió Jesús». En la procesión los repite delante de cada paso.", "dato": "El Miércoles Santo, a las 8 p.m., hay concurso de nazarenos trompeteros en la Plaza de Santa Bárbara."},
+          {"id": "campanero", "nombre": "Nazareno campanero", "viste": "Viste igual que el trompetero.", "texto": "Cuando el trompetero termina sus toques, hace sonar su campana. En la procesión del Jueves Santo, el número de campanadas cambia según el paso.", "dato": ""},
+          {"id": "matraquero", "nombre": "Matraquero", "viste": "Porta la matraca.", "texto": "La matraca es un instrumento de madera con una caja de resonancia sobre la que van dos o más eslabones de hierro; al sonar produce un golpeteo seco y fuerte. Es señal de recogimiento y acompaña los toques del trompetero y el campanero.", "dato": ""},
+          {"id": "carguero", "nombre": "Nazareno carguero", "viste": "Túnica, capirote y el cordón hacia afuera.", "texto": "Lleva los pasos a hombros, al ritmo de la banda, con un vaivén lento de izquierda a derecha. Cada paso del Jueves Santo necesita al menos 30 cargueros; el Paso Grande del Pae Jesús, unos 80; y el Santo Sepulcro, unos 60, de los que solo 12 se ven.", "dato": ""}
+        ],
+        "vesteLabel": "Cómo viste"
+      },
+      "santica": {
+        "eyebrow": "La Pascua de los niños",
+        "title": "La Semana Santica",
+        "lead": "Unos quince días antes de la Semana Mayor, los niños de Mompox salen a las calles con su propia Semana Santa: la Semana Santica, también llamada «Pascua de los niños». Es una réplica en pequeño, con todos sus detalles.",
+        "datos": [
+          {"k": "Quiénes", "v": "Nazarenitos de 5 a 12 años, que cada año piden a sus padres que los inscriban."},
+          {"k": "Cuándo", "v": "En la semana de Lázaro, unos quince días antes de la Semana Santa."},
+          {"k": "Cómo", "v": "Repiten las procesiones de los mayores —la forma de marchar, las salidas y entradas con marchas momposinas y francesas— en recorridos más cortos."},
+          {"k": "Cuántos", "v": "Más de 450 niños cargaron los pasos en 2018, según El Heraldo."}
+        ],
+        "momentosTitle": "Sus días",
+        "momentos": ["Domingo de Ramitos", "Juevecito de Dolores, con el pasito Roba'o", "Jueves Santico", "Viernes Santico"],
+        "pasosTitle": "Algunos pasitos",
+        "pasos": ["La Última Cena", "Jesús en el Huerto de los Olivos", "Jesús ante Caifás", "La Negación de Pedro", "Jesús ante Herodes", "El pasito Roba'o", "La Dolorosa del Jueves Santico"],
+        "historiaTitle": "De dónde viene",
+        "historia": [
+          {"year": "1944", "texto": "El arzobispo de Cartagena limita el horario de las procesiones: salir a más tardar a las 5 p.m. y regresar antes de las 7 p.m."},
+          {"year": "1945", "texto": "Los momposinos rechazan la medida, no celebran la Semana Santa oficial y organizan por su cuenta una «Semana Santica» nocturna. El arzobispo responde con excomuniones y declara a la ciudad en entredicho."},
+          {"year": "1997", "texto": "Tras años sin hacerse, un grupo encabezado por el licenciado Jesús Abuabara Martínez la rescata como tradición de los niños."}
+        ],
+        "cierre": "Hoy su propósito es formar a los futuros nazarenos en la fe y darle continuidad a la Semana Santa de los mayores."
+      },
+      "fuentes": {
+        "title": "Fuentes",
+        "credito": "Buena parte de esta información viene del blog Mompox Colombia, de Luis Alfredo Domínguez Hazbún, con su autorización.",
+        "boton": "Ver fuentes consultadas",
+        "items": [
+          {"label": "Mompox Colombia — Semana Santa de Mompox", "url": "https://mompoxcolombia.blogspot.com/p/blog-page.html"},
+          {"label": "Mompox Colombia — Semana Santica", "url": "https://mompoxcolombia.blogspot.com/p/semana-santica.html"},
+          {"label": "Mompox Colombia — Otras tradiciones de la villa", "url": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html"},
+          {"label": "Mompox Colombia — blog de Luis Alfredo Domínguez Hazbún", "url": "https://mompoxcolombia.blogspot.com/"},
+          {"label": "Colombia.com — Relatos de Semana Santa en Mompox: el Santísimo Cristo", "url": "https://www.colombia.com/paranormal/noticias/semana-santa-de-miedo-relatos-paranormales-que-estremecen-a-colombia-515815"},
+          {"label": "Revista Agustiniana — San Agustín de Mompox, convertida en basílica (2012)", "url": "https://revistas.agustinosvalladolid.es/index.php/archivo/article/download/1225/1235/1680"},
+          {"label": "El Heraldo — Más de 450 niños fueron antesala de la Semana Santa en Mompox (2018)", "url": "https://www.elheraldo.co/entretenimiento/2018/03/17/mas-de-450-ninos-fueron-antesala-de-la-semana-santa-en-mompox-471826/"},
+          {"label": "El Heraldo — Mompox dio inicio a la Semana Santica (2019)", "url": "https://www.elheraldo.co/entretenimiento/2019/03/29/mompox-dio-inicio-a-la-semana-santica-este-viernes-613694/"},
+          {"label": "Radio Nacional — Semana Santa en Mompox: entre la tradición y la nueva normalidad", "url": "https://radionacional.co/actualidad/semana-santa-en-mompox-entre-la-tradicion-y-la-nueva-normalidad"}
+        ]
+      }
+    },
     "posterTitle": "Semana Santa en Mompox",
     "colophon": "Santa Cruz de Mompox · Bolívar",
     "fotosDocumentales": {

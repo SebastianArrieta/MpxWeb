@@ -1,0 +1,279 @@
+/* ===========================================================================
+   Semana Santa — tradiciones (.ss-tr*)
+   Mismo lenguaje del "programa impreso" de semana-santa.css: papel, filetes
+   de 1px, Cormorant Garamond + Mulish y acentos en --accent-text.
+   =========================================================================== */
+
+.ss-tr {
+  --ss-turqui: oklch(33% 0.09 262);
+  margin: clamp(3rem, 6vw, 4.5rem) 0;
+  padding-top: clamp(2.25rem, 4.5vw, 3.25rem);
+  border-top: 1px solid var(--border);
+}
+
+.ss-tr__title {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+.ss-tr__title--grande { font-size: clamp(2.3rem, 5vw, 3.4rem); }
+.ss-tr__title--sm { font-size: 1.6rem; }
+
+.ss-tr__p {
+  margin: 0 0 0.9rem;
+  max-width: 60ch;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--muted-foreground);
+}
+
+.ss-tr__label {
+  margin: 0 0 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.ss-tr__nota {
+  margin: 1rem 0 0;
+  font-size: 0.84rem;
+  font-style: italic;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+/* ---------- Los tres Cristos ---------- */
+.ss-tr-cristos__grid {
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: center;
+}
+.ss-tr-cristos__cajas {
+  padding: clamp(1.25rem, 3vw, 1.75rem);
+  background: var(--card);
+  border: 1px solid var(--border);
+  outline: 1px solid color-mix(in oklch, var(--primary) 30%, transparent);
+  outline-offset: -6px;
+}
+.ss-tr-cajas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ss-tr-cajas li {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  gap: 0.2rem;
+  padding: 1rem 0.5rem 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--background);
+  text-align: center;
+}
+.ss-tr-cajas li.is-mompox {
+  border-color: color-mix(in oklch, var(--primary) 55%, var(--border));
+  background: color-mix(in oklch, var(--primary) 8%, var(--card));
+}
+.ss-tr-cajas__cruz { font-family: var(--font-serif); font-size: 1.6rem; line-height: 1; color: var(--accent-text); }
+.ss-tr-cajas__lugar { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; line-height: 1.15; color: var(--foreground); }
+.ss-tr-cajas__region { font-size: 0.78rem; color: var(--muted-foreground); }
+.ss-tr-cajas__nota { margin-top: 0.3rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--primary-text); }
+
+/* ---------- Vestimenta ---------- */
+.ss-tr-vestimenta {
+  display: grid;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  align-items: start;
+  padding-bottom: clamp(2.25rem, 4.5vw, 3.25rem);
+  border-bottom: 1px solid var(--border);
+}
+.ss-tr-muestra {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.4rem 0 0;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  font-style: italic;
+  color: var(--foreground);
+}
+.ss-tr-muestra__color {
+  width: 2.2rem;
+  height: 2.2rem;
+  border: 3px solid var(--card);
+  border-radius: 50%;
+  background: var(--ss-turqui);
+  box-shadow: 0 0 0 1px var(--border);
+}
+.ss-tr-piezas {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2rem) clamp(1.25rem, 3vw, 2.25rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ss-tr-piezas li { padding-top: 0.9rem; border-top: 2px solid var(--ss-turqui); }
+.ss-tr-piezas h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--foreground);
+}
+.ss-tr-piezas p { margin: 0; font-size: 0.95rem; line-height: 1.65; color: var(--muted-foreground); }
+
+/* ---------- Los que anuncian el paso ---------- */
+.ss-tr-roles { padding-top: clamp(2.25rem, 4.5vw, 3.25rem); }
+.ss-tr-roles__head { margin-bottom: clamp(1.5rem, 3vw, 2rem); }
+.ss-tr-roles__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+.ss-tr-roles__grid > div { display: flex; background: var(--card); }
+.ss-tr-rol { padding: clamp(1.2rem, 2.5vw, 1.6rem); }
+.ss-tr-rol__icono {
+  width: 2.6rem;
+  height: 2.6rem;
+  margin-bottom: 0.6rem;
+  fill: none;
+  stroke: var(--accent-text);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ss-tr-rol h3 {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--foreground);
+}
+.ss-tr-rol p { margin: 0 0 0.7rem; font-size: 0.94rem; line-height: 1.65; color: var(--muted-foreground); }
+.ss-tr-rol p:last-child { margin-bottom: 0; }
+.ss-tr-rol__viste { color: var(--foreground) !important; }
+.ss-tr-rol__viste span {
+  display: block;
+  margin-bottom: 0.15rem;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.ss-tr-rol__dato {
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--primary);
+  font-style: italic;
+}
+
+/* ---------- Semana Santica ---------- */
+.ss-tr-santica__head { max-width: 50rem; margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem); }
+.ss-tr-santica__lead::first-letter { float: none; font-size: inherit; padding: 0; color: inherit; }
+.ss-tr-santica__grid {
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 3rem);
+  align-items: start;
+}
+.ss-tr-datos { margin: 0; }
+.ss-tr-datos > div {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--border);
+}
+.ss-tr-datos > div:last-child { border-bottom: 1px solid var(--border); }
+.ss-tr-datos dt { font-family: var(--font-serif); font-size: 1.15rem; font-weight: 600; color: var(--accent-text); }
+.ss-tr-datos dd { margin: 0; font-size: 0.96rem; line-height: 1.6; color: var(--foreground); }
+
+.ss-tr-momentos {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: momento;
+}
+.ss-tr-momentos li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: baseline;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--foreground);
+  counter-increment: momento;
+}
+.ss-tr-momentos li::before {
+  content: counter(momento, upper-roman) '.';
+  min-width: 2rem;
+  font-size: 0.95rem;
+  color: var(--accent-text);
+}
+.ss-tr-pasitos { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }
+.ss-tr-pasitos li {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 0.85rem;
+  color: var(--foreground);
+}
+
+.ss-tr-historia {
+  margin-top: clamp(2rem, 4vw, 2.75rem);
+  padding: clamp(1.4rem, 3vw, 2rem);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+.ss-tr-historia__lista {
+  display: grid;
+  gap: 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ss-tr-historia__lista li { display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; align-items: baseline; }
+.ss-tr-historia__year { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; line-height: 1; color: var(--accent-text); }
+.ss-tr-historia__lista p { margin: 0; font-size: 0.96rem; line-height: 1.65; color: var(--muted-foreground); }
+.ss-tr-historia__cierre {
+  margin: 1.3rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-style: italic;
+  color: var(--foreground);
+}
+
+/* ---------- Fuentes ---------- */
+.ss-tr-fuentes { margin-bottom: 0; }
+
+@media (min-width: 860px) {
+  .ss-tr-cristos__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
+  .ss-tr-vestimenta { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .ss-tr-santica__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+  .ss-tr-historia__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+  .ss-tr-historia__lista { align-items: start; }
+  .ss-tr-historia__lista li { grid-template-columns: 1fr; gap: 0.5rem; align-items: start; align-content: start; }
+}
+
+@media (max-width: 560px) {
+  .ss-tr-piezas { grid-template-columns: 1fr; }
+  .ss-tr-cajas { grid-template-columns: 1fr; }
+  .ss-tr-datos > div { grid-template-columns: 1fr; gap: 0.25rem; }
+}
