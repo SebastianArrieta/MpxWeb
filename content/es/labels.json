@@ -1270,105 +1270,108 @@
   "festivalJazz": {
     "title": "Festival de Jazz",
     "tagline": "Cada año la ciudad colonial se convierte en escenario abierto: jazz, música del Caribe y tradición momposina bajo las estrellas.",
-    "heroImage": "media/images/jazz.jpg",
-    "sections": [
-      {
-        "title": "Cuándo es",
-        "text": "FestiJazz suele celebrarse en septiembre, pero las fechas cambian cada año. En 2026, la edición XII tuvo tres noches de conciertos gratuitos (del 3 al 5 de septiembre, desde las 7:00 p. m.) en el Parque del Jazz."
-      },
-      {
-        "title": "La ciudad se vuelve escenario",
-        "text": "Además del Parque del Jazz, la agenda reciente ha llevado música y actividades a calles, plazas, el Claustro de San Agustín y la Albarrada de Santa Bárbara. Cada edición publica sus propios espacios y horarios."
-      },
-      {
-        "title": "Encuentro de músicos",
-        "text": "Agrupaciones colombianas e invitadas de otros países se encuentran con los sonidos del Caribe. En 2026 participaron, entre otros, Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni y Sélène Saint-Aimé."
-      },
-      {
-        "title": "Más que conciertos",
-        "text": "El festival suma formación musical, cine al aire libre, desfile folclórico, circo, feria artesanal y cocina local. La programación cambia cada año: aquí reunimos actividades documentadas de la edición 2026."
-      }
+    "heroImage": "media/images/jazz/fotos/concierto-cantante.webp",
+    "heroAlt": "Sélène Saint-Aimé canta con su contrabajo en el escenario del festival",
+    "heroCredit": "Foto: Icultur · Alcaldía de Mompox",
+    "heroLabel": "Mompox, Bolívar",
+    "heroFacts": [
+      "Cada septiembre",
+      "Tres noches de conciertos gratuitos",
+      "Parque del Jazz, desde las 7:00 p. m."
     ],
-    "ensemble": {
-      "eyebrow": "Sonidos de la noche",
-      "title": "Jazz y Caribe en un mismo escenario",
-      "lead": "Toca cada instrumento para sentir la mezcla que hace único al Festijazz de Mompox.",
-      "soundHint": "Haz clic en un instrumento para escuchar un acorde",
-      "items": [
-        {
-          "id": "saxofon",
-          "name": "Saxofón tenor",
-          "role": "Melodía nocturna",
-          "detail": "Improvisación cálida de latón que resuena contra las fachadas coloniales y el malecón."
-        },
-        {
-          "id": "trompeta",
-          "name": "Trompeta",
-          "role": "Brillo de plaza",
-          "detail": "Fraseos luminosos al aire libre que dialogan con la tradición de las bandas sabaneras."
-        },
-        {
-          "id": "caribe",
-          "name": "Tambores y gaitas",
-          "role": "Raíz momposina",
-          "detail": "Tambor alegre, llamador y gaitas costeñas: el pulso del río Magdalena fundido con el jazz."
-        },
-        {
-          "id": "ritmo",
-          "name": "Contrabajo y batería",
-          "role": "Pulso y cadencia",
-          "detail": "La base acústica que une el swing clásico con los aires del Caribe hasta la madrugada."
-        }
-      ]
-    },
-    "consejosTitle": "Consejos para asistir",
-    "consulta": "Ver fechas clave del festival",
-    "consejos": [
-      "Reserva alojamiento con meses de anticipación.",
-      "Lleva efectivo y planea llegar temprano a las plazas.",
-      "Las fechas cambian cada edición (suele ser en septiembre); consulta los canales oficiales de Icultur antes de viajar."
-    ],
-    "origenTitle": "Origen",
-    "origenText": "Durante el día hay espacios para aprender, recorrer muestras y encontrarse con la cultura local; al caer la noche, los conciertos llenan el Parque del Jazz. Esta guía resume actividades realizadas en 2026: la agenda de la próxima edición debe confirmarse con sus organizadores.",
-    "escenariosTitle": "Una agenda para vivir de día y de noche",
-    "escenarios": [
+    "introTitle": "Así se vive el festival",
+    "introText": "De día hay desfile, fritos, talleres y música en la calle; al caer la noche, los conciertos llenan el Parque del Jazz. La programación cambia cada año: confirma fechas y horarios con Icultur antes de viajar.",
+    "temas": [
       {
-        "title": "Aprender y tocar",
-        "text": "El Campamento de Jazz reunió a jóvenes músicos para jornadas intensivas de técnica, improvisación y ensamble en el Claustro de San Agustín; su cierre incluyó un concierto dentro del festival. También hubo talleres formativos en municipios vecinos."
+        "id": "conciertos",
+        "label": "Las noches",
+        "title": "Conciertos en el Parque del Jazz",
+        "text": "Al caer la noche, agrupaciones colombianas e invitadas de otros países se encuentran con los sonidos del Caribe, al aire libre y con entrada libre. En ediciones recientes han tocado Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni y Sélène Saint-Aimé.",
+        "meta": "Tres noches · desde las 7:00 p. m. · Parque del Jazz",
+        "images": [
+          "media/images/jazz/fotos/concierto-luces.webp"
+        ],
+        "alt": "Escenario del festival iluminado con luces rosadas durante un concierto nocturno",
+        "credit": "Foto: Icultur · Alcaldía de Mompox"
       },
       {
-        "title": "La calle también suena",
-        "text": "Street Jazz llevó música a calles y plazas. El desfile cultural Río de Gente recorrió el pueblo y el circo sumó funciones para públicos familiares."
+        "id": "rio-de-gente",
+        "label": "Desfile y calle",
+        "title": "Río de Gente y Street Jazz",
+        "text": "Comparsas y grupos folclóricos de la región recorren el pueblo con polleras, sombreros y velas encendidas: es la bienvenida al festival. Durante esos días, el Street Jazz lleva la música a esquinas y plazas, sin escenario.",
+        "meta": "Primera noche, al caer la tarde · calles del centro",
+        "images": [
+          "media/images/jazz/fotos/rio-trio.webp"
+        ],
+        "alt": "Bailarines de una comparsa con polleras de cuadros rojos y sombreros vueltiaos",
+        "credit": "Foto: Alcaldía de Mompox"
       },
       {
-        "title": "Cine, oficios y sabores",
-        "text": "La agenda incluyó una proyección del FICCI en la Plaza San Francisco, exposición de arte, feria artesanal y gastronómica en la Albarrada de Santa Bárbara, y espacios de promoción de lectura."
+        "id": "frito",
+        "label": "Sabores",
+        "title": "Festival del Frito",
+        "text": "Cocineras y cocineros de la tradición momposina preparan fritos en la Albarrada, con el río Magdalena al lado.",
+        "meta": "De día, durante el festival · Albarrada",
+        "images": [
+          "media/images/jazz/temas/frito.webp"
+        ],
+        "alt": "Fritos momposinos recién hechos junto al río",
+        "credit": "Imagen ilustrativa generada con IA, mientras conseguimos fotos reales del Festival del Frito"
       },
       {
-        "title": "La noche del concierto",
-        "text": "Del 3 al 5 de septiembre de 2026, los conciertos gratuitos empezaron a las 7:00 p. m. en el Parque del Jazz. Artistas colombianos e invitados internacionales compartieron el escenario."
-      }
-    ],
-    "galeriaTitle": "Galería",
-    "galeriaConcierto": "Concierto {n}",
-    "galeria": [
-      {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Festival Jazz — concierto 1"
+        "id": "feria",
+        "label": "Oficios",
+        "title": "Feria artesanal y gastronómica",
+        "text": "Filigrana, bolsos pintados a mano, licores de la casa y cocina local en las carpas de la Albarrada de Santa Bárbara.",
+        "meta": "Todas las tardes del festival · Albarrada de Santa Bárbara",
+        "images": [
+          "media/images/jazz/fotos/feria-filigrana.webp"
+        ],
+        "alt": "Artesana muestra un collar de filigrana momposina en su puesto de la feria",
+        "credit": "Foto: Icultur · Alcaldía de Mompox"
       },
       {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Festival Jazz — concierto 2"
+        "id": "saxofon",
+        "label": "Todo el año",
+        "title": "El saxofón de San Francisco",
+        "text": "En la plaza de San Francisco, un saxofón dorado de filigrana recuerda que Mompox es tierra de jazz los 365 días, aunque el festival haya terminado.",
+        "meta": "Plaza de San Francisco · siempre a la vista",
+        "images": [
+          "media/images/jazz/fotos/sax-dia.webp",
+          "media/images/jazz/fotos/sax-atardecer.webp"
+        ],
+        "alt": "Monumento al saxofón en la plaza de San Francisco, de día y al atardecer",
+        "credit": "Fotos: @mompoxretro y @okitrujillo vía Instagram"
       },
       {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Festival Jazz — concierto 3"
+        "id": "talleres",
+        "label": "Formación",
+        "title": "Campamento de Jazz y talleres",
+        "text": "Jóvenes músicos de Bolívar y de otras regiones de Colombia pasan jornadas de técnica, improvisación y ensamble en el Claustro de San Agustín; la clausura es un concierto abierto al público. En municipios vecinos también hay talleres de danza y música.",
+        "meta": "De día, durante el festival · Claustro de San Agustín",
+        "images": [
+          "media/illustrations/jazz/contrabajo.webp"
+        ],
+        "alt": "",
+        "credit": ""
+      },
+      {
+        "id": "arte",
+        "label": "Arte y cine",
+        "title": "Los colores del jazz",
+        "text": "Un claustro colonial se vuelve galería durante el festival. Alrededor hay cine al aire libre, murales nuevos, diseño local y una pasarela de moda.",
+        "meta": "De día · Claustro de San Carlos y plazas del centro",
+        "images": [
+          "media/images/jazz/temas/arte.webp"
+        ],
+        "alt": "Patio colonial del Claustro de San Carlos",
+        "credit": "Foto: O--o · Wikimedia Commons · CC BY 3.0"
       }
     ],
     "afiches": {
       "eyebrow": "Memoria gráfica",
-      "title": "Tres ediciones, tres afiches",
-      "intro": "El arte oficial de cada año también cuenta la historia del festival. Desliza para recorrer los carteles de 2024, 2025 y 2026; toca uno para verlo en grande.",
+      "title": "Un afiche por edición",
+      "intro": "El arte oficial de cada año también cuenta la historia del festival. Abre cualquiera para verlo en tamaño completo.",
       "hint": "Desliza para explorar",
       "prev": "Afiche anterior",
       "next": "Afiche siguiente",
@@ -1399,7 +1402,15 @@
         }
       ]
     },
-    "notaPrograma": "Archivo de la edición 2026. Fechas, artistas, escenarios y actividades pueden cambiar en futuras ediciones.",
+    "consejosTitle": "Consejos para asistir",
+    "consejos": [
+      "Reserva alojamiento con meses de anticipación.",
+      "Lleva efectivo y planea llegar temprano a las plazas.",
+      "Las fechas cambian cada edición (suele ser en septiembre); consulta los canales oficiales de Icultur antes de viajar."
+    ],
+    "consulta": "Ver fechas clave del festival",
+    "notaPrograma": "Las actividades descritas corresponden a ediciones recientes; fechas, artistas y escenarios cambian cada año.",
+    "fuentesProgramaLabel": "Fuentes de la programación",
     "fuentesPrograma": [
       {
         "label": "Icultur - Festival 2026",
@@ -1410,11 +1421,10 @@
         "url": "https://mincultura.gov.co/noticias/Paginas/el-ministerio-de-cultura-acompana-el-desarrollo-del-campamento-de-jazz-de-mompox-2026.aspx"
       },
       {
-        "label": "Agenda cultural 2026 - Regi?n Caribe",
+        "label": "Agenda cultural 2026 - Región Caribe",
         "url": "https://www.regioncaribe.org/post/conoce-la-programaci%C3%B3n-de-festijazz-mompox-2026"
       }
-    ],
-    "fuentesProgramaLabel": "Fuentes de la programación"
+    ]
   },
   "galeriaPagina": {
     "title": "Galería",
