@@ -1262,105 +1262,108 @@
   "festivalJazz": {
     "title": "Jazz Festival",
     "tagline": "Each year the colonial town becomes an open-air stage for jazz, Caribbean music and Momposino tradition beneath the stars.",
-    "heroImage": "media/images/jazz.jpg",
-    "sections": [
-      {
-        "title": "When it happens",
-        "text": "Festijazz is usually held in September, but dates change each year. In 2026, the 12th edition had three free concert nights (3 to 5 September, starting at 7 p.m.) at Parque del Jazz."
-      },
-      {
-        "title": "The town becomes a stage",
-        "text": "Alongside Parque del Jazz, recent programmes have brought music and activities to streets, squares, the San Agustín cloister and the Albarrada by Santa Bárbara. Venues and times vary by edition."
-      },
-      {
-        "title": "A meeting of musicians",
-        "text": "Colombian groups and international guests meet Caribbean sounds. In 2026, performers included Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni and Sélène Saint-Aimé."
-      },
-      {
-        "title": "More than concerts",
-        "text": "The festival includes music training, outdoor cinema, a folklore parade, circus, craft fair and local food. The programme changes each year; this page gathers activities documented in the 2026 edition."
-      }
+    "heroImage": "media/images/jazz/fotos/concierto-cantante.webp",
+    "heroAlt": "Sélène Saint-Aimé sings with her double bass on the festival stage",
+    "heroCredit": "Photo: Icultur · Alcaldía de Mompox",
+    "heroLabel": "Mompox, Bolívar",
+    "heroFacts": [
+      "Every September",
+      "Three nights of free concerts",
+      "Parque del Jazz, from 7:00 p.m."
     ],
-    "ensemble": {
-      "eyebrow": "Sounds of the night",
-      "title": "Jazz and the Caribbean on one stage",
-      "lead": "Tap each instrument to explore the blend that makes Mompox Festijazz one of a kind.",
-      "soundHint": "Click an instrument to play a soft chord",
-      "items": [
-        {
-          "id": "saxofon",
-          "name": "Tenor saxophone",
-          "role": "Night melody",
-          "detail": "Warm brass improvisation echoing off colonial facades and along the riverfront."
-        },
-        {
-          "id": "trompeta",
-          "name": "Trumpet",
-          "role": "Plaza brightness",
-          "detail": "Luminous open-air phrases conversing with the Caribbean brass band tradition."
-        },
-        {
-          "id": "caribe",
-          "name": "Drums & gaitas",
-          "role": "Momposino roots",
-          "detail": "Tambor alegre, llamador and coastal gaita flutes: the pulse of the Magdalena woven into jazz."
-        },
-        {
-          "id": "ritmo",
-          "name": "Double bass & drums",
-          "role": "Groove & cadence",
-          "detail": "The acoustic heartbeat uniting classic swing with Caribbean rhythms late into the night."
-        }
-      ]
-    },
-    "consejosTitle": "Tips for attending",
-    "consulta": "See festival key dates",
-    "consejos": [
-      "Book accommodation months in advance.",
-      "Bring cash and arrive early at the squares.",
-      "Dates change with each edition (usually September); check Icultur’s official channels before you travel."
-    ],
-    "origenTitle": "Origins",
-    "origenText": "By day, visitors can learn, explore exhibitions and meet local culture; after dark, concerts fill Parque del Jazz. This guide summarises activities held in 2026. Confirm the next edition’s programme with the organisers.",
-    "escenariosTitle": "A festival by day and by night",
-    "escenarios": [
+    "introTitle": "How the festival is lived",
+    "introText": "By day there is a parade, fried food, workshops and music in the street; when night falls, concerts fill the Parque del Jazz. The programme changes every year: check dates and times with Icultur before you travel.",
+    "temas": [
       {
-        "title": "Learn and play",
-        "text": "The Jazz Camp brought young musicians together for intensive sessions in technique, improvisation and ensemble playing at the San Agustín cloister. It closed with a festival concert. Training workshops also took place in nearby towns."
+        "id": "conciertos",
+        "images": [
+          "media/images/jazz/fotos/concierto-luces.webp"
+        ],
+        "label": "The nights",
+        "title": "Concerts in the Parque del Jazz",
+        "text": "When night falls, Colombian groups and guests from abroad meet the sounds of the Caribbean, outdoors and free of charge. Recent editions have featured Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni and Sélène Saint-Aimé.",
+        "meta": "Three nights · from 7:00 p.m. · Parque del Jazz",
+        "alt": "Festival stage lit in pink during a night concert",
+        "credit": "Photo: Icultur · Alcaldía de Mompox"
       },
       {
-        "title": "The streets have a soundtrack",
-        "text": "Street Jazz brought music to streets and squares. The Río de Gente cultural parade crossed town, while circus performances welcomed families."
+        "id": "rio-de-gente",
+        "images": [
+          "media/images/jazz/fotos/rio-trio.webp"
+        ],
+        "label": "Parade and street",
+        "title": "Río de Gente and Street Jazz",
+        "text": "Comparsas and folk groups from the region parade through town in polleras, hats and lit candles: it is the festival’s welcome. During those days, Street Jazz takes music to corners and squares, no stage needed.",
+        "meta": "First night, at dusk · historic centre streets",
+        "alt": "Comparsa dancers in red gingham polleras and vueltiao hats",
+        "credit": "Photo: Alcaldía de Mompox"
       },
       {
-        "title": "Film, craft and flavour",
-        "text": "The programme included an outdoor FICCI screening at San Francisco Square, an art exhibition, a craft and food fair at the Albarrada by Santa Bárbara, and reading activities."
+        "id": "frito",
+        "images": [
+          "media/images/jazz/temas/frito.webp"
+        ],
+        "label": "Flavours",
+        "title": "Fried Food Festival",
+        "text": "Cooks who keep the Momposino tradition alive fry their specialities on the Albarrada, right beside the Magdalena River.",
+        "meta": "Daytime, during the festival · Albarrada",
+        "alt": "Freshly made Momposino fried snacks by the river",
+        "credit": "AI-generated illustrative image, until we get real photos of the Fried Food Festival"
       },
       {
-        "title": "Concert nights",
-        "text": "From 3 to 5 September 2026, free concerts began at 7 p.m. at Parque del Jazz, bringing Colombian artists and international guests together on stage."
-      }
-    ],
-    "galeriaTitle": "Gallery",
-    "galeriaConcierto": "Concert {n}",
-    "galeria": [
-      {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Jazz Festival — concert 1"
+        "id": "feria",
+        "images": [
+          "media/images/jazz/fotos/feria-filigrana.webp"
+        ],
+        "label": "Crafts",
+        "title": "Craft and food fair",
+        "text": "Filigree, hand-painted bags, house liqueurs and local cooking in the tents along the Albarrada de Santa Bárbara.",
+        "meta": "Every afternoon of the festival · Albarrada de Santa Bárbara",
+        "alt": "Artisan shows a Momposino filigree necklace at her fair stall",
+        "credit": "Photo: Icultur · Alcaldía de Mompox"
       },
       {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Jazz Festival — concert 2"
+        "id": "saxofon",
+        "images": [
+          "media/images/jazz/fotos/sax-dia.webp",
+          "media/images/jazz/fotos/sax-atardecer.webp"
+        ],
+        "label": "All year round",
+        "title": "The San Francisco saxophone",
+        "text": "In the San Francisco square, a golden filigree saxophone reminds everyone that Mompox is jazz country 365 days a year, even after the festival ends.",
+        "meta": "San Francisco square · always on view",
+        "alt": "Saxophone monument in the San Francisco square, by day and at sunset",
+        "credit": "Photos: @mompoxretro and @okitrujillo via Instagram"
       },
       {
-        "src": "media/images/muestra-mompox.svg",
-        "caption": "Jazz Festival — concert 3"
+        "id": "talleres",
+        "images": [
+          "media/illustrations/jazz/contrabajo.webp"
+        ],
+        "label": "Learning",
+        "title": "Jazz Camp and workshops",
+        "text": "Young musicians from Bolívar and other regions of Colombia spend days on technique, improvisation and ensemble playing at the Claustro de San Agustín; the closing is a concert open to the public. Neighbouring towns also host dance and music workshops.",
+        "meta": "Daytime, during the festival · Claustro de San Agustín",
+        "alt": "",
+        "credit": ""
+      },
+      {
+        "id": "arte",
+        "images": [
+          "media/images/jazz/temas/arte.webp"
+        ],
+        "label": "Art and film",
+        "title": "The colours of jazz",
+        "text": "A colonial cloister becomes a gallery during the festival. Around it there is open-air cinema, new murals, local design and a fashion show.",
+        "meta": "Daytime · Claustro de San Carlos and central squares",
+        "alt": "Colonial courtyard of the Claustro de San Carlos",
+        "credit": "Photo: O--o · Wikimedia Commons · CC BY 3.0"
       }
     ],
     "afiches": {
       "eyebrow": "Graphic archive",
-      "title": "Three editions, three posters",
-      "intro": "Each year’s official artwork tells part of the festival’s story. Scroll through the 2024, 2025 and 2026 posters; open any one to see it full size.",
+      "title": "One poster per edition",
+      "intro": "Each year’s official artwork tells part of the festival’s story. Open any poster to see it full size.",
       "hint": "Scroll to explore",
       "prev": "Previous poster",
       "next": "Next poster",
@@ -1391,7 +1394,15 @@
         }
       ]
     },
-    "notaPrograma": "Archive of the 2026 edition. Dates, artists, venues and activities may change in future editions.",
+    "consejosTitle": "Tips for attending",
+    "consejos": [
+      "Book accommodation months in advance.",
+      "Bring cash and arrive early at the squares.",
+      "Dates change with each edition (usually September); check Icultur’s official channels before you travel."
+    ],
+    "consulta": "See festival key dates",
+    "notaPrograma": "The activities described come from recent editions; dates, artists and venues change every year.",
+    "fuentesProgramaLabel": "Programme sources",
     "fuentesPrograma": [
       {
         "label": "Icultur - 2026 Festival",
@@ -1402,11 +1413,10 @@
         "url": "https://mincultura.gov.co/noticias/Paginas/el-ministerio-de-cultura-acompana-el-desarrollo-del-campamento-de-jazz-de-mompox-2026.aspx"
       },
       {
-        "label": "2026 cultural programme - Regi?n Caribe",
+        "label": "2026 cultural programme - Región Caribe",
         "url": "https://www.regioncaribe.org/post/conoce-la-programaci%C3%B3n-de-festijazz-mompox-2026"
       }
-    ],
-    "fuentesProgramaLabel": "Programme sources"
+    ]
   },
   "galeriaPagina": {
     "title": "Gallery",
