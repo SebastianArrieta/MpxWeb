@@ -99,11 +99,15 @@
 }
 
 .app-shell .site-header .site-nav-group > summary::after {
-  content: '⌄';
+  content: '';
+  width: 0.75em;
+  height: 0.75em;
+  background: currentColor;
+  -webkit-mask: var(--chevron) center / contain no-repeat;
+  mask: var(--chevron) center / contain no-repeat;
   display: inline-block;
-  font-size: 0.82em;
-  line-height: 1;
-  transform: translateY(-1px);
+  margin-left: 0.3em;
+  transform: translateY(1px);
   transition: transform 0.22s var(--ease);
 }
 

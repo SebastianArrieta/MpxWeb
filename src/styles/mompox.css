@@ -220,7 +220,7 @@
   font-size: 0.84rem;
 }
 .site-nav-group > summary::-webkit-details-marker { display: none; }
-.site-nav-group > summary::after { content: '⌄'; font-size: 0.8em; transition: transform 0.2s ease; }
+.site-nav-group > summary::after { content: ''; display: inline-block; width: 0.75em; height: 0.75em; margin-left: 0.3em; background: currentColor; -webkit-mask: var(--chevron) center / contain no-repeat; mask: var(--chevron) center / contain no-repeat; transition: transform 0.2s ease; }
 .site-nav-group[open] > summary::after { transform: rotate(180deg); }
 .site-nav-group > summary:hover,
 .site-nav-group[open] > summary { background: var(--white); color: var(--mpx-teja-deep); }

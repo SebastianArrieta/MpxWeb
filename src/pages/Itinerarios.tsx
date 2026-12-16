@@ -3,6 +3,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import placesData from '../../content/places/places.json'
+import Flecha from '../components/Flecha'
 
 /* Itinerarios — "Plano del caminante"
    Un plano dibujado del centro histórico donde la ruta se traza sobre la
@@ -183,7 +184,7 @@ export default function Itinerarios() {
                 <p className="it-dia__ref">
                   {d.texto}{' '}
                   <button type="button" className="it-link" onClick={() => setRutaId(d.ref as string)}>
-                    {l.verRuta} →
+                    {l.verRuta} <Flecha />
                   </button>
                 </p>
               ) : (
@@ -225,7 +226,7 @@ export default function Itinerarios() {
           <div className="it-fiestas__links">
             {l.fiestasLinks.map((f) => (
               <Link key={f.to} to={f.to} className="it-fiestas__link">
-                {f.label} <span aria-hidden="true">→</span>
+                {f.label} <Flecha />
               </Link>
             ))}
           </div>
@@ -233,7 +234,7 @@ export default function Itinerarios() {
       </Reveal>
 
       <Link to="/mapa" className="btn btn--primary it-cta">
-        {l.ctaMapa} <span aria-hidden="true">→</span>
+        {l.ctaMapa} <Flecha />
       </Link>
     </div>
   )

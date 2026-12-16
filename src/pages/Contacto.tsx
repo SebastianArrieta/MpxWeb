@@ -1,6 +1,7 @@
 import { useRef, useState, type FocusEvent, type FormEvent } from 'react'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
+import Flecha from '../components/Flecha'
 
 /** Si está configurado, el formulario envía a Formspree; si no, abre WhatsApp. */
 const FORMSPREE_ENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT?.trim() || ''
@@ -255,7 +256,7 @@ export default function Contacto() {
                 {!FORMSPREE_ENDPOINT && whatsappLink ? (
                   <>
                     {' '}
-                    <a href={whatsappLink} target="_blank" rel="noreferrer">{l.formAbrirWhatsapp} ↗</a>
+                    <a href={whatsappLink} target="_blank" rel="noreferrer">{l.formAbrirWhatsapp} <Flecha dir="ext" /></a>
                   </>
                 ) : null}
               </p>
@@ -264,7 +265,7 @@ export default function Contacto() {
               <p className="form-error" role="alert">
                 {l.formErrorEnvio}{' '}
                 {whatsappLink ? (
-                  <a href={whatsappLink} target="_blank" rel="noreferrer">WhatsApp ↗</a>
+                  <a href={whatsappLink} target="_blank" rel="noreferrer">WhatsApp <Flecha dir="ext" /></a>
                 ) : null}
               </p>
             ) : null}

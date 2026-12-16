@@ -4,6 +4,7 @@ import { Link } from './LocaleLink'
 import { mediaUrl } from '../helpers/mediaUrl'
 import { useApp } from '../context/AppContext'
 import placesData from '../../content/places/places.json'
+import Flecha from './Flecha'
 
 export type Lugar = {
   lugar: string
@@ -273,7 +274,25 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
   const closeRef = useRef<HTMLButtonElement | null>(null)
   const lastFocused = useRef<HTMLElement | null>(null)
 
-  const close = useCallback(() => setActive(null), [])
+  const close = useCallback(() => {
+    setActive(null)
+    // Opened from a link like #fiesta-corpus: drop the hash so the same link works again.
+    if (items.some((e) => `#${e.key}` === window.location.hash)) {
+      const { pathname, search } = window.location
+      window.history.replaceState(window.history.state, '', pathname + search)
+    }
+  }, [items])
+
+  // A link to #<tile key> (e.g. from the events calendar) opens that tile in the viewer.
+  useEffect(() => {
+    const openFromHash = () => {
+      const i = items.findIndex((e) => `#${e.key}` === window.location.hash)
+      if (i >= 0) setActive(i)
+    }
+    openFromHash()
+    window.addEventListener('hashchange', openFromHash)
+    return () => window.removeEventListener('hashchange', openFromHash)
+  }, [items])
   const step = useCallback(
     (dir: 1 | -1) =>
       setActive((prev) => (prev === null ? prev : (prev + dir + items.length) % items.length)),
@@ -362,7 +381,7 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
                     : ` detalles__tile--texto detalles__tile--t${textTiles++ % 3}`
                 const icono = !entry.thumb && entry.icono ? ICONOS[entry.icono] : null
                 return (
-                  <li key={entry.key} className={i === 0 ? 'detalles__lead' : undefined}>
+                  <li key={entry.key} id={entry.key} className={i === 0 ? 'detalles__lead' : undefined}>
                     <button
                       type="button"
                       className={`detalles__tile${tone}`}
@@ -470,26 +489,26 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
                   ) : null}
                   {current.enlace ? (
                     <Link to={current.enlace.to} className="detalles__mapa">
-                      {current.enlace.label} →
+                      {current.enlace.label} <Flecha />
                     </Link>
                   ) : null}
                   {current.kind === 'sabor' ? (
                     <Link to="/mapa?categoria=restaurantes" className="detalles__mapa">
-                      {l.verRestaurantes} →
+                      {l.verRestaurantes} <Flecha />
                     </Link>
                   ) : null}
                   {current.mapa ? (
                     <Link to={`/mapa?lugar=${current.mapa}`} className="detalles__mapa">
-                      {l.verMapa} →
+                      {l.verMapa} <Flecha />
                     </Link>
                   ) : null}
                   {current.credit ? <p className="detalles__credit">{current.credit}</p> : null}
                   <div className="detalles__nav">
                     <button type="button" aria-label={l.visor.anterior} onClick={() => step(-1)}>
-                      ←
+                      <Flecha dir="izq" plano />
                     </button>
                     <button type="button" aria-label={l.visor.siguiente} onClick={() => step(1)}>
-                      →
+                      <Flecha plano />
                     </button>
                   </div>
                 </div>

@@ -10,6 +10,7 @@ import {
   RiverChannelSvg,
   RiverWaterOverlaySvg,
 } from './RiverWildlife'
+import Flecha from './Flecha'
 
 type TimelineProps = {
   showCultural?: boolean
@@ -153,7 +154,7 @@ export default function Timeline({ showCultural = true }: TimelineProps) {
               disabled={active === 0}
               aria-label={labels.timelineUi.prev}
             >
-              ↑
+              <Flecha dir="arriba" plano />
             </button>
             <button
               type="button"
@@ -162,7 +163,7 @@ export default function Timeline({ showCultural = true }: TimelineProps) {
               disabled={active === events.length - 1}
               aria-label={labels.timelineUi.next}
             >
-              ↓
+              <Flecha dir="abajo" plano />
             </button>
           </div>
         </header>

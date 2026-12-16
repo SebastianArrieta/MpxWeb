@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
+import Flecha from '../components/Flecha'
 
 /* Cómo llegar — "Rumbo a Mompox"
    Ambientada en el camino: poste con letreros verdes de destino, un mapa
@@ -250,7 +251,7 @@ export default function ComoLlegar() {
                 <span className="cl-fila__tipo">{e.tipo}</span>
                 <span className="cl-fila__detalle">{e.detalle}</span>
                 <a className="cl-fila__link" href={e.web} target="_blank" rel="noreferrer">
-                  {e.webLabel} <span aria-hidden="true">↗</span>
+                  {e.webLabel} <Flecha dir="ext" />
                 </a>
               </li>
             ))}
@@ -278,10 +279,10 @@ export default function ComoLlegar() {
       <p className="cl-nota">{l.nota}</p>
       <div className="cl-acciones">
         <Link to="/mapa" className="btn btn--primary">
-          {l.ctaMapa} <span aria-hidden="true">→</span>
+          {l.ctaMapa} <Flecha />
         </Link>
         <Link to="/guia-practica" className="cl-acciones__guia">
-          {l.ctaGuia} <span aria-hidden="true">→</span>
+          {l.ctaGuia} <Flecha />
         </Link>
       </div>
     </div>

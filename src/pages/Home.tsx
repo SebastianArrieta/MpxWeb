@@ -6,6 +6,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Filigrana from '../components/Filigrana'
+import Flecha from '../components/Flecha'
 
 type HeroSlide = {
   src: string
@@ -113,7 +114,7 @@ function Proximo({ portada }: { portada: Portada }) {
       <span className="portada-proximo__punto" aria-hidden="true" />
       <span className="portada-proximo__texto">{info.texto}</span>
       <span className="portada-proximo__fechas">{info.ev.fechas}</span>
-      <span aria-hidden="true">→</span>
+      <Flecha />
     </Link>
   )
 }
@@ -158,7 +159,7 @@ function CapituloBloque({ c, i }: { c: Capitulo; i: number }) {
           {c.links.map((l, k) => (
             <Link key={l.to} to={l.to} className={k === 0 ? 'capitulo__link capitulo__link--main' : 'capitulo__link'}>
               {l.label}
-              <span aria-hidden="true">→</span>
+              <Flecha />
             </Link>
           ))}
         </Reveal>
@@ -257,7 +258,7 @@ export default function Home() {
           >
             <Link to="/mapa" className="btn btn--primary">
               {labels.inicio.ctaMapa}
-              <span className="btn__arrow" aria-hidden="true">→</span>
+              <span className="btn__arrow" aria-hidden="true"><Flecha plano /></span>
             </Link>
             <Link to="/tours" className="btn btn--ghost">
               {labels.inicio.ctaTours}
@@ -359,7 +360,7 @@ export default function Home() {
                     <strong className="bento__title">{item.label}</strong>
                     <span className="bento__hint">{item.hint}</span>
                   </span>
-                  <span className="bento__arrow" aria-hidden="true">→</span>
+                  <span className="bento__arrow" aria-hidden="true"><Flecha plano /></span>
                 </Link>
               </Reveal>
             )
@@ -376,7 +377,7 @@ export default function Home() {
           <div className="portada-cierre__actions">
             <Link to="/mapa" className="btn btn--primary">
               {labels.inicio.ctaMapa}
-              <span className="btn__arrow" aria-hidden="true">→</span>
+              <span className="btn__arrow" aria-hidden="true"><Flecha plano /></span>
             </Link>
             <Link to="/historia" className="btn btn--ghost portada-cierre__ghost">
               {labels.inicio.ctaHistoria}

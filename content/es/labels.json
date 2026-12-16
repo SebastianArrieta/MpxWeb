@@ -402,6 +402,168 @@
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
     "tagline": "Las fiestas, carreras y ferias que marcan el año en Mompox, empezando por su Santísimo Cristo.",
+    "calendario": {
+      "meses": [
+        "Enero",
+        "Febrero",
+        "Marzo",
+        "Abril",
+        "Mayo",
+        "Junio",
+        "Julio",
+        "Agosto",
+        "Septiembre",
+        "Octubre",
+        "Noviembre",
+        "Diciembre"
+      ],
+      "mesesCortos": [
+        "Ene",
+        "Feb",
+        "Mar",
+        "Abr",
+        "May",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dic"
+      ],
+      "dias": [
+        "Lun",
+        "Mar",
+        "Mié",
+        "Jue",
+        "Vie",
+        "Sáb",
+        "Dom"
+      ],
+      "hoy": "Hoy",
+      "anterior": "Mes anterior",
+      "siguiente": "Mes siguiente",
+      "proximos": "Próximos eventos",
+      "faltan": "Faltan {n} días para {evento}",
+      "manana": "Mañana empieza {evento}",
+      "enCurso": "Hoy: {evento}",
+      "porAnunciar": "{mes} · fechas {anio} por anunciar",
+      "agregar": "+ Agregar a mi calendario",
+      "verMas": "Ver más",
+      "verEnCalendario": "Ver en el calendario",
+      "sinEventos": "Este mes no hay eventos registrados.",
+      "lugar": "Santa Cruz de Mompox, Bolívar, Colombia",
+      "leyenda": {
+        "ss": "Fiestas religiosas",
+        "jazz": "Música y ferias",
+        "otros": "Desfiles y carreras"
+      },
+      "fiestaVerMas": "Ver la fiesta",
+      "eventos": [
+        {
+          "id": "semana-santa",
+          "fiesta": "semana-santa",
+          "frase": "la Semana Santa",
+          "tono": "ss",
+          "pascua": [
+            -10,
+            1
+          ],
+          "to": "/semana-santa"
+        },
+        {
+          "id": "serenata",
+          "title": "Serenata a los difuntos",
+          "frase": "la Serenata a los difuntos",
+          "tono": "ss",
+          "texto": "Miércoles Santo, al atardecer, en el cementerio.",
+          "pascua": [
+            -4
+          ],
+          "to": "/semana-santa"
+        },
+        {
+          "id": "corpus",
+          "fiesta": "corpus",
+          "frase": "el Corpus Christi",
+          "tono": "ss",
+          "pascua": [
+            63
+          ]
+        },
+        {
+          "id": "midnight",
+          "fiesta": "midnight",
+          "frase": "Mompox Midnight",
+          "tono": "jazz",
+          "ediciones": [
+            "2025-07-12"
+          ],
+          "to": "/mompox-midnight"
+        },
+        {
+          "id": "patrias",
+          "fiesta": "patrias",
+          "frase": "las Fiestas Patrias",
+          "tono": "otros",
+          "anual": [
+            "08-03",
+            "08-08"
+          ]
+        },
+        {
+          "id": "carreras",
+          "fiesta": "carreras",
+          "title": "Mompox 15K",
+          "frase": "la Mompox 15K",
+          "tono": "otros",
+          "ediciones": [
+            "2024-08-18",
+            "2026-08-16"
+          ],
+          "mesHabitual": 8,
+          "to": "/carreras"
+        },
+        {
+          "id": "jazz",
+          "fiesta": "jazz",
+          "frase": "el Festival de Jazz",
+          "tono": "jazz",
+          "ediciones": [
+            [
+              "2026-09-03",
+              "2026-09-05"
+            ]
+          ],
+          "mesHabitual": 9,
+          "to": "/festival-jazz"
+        },
+        {
+          "id": "cristo",
+          "fiesta": "cristo",
+          "frase": "el Santísimo Cristo",
+          "tono": "ss",
+          "anual": "09-14"
+        },
+        {
+          "id": "difuntos",
+          "fiesta": "difuntos",
+          "frase": "el Día de los Difuntos",
+          "tono": "ss",
+          "anual": [
+            "11-01",
+            "11-02"
+          ]
+        },
+        {
+          "id": "inmaculada",
+          "fiesta": "inmaculada",
+          "frase": "la Inmaculada Concepción",
+          "tono": "ss",
+          "anual": "12-08"
+        }
+      ]
+    },
     "fiestas": {
       "title": "El año en Mompox",
       "text": "Fiestas, carreras y ferias, empezando por su Cristo. Toca cualquier cuadro para ver qué pasa ese día.",
@@ -420,7 +582,10 @@
           "resumen": "Novena, misas cada hora y un castillo de fuegos para cerrar el día.",
           "text": "Del 5 al 13 de septiembre hay novena cada noche en San Agustín, y al terminar estallan los voladores. El 14 la iglesia se llena de flores y hay misa cada hora para los fieles de Mompox y de toda la depresión momposina. La procesión, que no salía desde 1964, volvió en el año 2000. Por la noche, después de la última misa, se quema un castillo en honor al Santísimo.",
           "dato": "Según la leyenda de los tres Cristos, este es el que se quedó en Mompox.",
-          "enlace": {"to": "/semana-santa", "label": "Leer la leyenda de los tres Cristos"},
+          "enlace": {
+            "to": "/semana-santa",
+            "label": "Leer la leyenda de los tres Cristos"
+          },
           "thumb": "media/images/eventos/santisimo-cristo-thumb.webp",
           "src": "media/images/eventos/santisimo-cristo.webp",
           "alt": "El Santísimo Cristo de Mompox en su altar de la Basílica de San Agustín, entre flores y velas"
@@ -435,12 +600,15 @@
           "alt": "Paso de Semana Santa con la imagen de una virgen, de noche",
           "resumen": "Del Jueves de Dolores al Lunes de Pascua.",
           "text": "La fiesta más grande de Mompox: procesiones de día y de noche, marchas fúnebres y nazarenos de azul por las calles. Tiene su propia página con el programa día por día.",
-          "enlace": {"to": "/semana-santa", "label": "Ver la Semana Santa"}
+          "enlace": {
+            "to": "/semana-santa",
+            "label": "Ver la Semana Santa"
+          }
         },
         {
           "id": "corpus",
           "title": "Corpus Christi",
-          "fecha": "Un domingo de finales de junio",
+          "fecha": "Domingo de Corpus Christi (finales de mayo o junio)",
           "donde": "Desde la Inmaculada Concepción",
           "icono": "alfombra",
           "resumen": "Alfombras de aserrín teñido y bendiciones en cada esquina.",
@@ -455,7 +623,10 @@
           "icono": "bombillo",
           "resumen": "Feria nocturna de 5:00 p.m. a medianoche.",
           "text": "Una noche de música, cine al parque, danza y negocios locales a lo largo de la Calle del Medio. La idea salió de Mompox y hoy recorre otros municipios de Bolívar. Tiene su propia página.",
-          "enlace": {"to": "/mompox-midnight", "label": "Ver Mompox Midnight"}
+          "enlace": {
+            "to": "/mompox-midnight",
+            "label": "Ver Mompox Midnight"
+          }
         },
         {
           "id": "patrias",
@@ -475,7 +646,10 @@
           "icono": "dorsal",
           "resumen": "La 15K se corre de noche por el centro histórico.",
           "text": "La Mompox 15K, con su versión de 7,5K, se corre de noche entre iglesias y plazas del centro histórico; antes estuvo la Mompox 10K, en 2021 y 2022. Tienen su propia página con el historial, el recorrido y las fuentes.",
-          "enlace": {"to": "/carreras", "label": "Ver las carreras"}
+          "enlace": {
+            "to": "/carreras",
+            "label": "Ver las carreras"
+          }
         },
         {
           "id": "jazz",
@@ -487,7 +661,10 @@
           "alt": "Saxofonista tocando al atardecer en Mompox",
           "resumen": "Conciertos, Street Jazz y el desfile Río de Gente.",
           "text": "Cada septiembre el jazz se toma el Parque del Jazz y las esquinas del centro, junto al desfile Río de Gente y la feria artesanal y gastronómica. Tiene su propia página con su historia y programación.",
-          "enlace": {"to": "/festival-jazz", "label": "Ver el Festival de Jazz"}
+          "enlace": {
+            "to": "/festival-jazz",
+            "label": "Ver el Festival de Jazz"
+          }
         },
         {
           "id": "difuntos",

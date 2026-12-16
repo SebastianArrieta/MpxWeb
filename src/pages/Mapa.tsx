@@ -6,6 +6,7 @@ import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'
 import placesData from '../../content/places/places.json'
 import categoriesData from '../../content/places/categories.json'
 import { useApp } from '../context/AppContext'
+import Flecha from '../components/Flecha'
 
 type Place = (typeof placesData.items)[number]
 type MappedPlace = Place & { lat: number; lng: number; ubicacion_verificada: true }
@@ -206,7 +207,7 @@ export default function Mapa() {
         </p>
       ) : null}
       <a className="btn btn--primary" href={directions(place)} target="_blank" rel="noreferrer">
-        {mapaLabels.ficha.comoLlegar} ↗
+        {mapaLabels.ficha.comoLlegar} <Flecha dir="ext" />
       </a>
     </article>
   )
@@ -293,7 +294,7 @@ export default function Mapa() {
                       <strong>{placeName(place)}</strong>
                       <span>{catLabel(place.categoria)}</span>
                     </span>
-                    <span className="map-list__arrow" aria-hidden="true">↗</span>
+                    <span className="map-list__arrow" aria-hidden="true"><Flecha dir="ext" /></span>
                   </button>
                 </li>
               ))}
