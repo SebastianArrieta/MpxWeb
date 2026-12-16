@@ -10,6 +10,7 @@ import {
 import { Link } from './LocaleLink'
 import { useApp } from '../context/AppContext'
 import MarchasPlayer from './MarchasPlayer'
+import SemanaSantaTradiciones from './SemanaSantaTradiciones'
 import SemanaSantaProgram from './SemanaSantaProgram'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
@@ -438,9 +439,15 @@ export default function SemanaSantaExperience() {
         </Reveal>
       </section>
 
+      <SemanaSantaTradiciones parte="cristos" />
+
       <SemanaSantaProgram colophon={colophon} rule={<FiligreeRule />} />
 
+      <SemanaSantaTradiciones parte="procesion" />
+
       <MarchasPlayer />
+
+      <SemanaSantaTradiciones parte="santica" />
 
       {afiches && afiches.items.length > 0 && (
         <section className="ss-afiches" aria-labelledby="ss-afiches-title">
@@ -581,6 +588,8 @@ export default function SemanaSantaExperience() {
           </div>
         </aside>
       </Reveal>
+
+      <SemanaSantaTradiciones parte="fuentes" />
     </div>
   )
 }
