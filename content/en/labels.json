@@ -401,8 +401,11 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The 15K and 10K races and the Mompox Midnight night fair: what the town has lived, with sources gathered on each page.",
-    "tags": {"carreras": "Sport", "midnight": "Night fair"},
+    "tagline": "The races, the Mompox Midnight night fair and the festivities that mark the year in Mompox, with sources on each page.",
+    "tags": {
+      "carreras": "Sport",
+      "midnight": "Night fair"
+    },
     "carreras": {
       "title": "15K and 10K races",
       "tagline": "The Mompox 10K (2021 and 2022) and the Mompox 15K (2024 and 2026), with reported figures and sources at the bottom of the page.",
@@ -417,6 +420,103 @@
       "tagline": "The Calle del Medio night fair: music, outdoor cinema, dance and local businesses from 5:00 p.m. to midnight.",
       "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
       "nota": "2025 edition · Saturday 12 July"
+    },
+    "fiestas": {
+      "title": "Festivities of the year",
+      "text": "The dates that move Mompox the most, starting with its Christ. Tap any tile to see what happens that day.",
+      "cuandoLabel": "When",
+      "dondeLabel": "Where",
+      "fuente": "Festivity information taken from the Mompox Colombia blog by Luis Alfredo Domínguez Hazbún, used with his permission.",
+      "fuenteLink": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html",
+      "fuenteLinkLabel": "See “Otras tradiciones de la villa”",
+      "items": [
+        {
+          "id": "cristo",
+          "title": "Holy Christ",
+          "fecha": "14 September",
+          "donde": "Basilica of San Agustín",
+          "icono": "cruz",
+          "destacado": true,
+          "resumen": "Novena, Masses every hour and fireworks to close the day.",
+          "text": "From 5 to 13 September there is a novena every night at San Agustín, ending with rockets. On the 14th the church fills with flowers and there is Mass every hour for the faithful from Mompox and the whole Mompox depression. The procession, which had not gone out since 1964, returned in 2000. At night, after the last Mass, a firework castle is lit in honour of the Holy Christ.",
+          "dato": "According to the legend of the three Christs, this is the one that stayed in Mompox.",
+          "enlace": {"to": "/semana-santa", "label": "Read the legend of the three Christs"}
+        },
+        {
+          "id": "semana-santa",
+          "title": "Holy Week",
+          "fecha": "March or April",
+          "donde": "The whole historic centre",
+          "thumb": "media/images/de-cerca/pasos.webp",
+          "src": "media/images/semana-santa/hero-pasos-noche.webp",
+          "alt": "Holy Week paso with an image of the Virgin, at night",
+          "resumen": "From Jueves de Dolores to Easter Monday.",
+          "text": "Mompox's biggest celebration: processions by day and night, funeral marches and nazarenos in blue through the streets. It has its own page with the day-by-day programme.",
+          "enlace": {"to": "/semana-santa", "label": "See Holy Week"}
+        },
+        {
+          "id": "corpus",
+          "title": "Corpus Christi",
+          "fecha": "A Sunday in late June",
+          "donde": "From Inmaculada Concepción",
+          "icono": "alfombra",
+          "resumen": "Carpets of dyed sawdust and blessings at every corner.",
+          "text": "The Blessed Sacrament is displayed all day at Inmaculada Concepción and Mass begins at 4 p.m. Neighbours lay carpets of dyed sawdust on the street and decorate their windows. The tabernacle, pushed from inside by several people, stops at every corner to bless the sick while a silver bell rings.",
+          "dato": "The original tabernacle was taken to Jamaica during independence; today's is a 19th-century replica, but the monstrance is the original."
+        },
+        {
+          "id": "patrias",
+          "title": "Patriotic festivities",
+          "fecha": "3 to 8 August",
+          "donde": "Streets and squares of the centre",
+          "icono": "bandera",
+          "resumen": "Dawn bands, the patriotic parade and traditional games.",
+          "text": "They open with a parade of floats. Every day at 5 a.m. a band tours the town on a truck playing porros. On 6 August, after the Te Deum, comes the patriotic parade. From 10 a.m. there are games with a brass band: the greasy pole, the magic pots, the buried rooster and the greased pig. There are also four afternoons of corralejas.",
+          "dato": "6 August is celebrated because on that day in 1810 Mompox declared absolute independence."
+        },
+        {
+          "id": "jazz",
+          "title": "Jazz Festival",
+          "fecha": "September",
+          "donde": "Parque del Jazz and streets of the centre",
+          "thumb": "media/images/de-cerca/saxofon.webp",
+          "src": "media/images/jazz/fotos/sax-atardecer.webp",
+          "alt": "Saxophonist playing at sunset in Mompox",
+          "resumen": "Concerts, Street Jazz and the Río de Gente parade.",
+          "text": "Every September jazz takes over Parque del Jazz and the corners of the centre, along with the Río de Gente parade and the craft and food fair. It has its own page with its history and programme.",
+          "enlace": {"to": "/festival-jazz", "label": "See the Jazz Festival"}
+        },
+        {
+          "id": "difuntos",
+          "title": "Month of the dead",
+          "fecha": "1 and 2 November",
+          "donde": "Municipal Cemetery",
+          "icono": "vela",
+          "resumen": "Candlelit graves and a serenade of funeral marches.",
+          "text": "On 1 November, groups carrying bags and matarratón branches go house to house singing “Los Ángeles Somos”, and cook a shared sancocho with what they collect. On 2 November the cemetery is lit with candles and there is a serenade of funeral marches. Throughout the month many people pray on Mondays at the cemetery chapel.",
+          "dato": "The Animero, a masked man dressed as a nazareno who prayed for souls at night, has been revived as a performance since 2012."
+        },
+        {
+          "id": "inmaculada",
+          "title": "Immaculate Conception",
+          "fecha": "8 December",
+          "donde": "Church of La Concepción",
+          "thumb": "media/images/hero/hero-02-inmaculada.webp",
+          "src": "media/images/hero/hero-02-inmaculada.webp",
+          "alt": "Church of the Immaculate Conception in Mompox",
+          "resumen": "The Virgin goes out before dawn past pavements full of candles.",
+          "text": "After several days of novena, in the early hours of the 8th the image of the Virgin tours the streets while the pavements fill with lit candles. There is a special Mass that day."
+        },
+        {
+          "id": "pito",
+          "title": "Whistle Masses and fireballs",
+          "fecha": "16 to 24 December",
+          "donde": "San Francisco and Santa Bárbara",
+          "icono": "fuego",
+          "resumen": "A dawn novena with whistles, then balls of fire in the squares.",
+          "text": "The novena to the Child Jesus is at 5 a.m. at San Francisco, in the lower neighbourhood, and at Santa Bárbara, in the upper one. During Mass children blow whistles and conch shells. Afterwards, in the squares, young people kick flaming rag balls: the bolas de candela."
+        }
+      ]
     }
   },
   "midnight": {
