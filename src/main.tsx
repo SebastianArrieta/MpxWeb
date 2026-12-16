@@ -24,6 +24,7 @@ import './styles/itinerarios.css'
 import './styles/album.css'
 import './styles/tours.css'
 import './styles/carreras.css'
+import './styles/cruceros.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

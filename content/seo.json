@@ -111,6 +111,19 @@
       }
     },
     {
+      "path": "/cruceros",
+      "image": "media/images/rio-magdalena.jpg",
+      "priority": 0.6,
+      "es": {
+        "title": "Cruceros fluviales a Mompox",
+        "description": "Cruceros por el río Magdalena con escala en Mompox: operador, barcos AmaMagdalena y AmaMelodia, lugar de Mompox en el itinerario y por qué confirmar con el operador."
+      },
+      "en": {
+        "title": "River cruises to Mompox",
+        "description": "Magdalena River cruises that stop in Mompox: the operator, the AmaMagdalena and AmaMelodia ships, where Mompox fits in the itinerary and why to confirm with the operator."
+      }
+    },
+    {
       "path": "/itinerarios",
       "image": "media/images/mompox-albarrada.jpg",
       "priority": 0.7,

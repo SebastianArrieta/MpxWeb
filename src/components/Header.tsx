@@ -94,6 +94,7 @@ export default function Header() {
     { to: '/como-llegar', label: labels.nav.comoLlegar },
     { to: '/itinerarios', label: labels.nav.itinerarios },
     { to: '/tours', label: labels.nav.tours },
+    { to: '/cruceros', label: labels.nav.cruceros },
   ]
 
   return (

@@ -13,6 +13,7 @@ import ComoLlegar from './pages/ComoLlegar'
 import Itinerarios from './pages/Itinerarios'
 import EventoDetalle from './pages/EventoDetalle'
 import Carreras from './pages/Carreras'
+import Cruceros from './pages/Cruceros'
 import NotFound from './pages/NotFound'
 import GuiaPractica from './pages/GuiaPractica'
 
@@ -40,6 +41,7 @@ const pages = (
       }
     />
     <Route path="tours" element={<Tours />} />
+    <Route path="cruceros" element={<Cruceros />} />
     <Route path="galeria" element={<Galeria />} />
     <Route path="como-llegar" element={<ComoLlegar />} />
     <Route path="itinerarios" element={<Itinerarios />} />
