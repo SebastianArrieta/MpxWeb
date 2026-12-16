@@ -1,0 +1,299 @@
+/* ===========================================================================
+   Mompox Midnight — "Verbena de medianoche" (.mn-*)
+   Noche ciruela, bombillos cálidos de guirnalda y toldos de feria a rayas.
+   Distinta de /carreras (noche azul y farol): aquí la noche es de fiesta.
+   =========================================================================== */
+
+.mn-page,
+.start-card--midnight {
+  --mn-noche: oklch(23% 0.06 318);
+  --mn-noche-2: oklch(31% 0.08 330);
+  --mn-bombillo: oklch(88% 0.12 88);
+  --mn-bombillo-glow: oklch(84% 0.15 80);
+  --mn-rojo: oklch(56% 0.17 25);
+  --mn-mostaza: oklch(76% 0.13 80);
+  --mn-turquesa: oklch(62% 0.09 190);
+  --mn-coral: oklch(68% 0.13 40);
+}
+
+.mn-eyebrow {
+  margin: 0 0 0.8rem;
+  color: var(--mn-bombillo);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.mn-titulo {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+.mn-titulo--claro { color: #fff; }
+.mn-titulo--sm { font-size: 1.6rem; }
+.mn-lead { margin: 0; max-width: 44rem; color: var(--muted-foreground); font-size: 1.02rem; line-height: 1.65; }
+.mn-lead--claro { color: oklch(86% 0.025 320); }
+
+.mn-section { margin: 0 0 clamp(3rem, 6vw, 4.5rem); }
+.mn-section__head { margin-bottom: clamp(1.4rem, 3vw, 2rem); }
+
+/* ---------- 1 · Cabecera ---------- */
+.mn-hero {
+  position: relative;
+  display: grid;
+  gap: clamp(1.8rem, 4vw, 3rem);
+  align-items: center;
+  margin: clamp(0.5rem, 2vw, 1.25rem) 0 clamp(3rem, 6vw, 4.5rem);
+  padding: clamp(5rem, 9vw, 6.5rem) clamp(1.25rem, 4vw, 3.5rem) clamp(2.2rem, 5vw, 3.4rem);
+  overflow: hidden;
+  border-radius: calc(var(--radius-lg) + 0.4rem);
+  background:
+    radial-gradient(ellipse 70% 55% at 50% 0%, color-mix(in srgb, var(--mn-bombillo-glow) 22%, transparent), transparent 70%),
+    radial-gradient(ellipse 60% 60% at 100% 100%, var(--mn-noche-2), transparent 70%),
+    var(--mn-noche);
+  color: #fff;
+  isolation: isolate;
+}
+.mn-guirnalda { position: absolute; top: 0; left: 0; width: 100%; height: 5.5rem; z-index: 0; }
+.mn-guirnalda__cable { fill: none; stroke: oklch(18% 0.03 318); stroke-width: 2.5; vector-effect: non-scaling-stroke; }
+.mn-bombillos { position: absolute; inset: 0 0 auto; height: 6rem; z-index: 1; pointer-events: none; }
+.mn-bombillo {
+  position: absolute;
+  top: var(--y);
+  width: 12px;
+  height: 16px;
+  margin-left: -6px;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 40% 35%, #fff, var(--mn-bombillo) 45%, var(--mn-bombillo-glow));
+  box-shadow: 0 0 14px 4px color-mix(in srgb, var(--mn-bombillo-glow) 55%, transparent);
+  animation: mn-titilar 3.2s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+.mn-bombillo::before {
+  position: absolute;
+  top: -5px;
+  left: 3px;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: oklch(30% 0.02 318);
+  content: '';
+}
+@keyframes mn-titilar { 0%, 100% { opacity: 1; } 50% { opacity: 0.62; } }
+
+.mn-hero__copy { position: relative; z-index: 2; min-width: 0; }
+.mn-hero__title {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2.9rem, 7vw, 5rem);
+  font-weight: 600;
+  line-height: 0.95;
+}
+.mn-hero__title span {
+  display: block;
+  color: var(--mn-bombillo);
+  font-style: italic;
+  text-shadow: 0 0 24px color-mix(in srgb, var(--mn-bombillo-glow) 45%, transparent);
+}
+.mn-hero__tagline { margin: 0 0 1.4rem; max-width: 34rem; color: oklch(88% 0.02 320); font-size: 1.05rem; line-height: 1.65; }
+.mn-hero__fecha { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin: 0; font-size: 0.95rem; font-weight: 600; }
+.mn-hero__edicion {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid color-mix(in srgb, var(--mn-bombillo) 55%, transparent);
+  border-radius: 999px;
+  color: var(--mn-bombillo);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Reloj */
+.mn-reloj { position: relative; z-index: 2; margin: 0 auto; width: min(260px, 72vw); text-align: center; }
+.mn-reloj svg { display: block; width: 100%; height: auto; overflow: visible; }
+.mn-reloj__cara { fill: oklch(19% 0.05 318); stroke: oklch(42% 0.06 320); stroke-width: 1.5; }
+.mn-reloj__marca { stroke: oklch(70% 0.03 320); stroke-width: 2; stroke-linecap: round; }
+.mn-reloj__brillo { fill: none; stroke: var(--mn-bombillo-glow); stroke-width: 16; opacity: 0.2; filter: blur(4px); }
+.mn-reloj__arco { fill: none; stroke: var(--mn-bombillo); stroke-width: 6; stroke-linecap: round; }
+.mn-reloj__punto { fill: var(--mn-noche); stroke: var(--mn-bombillo); stroke-width: 3; }
+.mn-reloj__punto.is-fin { fill: var(--mn-bombillo); }
+.mn-reloj__aguja { stroke: #fff; stroke-width: 3.5; stroke-linecap: round; }
+.mn-reloj__aguja.is-corta { stroke-width: 6; }
+.mn-reloj__eje { fill: var(--mn-bombillo); }
+.mn-reloj figcaption { display: flex; justify-content: center; align-items: baseline; gap: 0.6rem; margin-top: 0.8rem; }
+.mn-reloj__hora { font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; }
+.mn-reloj__hora.is-fin { color: var(--mn-bombillo); }
+.mn-reloj__flecha { color: oklch(70% 0.03 320); }
+
+@media (min-width: 860px) {
+  .mn-hero { grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); }
+}
+
+/* ---------- 2 · Toldos ---------- */
+.mn-toldos { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.2rem; }
+.mn-toldos > div { display: flex; }
+.mn-toldo {
+  --lona: var(--mn-rojo);
+  position: relative;
+  flex: 1;
+  padding: 3.4rem 1.3rem 1.4rem;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+  background: var(--card);
+  box-shadow: 0 0 0 1px var(--border), 0 0.8rem 1.6rem rgba(40, 20, 40, 0.08);
+}
+.mn-toldo--1 { --lona: var(--mn-turquesa); }
+.mn-toldo--2 { --lona: var(--mn-mostaza); }
+.mn-toldo--3 { --lona: var(--mn-coral); }
+/* lona a rayas con borde festoneado */
+.mn-toldo__lona {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 2.4rem;
+  background: repeating-linear-gradient(90deg, var(--lona) 0 1.4rem, #fff 1.4rem 2.8rem);
+  -webkit-mask:
+    linear-gradient(#000, #000) top / 100% 1.6rem no-repeat,
+    radial-gradient(circle at 0.7rem 0, #000 0.7rem, transparent 0.72rem) 0 1.6rem / 1.4rem 0.8rem repeat-x;
+          mask:
+    linear-gradient(#000, #000) top / 100% 1.6rem no-repeat,
+    radial-gradient(circle at 0.7rem 0, #000 0.7rem, transparent 0.72rem) 0 1.6rem / 1.4rem 0.8rem repeat-x;
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, 0.06));
+}
+.mn-toldo__icono {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-bottom: 0.6rem;
+  fill: none;
+  stroke: var(--foreground);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.mn-toldo h3 { margin: 0 0 0.4rem; font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; line-height: 1.1; }
+.mn-toldo p { margin: 0; color: var(--muted-foreground); font-size: 0.96rem; line-height: 1.55; }
+
+/* ---------- 3 · Quién la hace ---------- */
+.mn-quien { display: grid; gap: clamp(1.6rem, 4vw, 3rem); align-items: center; }
+.mn-quien dl { margin: 1rem 0 0; }
+.mn-quien dl > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: 0.8rem 0; border-top: 1px solid var(--border); }
+.mn-quien dl > div:last-child { border-bottom: 1px solid var(--border); }
+.mn-quien dt { color: var(--primary-text); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.mn-quien dd { margin: 0; font-size: 0.98rem; line-height: 1.55; }
+
+.mn-frase {
+  position: relative;
+  margin: 0;
+  padding: clamp(1.6rem, 4vw, 2.4rem);
+  border-radius: var(--radius-lg);
+  background: var(--mn-noche);
+  color: #fff;
+  overflow: hidden;
+}
+.mn-frase::before {
+  position: absolute;
+  top: -1.2rem;
+  right: 1rem;
+  color: color-mix(in srgb, var(--mn-bombillo) 30%, transparent);
+  font-family: var(--font-serif);
+  font-size: 9rem;
+  line-height: 1;
+  content: '”';
+}
+.mn-frase p { position: relative; margin: 0 0 0.9rem; font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.1rem); font-style: italic; line-height: 1.2; }
+.mn-frase footer { color: var(--mn-bombillo); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+
+@media (min-width: 860px) {
+  .mn-quien { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+}
+
+/* ---------- 4 · Ruta de farolitos ---------- */
+.mn-ruta {
+  padding: clamp(1.8rem, 5vw, 3rem) clamp(1.25rem, 4vw, 3rem);
+  border-radius: calc(var(--radius-lg) + 0.4rem);
+  background:
+    radial-gradient(ellipse 50% 60% at 0% 100%, var(--mn-noche-2), transparent 70%),
+    var(--mn-noche);
+  color: oklch(90% 0.015 320);
+}
+.mn-farolitos {
+  position: relative;
+  display: grid;
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mn-farolitos::before {
+  position: absolute;
+  top: 0.7rem;
+  bottom: 0.7rem;
+  left: 0.7rem;
+  border-left: 2px dashed oklch(55% 0.05 320);
+  content: '';
+}
+.mn-farolito > div { position: relative; padding-left: 2.6rem; }
+.mn-farolito__luz {
+  position: absolute;
+  top: 0.15rem;
+  left: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 50%;
+  background: var(--mn-bombillo);
+  box-shadow: 0 0 18px 5px color-mix(in srgb, var(--mn-bombillo-glow) 50%, transparent);
+}
+.mn-farolito.is-origen .mn-farolito__luz { background: var(--mn-rojo); box-shadow: 0 0 0 4px var(--mn-noche), 0 0 0 6px var(--mn-bombillo), 0 0 22px 6px color-mix(in srgb, var(--mn-bombillo-glow) 50%, transparent); }
+.mn-farolito.is-proximo .mn-farolito__luz { background: transparent; border: 2px dashed var(--mn-bombillo); box-shadow: none; animation: mn-titilar 2.4s ease-in-out infinite; }
+.mn-farolito__fecha { margin: 0 0 0.15rem; color: var(--mn-bombillo); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.mn-farolito h3 { margin: 0 0 0.3rem; color: #fff; font-family: var(--font-serif); font-size: 1.7rem; font-weight: 600; line-height: 1.05; }
+.mn-farolito__texto { margin: 0; font-size: 0.95rem; line-height: 1.55; }
+
+@media (min-width: 860px) {
+  .mn-farolitos { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.6rem; }
+  .mn-farolitos::before { top: 0.7rem; bottom: auto; left: 0.7rem; right: 0.7rem; border-left: 0; border-top: 2px dashed oklch(55% 0.05 320); }
+  .mn-farolito > div { padding: 2.6rem 0 0; }
+}
+
+/* ---------- Aviso y fuentes ---------- */
+.mn-cierre { display: grid; gap: 1.6rem; align-items: start; }
+.mn-aviso { padding: 1.3rem 1.4rem; border-left: 4px solid var(--mn-rojo); border-radius: 0 var(--radius-lg) var(--radius-lg) 0; background: var(--card); box-shadow: 0 0 0 1px var(--border); }
+.mn-aviso__title { margin: 0 0 0.4rem; font-family: var(--font-serif); font-size: 1.4rem; font-weight: 600; }
+.mn-aviso p { margin: 0; color: var(--muted-foreground); font-size: 0.95rem; line-height: 1.6; }
+
+@media (min-width: 860px) {
+  .mn-cierre { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- Tarjeta en /eventos ---------- */
+.start-card--midnight { display: flex; flex-direction: column; border-top: 4px solid var(--mn-rojo, oklch(56% 0.17 25)); }
+.start-card--midnight .start-card__image {
+  height: 13rem;
+  background:
+    radial-gradient(ellipse 70% 60% at 50% 0%, oklch(84% 0.15 80 / 0.28), transparent 70%),
+    oklch(23% 0.06 318);
+}
+.mn-card__arte { position: absolute; inset: 0; display: grid; place-items: center; }
+.mn-card__arte .mn-bombillos { height: 4rem; }
+.mn-card__titulo {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  font-weight: 600;
+  line-height: 0.95;
+  text-align: center;
+}
+.mn-card__titulo span { display: block; color: oklch(88% 0.12 88); font-style: italic; }
+.start-card--midnight .start-card__copy { justify-content: center; gap: 0.7rem; padding: 1.4rem 1.5rem 1.6rem; }
+.start-card--midnight .start-card__copy > strong { font-size: clamp(1.8rem, 3.2vw, 2.4rem); line-height: 1.05; }
+
+@media (min-width: 800px) {
+  .start-card--midnight { flex-direction: row-reverse; }
+  .start-card--midnight .start-card__image { flex: 0 0 42%; height: auto; min-height: 16rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mn-bombillo,
+  .mn-farolito.is-proximo .mn-farolito__luz { animation: none; }
+}

@@ -26,6 +26,7 @@ import './styles/itinerarios.css'
 import './styles/tours.css'
 import './styles/carreras.css'
 import './styles/carreras-noche.css'
+import './styles/midnight.css'
 import './styles/cruceros.css'
 
 createRoot(document.getElementById('root')!).render(

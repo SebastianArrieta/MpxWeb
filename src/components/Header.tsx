@@ -85,6 +85,7 @@ export default function Header() {
     { to: '/semana-santa', label: labels.nav.semanaSanta },
     { to: '/festival-jazz', label: labels.nav.festivalJazz },
     { to: '/carreras', label: labels.nav.carreras },
+    { to: '/mompox-midnight', label: labels.nav.midnight },
     { to: '/que-ver', label: labels.nav.queVer },
     { to: '/historia', label: labels.nav.historia },
   ]

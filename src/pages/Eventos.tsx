@@ -7,6 +7,7 @@ export default function Eventos() {
   const { labels } = useApp()
   const l = labels.eventos
   const races = l.carreras
+  const mid = l.midnight
 
   return (
     <div className="page">
@@ -35,6 +36,32 @@ export default function Eventos() {
                 <span className="race-years__label">{races.yearsLabel}</span>
                 {races.years.map((year) => (
                   <span key={year} className="race-years__year">{year}</span>
+                ))}
+              </span>
+              <span className="start-card__more">{labels.comunes.explorar} ↗</span>
+            </span>
+          </Link>
+        </Reveal>
+        <Reveal className="event-overview-grid__wide" delay={0.08}>
+          <Link to="/mompox-midnight" className="start-card start-card--midnight">
+            <span className="start-card__image">
+              <span className="mn-card__arte" aria-hidden="true">
+                <span className="mn-bombillos">
+                  {Array.from({ length: 7 }, (_, i) => (
+                    <span key={i} className="mn-bombillo" style={{ left: `${8 + i * 14}%`, ['--d' as string]: `${(i % 3) * -0.8}s`, ['--y' as string]: `${[0.8, 1.8, 2.4, 2.5, 2.1, 1.4, 0.9][i]}rem` }} />
+                  ))}
+                </span>
+                <span className="mn-card__titulo">Mompox <span>Midnight</span></span>
+              </span>
+              <span className="start-card__note">{mid.nota}</span>
+            </span>
+            <span className="start-card__copy">
+              <span className="event-card__tag">{l.tags.midnight}</span>
+              <strong>{mid.title}</strong>
+              <span>{mid.tagline}</span>
+              <span className="race-chips">
+                {mid.chips.map((chip) => (
+                  <span key={chip} className="race-chip">{chip}</span>
                 ))}
               </span>
               <span className="start-card__more">{labels.comunes.explorar} ↗</span>
