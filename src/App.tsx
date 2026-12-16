@@ -12,6 +12,7 @@ import ComoLlegar from './pages/ComoLlegar'
 import Itinerarios from './pages/Itinerarios'
 import EventoDetalle from './pages/EventoDetalle'
 import Carreras from './pages/Carreras'
+import Midnight from './pages/Midnight'
 import Cruceros from './pages/Cruceros'
 import NotFound from './pages/NotFound'
 import GuiaPractica from './pages/GuiaPractica'
@@ -30,6 +31,7 @@ const pages = (
     <Route path="semana-santa" element={<EventoDetalle tipo="semanaSanta" />} />
     <Route path="festival-jazz" element={<EventoDetalle tipo="festivalJazz" />} />
     <Route path="carreras" element={<Carreras />} />
+    <Route path="mompox-midnight" element={<Midnight />} />
     <Route path="que-ver" element={<QueVer />} />
     <Route
       path="mapa"

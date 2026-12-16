@@ -146,7 +146,8 @@
     "abrirMenu": "Open menu",
     "cerrarMenu": "Close menu",
     "guiaPractica": "Practical guide",
-    "cruceros": "River cruises"
+    "cruceros": "River cruises",
+    "midnight": "Mompox Midnight"
   },
   "inicio": {
     "eyebrow": "Special Tourist, Cultural and Historic District",
@@ -400,10 +401,8 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The 15K and 10K races of Mompox: what has been run in the city, with reported figures and sources gathered at the bottom.",
-    "tags": {
-      "carreras": "Sport"
-    },
+    "tagline": "The 15K and 10K races and the Mompox Midnight night fair: what the town has lived, with sources gathered on each page.",
+    "tags": {"carreras": "Sport", "midnight": "Night fair"},
     "carreras": {
       "title": "15K and 10K races",
       "tagline": "The Mompox 10K (2021 and 2022) and the Mompox 15K (2024 and 2026), with reported figures and sources at the bottom of the page.",
@@ -412,7 +411,60 @@
       "chips": ["15K", "7.5K", "10K"],
       "yearsLabel": "Documented years",
       "years": ["2021", "2022", "2024", "2026"]
+    },
+    "midnight": {
+      "title": "Mompox Midnight",
+      "tagline": "The Calle del Medio night fair: music, outdoor cinema, dance and local businesses from 5:00 p.m. to midnight.",
+      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
+      "nota": "2025 edition · Saturday 12 July"
     }
+  },
+  "midnight": {
+    "eyebrow": "Night fair · Calle del Medio",
+    "title": "Mompox Midnight",
+    "tagline": "A night when Calle del Medio fills with music, film, dance and local businesses, from late afternoon until midnight.",
+    "relojDesde": "5:00 p.m.",
+    "relojHasta": "12:00",
+    "relojLabel": "From late afternoon to midnight",
+    "fecha": "Saturday 12 July 2025",
+    "lugar": "Calle del Medio",
+    "edicionLabel": "2025 edition",
+    "nocheTitle": "What the night had",
+    "nocheLead": "The 2025 edition built its programme along the emblematic Calle del Medio.",
+    "toldos": [
+      {"id": "musica", "title": "Live music", "text": "Music to go along with the walk down the street."},
+      {"id": "cine", "title": "Cinema in the park", "text": "An open-air screening to watch with the family."},
+      {"id": "danza", "title": "Dance", "text": "Dance performances right in the middle of the fair."},
+      {"id": "rifas", "title": "Raffles and surprises", "text": "Prizes for those who came out that night."}
+    ],
+    "quienTitle": "Who runs it and why",
+    "quien": [
+      {"k": "Organiser", "v": "Corporación Todos por Mompox"},
+      {"k": "Supported by", "v": "Mompox Mayor's Office, Tourism and Culture Office and the Magangué Chamber of Commerce"},
+      {"k": "The aim", "v": "Revive the local economy and bring every part of town together around one night."}
+    ],
+    "frase": "Mompox awaits you with open doors.",
+    "fraseFuente": "Organisers of Mompox Midnight 2025",
+    "rutaTitle": "From Mompox to Bolívar",
+    "rutaLead": "After two editions in Mompox, the Bolívar Governor's office took the Midnight idea — using the night so local businesses meet the public — to other towns.",
+    "ruta": [
+      {"lugar": "Mompox", "fecha": "Two editions", "texto": "Where the Midnight night was born, on Calle del Medio.", "estado": "origen"},
+      {"lugar": "Turbaco", "fecha": "25 September 2026", "texto": "More than 50 businesses selling food, crafts, beauty products and drinks, with dance and vallenato music.", "estado": "hecho"},
+      {"lugar": "Calamar", "fecha": "11 December 2026", "texto": "A showcase of local businesses and cultural programme in front of Inmaculada Concepción church.", "estado": "hecho"},
+      {"lugar": "Magangué", "fecha": "Next stop", "texto": "Announced by the Governor's office, with no date published yet.", "estado": "proximo"}
+    ],
+    "avisoTitle": "Before you go",
+    "aviso": "Mompox Midnight has no fixed yearly date. New editions are announced through the Mompox Mayor's Office and Bolívar Governor's office channels.",
+    "fuentesTitle": "Sources",
+    "fuentesBoton": "See sources",
+    "cta": {"eventos": "See all events", "mapa": "Find Calle del Medio"},
+    "fuentes": [
+      {"id": "eu2025", "label": "El Universal — What Mompox Midnight 2025 will be like: a magical night of art and tradition", "url": "https://www.eluniversal.com.co/regional/bolivar/2025/07/11/asi-sera-mompox-midnight-2025-una-noche-magica-con-arte-y-tradicion/"},
+      {"id": "zetta-turbaco", "label": "Revista Zetta — Turbaco Midnight: the Governor's office gathered more than 50 businesses in one night (2026)", "url": "https://revistazetta.com/?p=60045"},
+      {"id": "pt-turbaco", "label": "Primer Tiempo — Turbaco Midnight aims to take the night economy to other towns (2026)", "url": "https://primertiempo.co/ciudadpt/turbaco-midnight-reunio-a-mas-de-50-emprendimientos-y-busca-llevar-la-economia-nocturna-a-otros-municipios/"},
+      {"id": "eu-calamar", "label": "El Universal — Calamar will have a night of commerce and culture with Midnight (2026)", "url": "https://www.eluniversal.com.co/regional/bolivar/2026/12/10/calamar-tendra-una-noche-de-comercio-y-cultura-con-midnight/"},
+      {"id": "libertad-calamar", "label": "Diario La Libertad — Calamar will have a night of business, music and culture with Midnight (2026)", "url": "https://diariolalibertad.com/2026/12/10/calamar-tendra-una-noche-de-emprendimiento-musica-y-cultura-con-midnight-este-11-de-diciembre/"}
+    ]
   },
   "carreras": {
     "eyebrow": "Events · Sport",

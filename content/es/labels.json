@@ -146,7 +146,8 @@
     "abrirMenu": "Abrir menú",
     "cerrarMenu": "Cerrar menú",
     "guiaPractica": "Guía práctica",
-    "cruceros": "Cruceros fluviales"
+    "cruceros": "Cruceros fluviales",
+    "midnight": "Mompox Midnight"
   },
   "inicio": {
     "eyebrow": "Distrito Especial Turístico, Cultural e Histórico",
@@ -400,10 +401,8 @@
   "eventos": {
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
-    "tagline": "Las carreras 15K y 10K de Mompox: lo que se ha corrido en la ciudad, con cifras reportadas y fuentes reunidas al final.",
-    "tags": {
-      "carreras": "Deporte"
-    },
+    "tagline": "Las carreras 15K y 10K y la feria nocturna Mompox Midnight: lo que se ha vivido en la ciudad, con fuentes reunidas en cada página.",
+    "tags": {"carreras": "Deporte", "midnight": "Feria nocturna"},
     "carreras": {
       "title": "Carreras 15K y 10K",
       "tagline": "La Mompox 10K (2021 y 2022) y la Mompox 15K (2024 y 2026), con cifras reportadas y fuentes al final de la página.",
@@ -412,7 +411,60 @@
       "chips": ["15K", "7,5K", "10K"],
       "yearsLabel": "Años documentados",
       "years": ["2021", "2022", "2024", "2026"]
+    },
+    "midnight": {
+      "title": "Mompox Midnight",
+      "tagline": "La feria nocturna de la Calle del Medio: música, cine al parque, danza y negocios locales de 5:00 p.m. a medianoche.",
+      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
+      "nota": "Edición 2025 · Sábado 12 de julio"
     }
+  },
+  "midnight": {
+    "eyebrow": "Feria nocturna · Calle del Medio",
+    "title": "Mompox Midnight",
+    "tagline": "Una noche en la que la Calle del Medio se llena de música, cine, danza y negocios locales, desde que cae la tarde hasta la medianoche.",
+    "relojDesde": "5:00 p.m.",
+    "relojHasta": "12:00",
+    "relojLabel": "De la tarde a la medianoche",
+    "fecha": "Sábado 12 de julio de 2025",
+    "lugar": "Calle del Medio",
+    "edicionLabel": "Edición 2025",
+    "nocheTitle": "Qué hubo en la noche",
+    "nocheLead": "La edición de 2025 armó su programa a lo largo de la emblemática Calle del Medio.",
+    "toldos": [
+      {"id": "musica", "title": "Música en vivo", "text": "Música para acompañar el recorrido por la calle."},
+      {"id": "cine", "title": "Cine al parque", "text": "Una proyección al aire libre para ver con la familia."},
+      {"id": "danza", "title": "Danza", "text": "Presentaciones de baile en medio de la feria."},
+      {"id": "rifas", "title": "Rifas y sorpresas", "text": "Premios para quienes se animaron a salir esa noche."}
+    ],
+    "quienTitle": "Quién la hace y para qué",
+    "quien": [
+      {"k": "Organiza", "v": "Corporación Todos por Mompox"},
+      {"k": "Con el apoyo de", "v": "Alcaldía de Mompox, Secretaría de Turismo y Cultura y Cámara de Comercio de Magangué"},
+      {"k": "El propósito", "v": "Reactivar la economía local y unir a todos los sectores del municipio alrededor de una misma noche."}
+    ],
+    "frase": "Mompox los espera con las puertas abiertas.",
+    "fraseFuente": "Organizadores de Mompox Midnight 2025",
+    "rutaTitle": "De Mompox para Bolívar",
+    "rutaLead": "Después de dos ediciones en Mompox, la Gobernación de Bolívar tomó la idea de Midnight —aprovechar la noche para que los negocios locales se encuentren con la gente— y la llevó a otros municipios.",
+    "ruta": [
+      {"lugar": "Mompox", "fecha": "Dos ediciones", "texto": "Aquí nació la noche de Midnight, en la Calle del Medio.", "estado": "origen"},
+      {"lugar": "Turbaco", "fecha": "25 de septiembre de 2026", "texto": "Más de 50 emprendimientos de comida, artesanías, belleza y bebidas, con danza y música vallenata.", "estado": "hecho"},
+      {"lugar": "Calamar", "fecha": "11 de diciembre de 2026", "texto": "Muestra de emprendimientos y programación cultural frente a la iglesia Inmaculada Concepción.", "estado": "hecho"},
+      {"lugar": "Magangué", "fecha": "Próxima parada", "texto": "Anunciada por la Gobernación, sin fecha publicada todavía.", "estado": "proximo"}
+    ],
+    "avisoTitle": "Antes de ir",
+    "aviso": "Mompox Midnight no tiene una fecha fija cada año. Cuando hay una nueva edición, se anuncia por los canales de la Alcaldía de Mompox y de la Gobernación de Bolívar.",
+    "fuentesTitle": "Fuentes",
+    "fuentesBoton": "Ver fuentes consultadas",
+    "cta": {"eventos": "Ver todos los eventos", "mapa": "Ubicar la Calle del Medio"},
+    "fuentes": [
+      {"id": "eu2025", "label": "El Universal — Así será Mompox Midnight 2025: una noche mágica con arte y tradición", "url": "https://www.eluniversal.com.co/regional/bolivar/2025/07/11/asi-sera-mompox-midnight-2025-una-noche-magica-con-arte-y-tradicion/"},
+      {"id": "zetta-turbaco", "label": "Revista Zetta — Turbaco Midnight: la Gobernación reunió más de 50 emprendimientos en una noche (2026)", "url": "https://revistazetta.com/?p=60045"},
+      {"id": "pt-turbaco", "label": "Primer Tiempo — Turbaco Midnight busca llevar la economía nocturna a otros municipios (2026)", "url": "https://primertiempo.co/ciudadpt/turbaco-midnight-reunio-a-mas-de-50-emprendimientos-y-busca-llevar-la-economia-nocturna-a-otros-municipios/"},
+      {"id": "eu-calamar", "label": "El Universal — Calamar tendrá una noche de comercio y cultura con Midnight (2026)", "url": "https://www.eluniversal.com.co/regional/bolivar/2026/12/10/calamar-tendra-una-noche-de-comercio-y-cultura-con-midnight/"},
+      {"id": "libertad-calamar", "label": "Diario La Libertad — Calamar tendrá una noche de emprendimiento, música y cultura con Midnight (2026)", "url": "https://diariolalibertad.com/2026/12/10/calamar-tendra-una-noche-de-emprendimiento-musica-y-cultura-con-midnight-este-11-de-diciembre/"}
+    ]
   },
   "carreras": {
     "eyebrow": "Eventos · Deporte",
