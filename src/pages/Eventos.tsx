@@ -2,12 +2,24 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import DeCerca, { type Fiesta, type Seccion } from '../components/DeCerca'
 
 export default function Eventos() {
   const { labels } = useApp()
   const l = labels.eventos
   const races = l.carreras
   const mid = l.midnight
+  const fiestas = l.fiestas
+  const calendario: Seccion[] = [
+    {
+      id: 'fiestas',
+      title: fiestas.title,
+      text: fiestas.text,
+      lugares: [],
+      detalles: [],
+      fiestas: fiestas.items as Fiesta[],
+    },
+  ]
 
   return (
     <div className="page">
@@ -16,8 +28,8 @@ export default function Eventos() {
         <h1>{l.title}</h1>
         <p>{l.tagline}</p>
       </header>
-      <div className="home__start-grid event-overview-grid">
-        <Reveal className="event-overview-grid__wide">
+      <div className="home__start-grid event-overview-grid event-overview-grid--pares">
+        <Reveal>
           <Link to="/carreras" className="start-card start-card--races">
             <span className="start-card__image">
               <img src={mediaUrl(races.image)} alt="" loading="lazy" />
@@ -42,7 +54,7 @@ export default function Eventos() {
             </span>
           </Link>
         </Reveal>
-        <Reveal className="event-overview-grid__wide" delay={0.08}>
+        <Reveal delay={0.08}>
           <Link to="/mompox-midnight" className="start-card start-card--midnight">
             <span className="start-card__image">
               <span className="mn-card__arte" aria-hidden="true">
@@ -68,6 +80,16 @@ export default function Eventos() {
             </span>
           </Link>
         </Reveal>
+      </div>
+
+      <div className="de-cerca eventos-fiestas">
+        <DeCerca secciones={calendario} />
+        <p className="eventos-fiestas__fuente">
+          {fiestas.fuente}{' '}
+          <a href={fiestas.fuenteLink} target="_blank" rel="noreferrer">
+            {fiestas.fuenteLinkLabel} ↗
+          </a>
+        </p>
       </div>
     </div>
   )

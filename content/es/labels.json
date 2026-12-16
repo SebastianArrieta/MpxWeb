@@ -401,8 +401,11 @@
   "eventos": {
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
-    "tagline": "Las carreras 15K y 10K y la feria nocturna Mompox Midnight: lo que se ha vivido en la ciudad, con fuentes reunidas en cada página.",
-    "tags": {"carreras": "Deporte", "midnight": "Feria nocturna"},
+    "tagline": "Las carreras, la feria nocturna Mompox Midnight y las fiestas que marcan el año en Mompox, con fuentes en cada página.",
+    "tags": {
+      "carreras": "Deporte",
+      "midnight": "Feria nocturna"
+    },
     "carreras": {
       "title": "Carreras 15K y 10K",
       "tagline": "La Mompox 10K (2021 y 2022) y la Mompox 15K (2024 y 2026), con cifras reportadas y fuentes al final de la página.",
@@ -417,6 +420,103 @@
       "tagline": "La feria nocturna de la Calle del Medio: música, cine al parque, danza y negocios locales de 5:00 p.m. a medianoche.",
       "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
       "nota": "Edición 2025 · Sábado 12 de julio"
+    },
+    "fiestas": {
+      "title": "Fiestas del año",
+      "text": "Las fechas que más mueven a Mompox, empezando por su Cristo. Toca cualquier cuadro para ver qué pasa ese día.",
+      "cuandoLabel": "Cuándo",
+      "dondeLabel": "Dónde",
+      "fuente": "Información de las fiestas tomada del blog Mompox Colombia, de Luis Alfredo Domínguez Hazbún, con su autorización.",
+      "fuenteLink": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html",
+      "fuenteLinkLabel": "Ver «Otras tradiciones de la villa»",
+      "items": [
+        {
+          "id": "cristo",
+          "title": "Santísimo Cristo",
+          "fecha": "14 de septiembre",
+          "donde": "Basílica de San Agustín",
+          "icono": "cruz",
+          "destacado": true,
+          "resumen": "Novena, misas cada hora y un castillo de fuegos para cerrar el día.",
+          "text": "Del 5 al 13 de septiembre hay novena cada noche en San Agustín, y al terminar estallan los voladores. El 14 la iglesia se llena de flores y hay misa cada hora para los fieles de Mompox y de toda la depresión momposina. La procesión, que no salía desde 1964, volvió en el año 2000. Por la noche, después de la última misa, se quema un castillo en honor al Santísimo.",
+          "dato": "Según la leyenda de los tres Cristos, este es el que se quedó en Mompox.",
+          "enlace": {"to": "/semana-santa", "label": "Leer la leyenda de los tres Cristos"}
+        },
+        {
+          "id": "semana-santa",
+          "title": "Semana Santa",
+          "fecha": "Marzo o abril",
+          "donde": "Todo el centro histórico",
+          "thumb": "media/images/de-cerca/pasos.webp",
+          "src": "media/images/semana-santa/hero-pasos-noche.webp",
+          "alt": "Paso de Semana Santa con la imagen de una virgen, de noche",
+          "resumen": "Del Jueves de Dolores al Lunes de Pascua.",
+          "text": "La fiesta más grande de Mompox: procesiones de día y de noche, marchas fúnebres y nazarenos de azul por las calles. Tiene su propia página con el programa día por día.",
+          "enlace": {"to": "/semana-santa", "label": "Ver la Semana Santa"}
+        },
+        {
+          "id": "corpus",
+          "title": "Corpus Christi",
+          "fecha": "Un domingo de finales de junio",
+          "donde": "Desde la Inmaculada Concepción",
+          "icono": "alfombra",
+          "resumen": "Alfombras de aserrín teñido y bendiciones en cada esquina.",
+          "text": "El Santísimo pasa el día expuesto en la Inmaculada Concepción y la misa empieza a las 4 p.m. Los vecinos tejen alfombras de aserrín teñido en la calle y adornan sus ventanas. El tabernáculo, empujado desde adentro por varias personas, se detiene en cada esquina para bendecir a los enfermos mientras suena una campana de plata.",
+          "dato": "El tabernáculo original se lo llevaron a Jamaica durante la independencia; el de hoy es una réplica del siglo XIX, pero la custodia sí es la original."
+        },
+        {
+          "id": "patrias",
+          "title": "Fiestas Patrias",
+          "fecha": "Del 3 al 8 de agosto",
+          "donde": "Calles y plazas del centro",
+          "icono": "bandera",
+          "resumen": "Alboradas, desfile patrio y juegos tradicionales.",
+          "text": "Arrancan con un desfile de carrozas. Cada día, a las 5 a.m., una banda recorre la ciudad en camión tocando porros. El 6 de agosto, después del Te Deum, sale el desfile patrio. Desde las 10 a.m. hay juegos con banda papayera: la cucaña, las ollas mágicas, el gallo enterrado y la puerca pelá. También hay cuatro tardes de corralejas.",
+          "dato": "El 6 de agosto se celebra porque ese día de 1810 Mompox declaró su independencia absoluta."
+        },
+        {
+          "id": "jazz",
+          "title": "Festival de Jazz",
+          "fecha": "Septiembre",
+          "donde": "Parque del Jazz y calles del centro",
+          "thumb": "media/images/de-cerca/saxofon.webp",
+          "src": "media/images/jazz/fotos/sax-atardecer.webp",
+          "alt": "Saxofonista tocando al atardecer en Mompox",
+          "resumen": "Conciertos, Street Jazz y el desfile Río de Gente.",
+          "text": "Cada septiembre el jazz se toma el Parque del Jazz y las esquinas del centro, junto al desfile Río de Gente y la feria artesanal y gastronómica. Tiene su propia página con su historia y programación.",
+          "enlace": {"to": "/festival-jazz", "label": "Ver el Festival de Jazz"}
+        },
+        {
+          "id": "difuntos",
+          "title": "Mes de los muertos",
+          "fecha": "1 y 2 de noviembre",
+          "donde": "Cementerio Municipal",
+          "icono": "vela",
+          "resumen": "Alumbrado de tumbas y serenata con marchas fúnebres.",
+          "text": "El 1 de noviembre, grupos con mochilas y ramas de matarratón van de casa en casa cantando «Los Ángeles Somos» y con lo que reúnen hacen un sancocho para compartir. El 2 de noviembre hay alumbrado en el Cementerio y serenata con marchas fúnebres. Durante el mes, muchos rezan los lunes en la capilla del Cementerio.",
+          "dato": "El Animero, un hombre enmascarado vestido de nazareno que rezaba de noche por las ánimas, se revive como performance desde 2012."
+        },
+        {
+          "id": "inmaculada",
+          "title": "Inmaculada Concepción",
+          "fecha": "8 de diciembre",
+          "donde": "Iglesia de la Concepción",
+          "thumb": "media/images/hero/hero-02-inmaculada.webp",
+          "src": "media/images/hero/hero-02-inmaculada.webp",
+          "alt": "Iglesia de la Inmaculada Concepción de Mompox",
+          "resumen": "La Virgen sale de madrugada entre andenes llenos de velas.",
+          "text": "Después de varios días de novena, en la madrugada del 8 la imagen de la Virgen recorre las calles mientras los andenes se llenan de velas encendidas. Ese día hay misa especial."
+        },
+        {
+          "id": "pito",
+          "title": "Misas de pito y bolas de candela",
+          "fecha": "Del 16 al 24 de diciembre",
+          "donde": "San Francisco y Santa Bárbara",
+          "icono": "fuego",
+          "resumen": "Novena al amanecer con pitos y, después, bolas de fuego en las plazas.",
+          "text": "La novena al Niño Dios es a las 5 a.m. en San Francisco, en el barrio Abajo, y en Santa Bárbara, en el barrio Arriba. Durante la misa los niños hacen sonar pitos y caracoles. Al salir, en las plazas, los jóvenes patean bolas de trapo encendidas: las bolas de candela."
+        }
+      ]
     }
   },
   "midnight": {
