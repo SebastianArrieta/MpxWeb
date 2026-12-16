@@ -200,6 +200,32 @@
   -webkit-line-clamp: 4;
 }
 
+/* Food tiles: photo tiles also show what the dish is; text tiles get an icon. */
+.detalles__tile--resumen::after {
+  inset: 30% 0 0;
+  background: linear-gradient(transparent, oklch(15% 0.02 50 / 0.86));
+}
+
+.detalles__resumen {
+  display: -webkit-box;
+  margin-top: 0.35rem;
+  overflow: hidden;
+  font: 400 0.8rem/1.38 var(--font-sans);
+  opacity: 0.92;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.detalles__icono {
+  order: -2;
+  width: clamp(2.4rem, 30%, 4.25rem);
+  fill: none;
+  stroke: oklch(50% 0.09 55);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .de-cerca__fuentes {
   padding: clamp(2rem, 4vw, 3rem) 0 0;
   border-top: 1px solid var(--border);
@@ -394,6 +420,10 @@
 
   .detalles__dato {
     -webkit-line-clamp: 3;
+  }
+
+  .detalles__resumen {
+    -webkit-line-clamp: 2;
   }
 }
 

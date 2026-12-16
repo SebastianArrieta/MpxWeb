@@ -390,7 +390,7 @@
         {
           "to": "/que-ver",
           "label": "Mompox up close",
-          "hint": "Churches, monuments, river, crafts and festivals.",
+          "hint": "Churches, monuments, river, crafts, food and festivals.",
           "image": "media/images/de-cerca/faroles.webp"
         }
       ],
@@ -1819,7 +1819,7 @@
   },
   "queVer": {
     "title": "Mompox up close",
-    "tagline": "Churches, monuments, river, crafts and festivals: what to see in Mompox and what to look at slowly. Tap any tile to read its story.",
+    "tagline": "Churches, monuments, river, crafts, food and festivals: what to see in Mompox and what to look at slowly. Tap any tile to read its story.",
     "indice": "Sections",
     "lugarLabel": "Place",
     "detalleLabel": "Detail",
@@ -1836,6 +1836,8 @@
     "visitaLabel": "Visit",
     "momentoLabel": "Best time",
     "verMapa": "See on the map",
+    "dondeLabel": "Where to find it",
+    "verRestaurantes": "Where to try it: restaurants on the map",
     "secciones": [
       {
         "id": "iglesias",
@@ -2068,6 +2070,81 @@
             "text": "Hand-painted bags with virgins, fish and Momposino churches.",
             "alt": "Hand-painted bag with an image of the Virgin",
             "credit": "Photo: Icultur · Alcaldía de Mompox"
+          }
+        ]
+      },
+      {
+        "id": "sabores",
+        "title": "Food and drink",
+        "text": "Layered cheese, fruit wines, sweets and smoked sausages: what to taste in Mompox.",
+        "lugares": [],
+        "detalles": [],
+        "sabores": [
+          {
+            "id": "casabito",
+            "thumb": "media/images/de-cerca/sabores/casabito-thumb.webp",
+            "src": "media/images/de-cerca/sabores/casabito.webp",
+            "title": "Casabito from Mompox",
+            "resumen": "A thin, crunchy cassava cracker.",
+            "text": "Casabe and casabito are thin, crunchy cassava crackers. You find them on the street, next to the smoked butifarra and chorizo.",
+            "alt": "Cassava casabitos on a plate",
+            "credit": "Photo: Dianazuluagag · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "vino",
+            "thumb": "media/images/de-cerca/sabores/vino-thumb.webp",
+            "src": "media/images/de-cerca/sabores/vino.webp",
+            "title": "Corozo wine",
+            "resumen": "Homemade fruit wine; many shops offer a taste.",
+            "text": "Mompox is known for its homemade fruit wines, above all corozo; there are also tamarind, sour guava and sour orange wines. Many shops let you taste before you buy.",
+            "donde": "Shops in the historic center",
+            "alt": "Bottle of corozo wine with a Mompox label",
+            "credit": "Photo: Xemenendura · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "butifarra",
+            "thumb": "media/images/de-cerca/sabores/butifarra-thumb.webp",
+            "src": "media/images/de-cerca/sabores/butifarra.webp",
+            "title": "Butifarra",
+            "resumen": "Smoked; voted best in the Caribbean in 2024.",
+            "text": "Smoked butifarra and chorizo are part of the Mompox table. The local butifarra was voted the best in the Caribbean at Sabor Barranquilla 2024.",
+            "alt": "Butifarra sausages tied in a bunch",
+            "credit": "Photo: Jdvillalobos · Wikimedia Commons · CC BY 3.0 · Butifarras from Soledad, Atlántico"
+          },
+          {
+            "id": "dulces",
+            "thumb": "media/images/de-cerca/sabores/dulce-thumb.webp",
+            "src": "media/images/de-cerca/sabores/dulce.webp",
+            "title": "Traditional sweets",
+            "resumen": "Corozo, lime and tamarind sweets, coconut balls and panochas.",
+            "text": "Traditional sweets include lime, tamarind and corozo preserves, bolón de coco (coconut balls) and panochas.",
+            "alt": "Corozo preserve served with costeño cheese",
+            "credit": "Photo: Hurluberlue · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "licores",
+            "thumb": "media/images/de-cerca/sabores/licores-thumb.webp",
+            "src": "media/images/jazz/fotos/feria-licores.webp",
+            "title": "Wines at the fair",
+            "resumen": "Corozo wine for sale at the fair.",
+            "text": "Bottles of corozo wine at the fair. Along with queso de capa, it is one of the classic souvenirs to take home.",
+            "alt": "Bottles of corozo wine at a fair stall",
+            "credit": "Photo: Icultur · Mompox Mayor’s Office"
+          },
+          {
+            "id": "queso-capa",
+            "icono": "queso",
+            "title": "Queso de capa (layered cheese)",
+            "resumen": "In thin layers, plain or with guava paste; sold in wooden boxes.",
+            "text": "Cow’s milk cheese made in thin layers, plain or filled with guava paste. A few families make it and sell it on the streets in wooden boxes; it keeps for a few days, so it travels well as a souvenir.",
+            "donde": "On the streets, in wooden boxes"
+          },
+          {
+            "id": "jugos",
+            "icono": "jugo",
+            "title": "Juices and sodas",
+            "resumen": "Corozo, sour guava, hibiscus or passion fruit for the heat.",
+            "text": "For the heat: corozo juice and sour guava, hibiscus or passion fruit sodas."
           }
         ]
       },

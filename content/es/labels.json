@@ -390,7 +390,7 @@
         {
           "to": "/que-ver",
           "label": "Mompox de cerca",
-          "hint": "Iglesias, monumentos, río, oficios y fiestas.",
+          "hint": "Iglesias, monumentos, río, oficios, sabores y fiestas.",
           "image": "media/images/de-cerca/faroles.webp"
         }
       ],
@@ -1819,7 +1819,7 @@
   },
   "queVer": {
     "title": "Mompox de cerca",
-    "tagline": "Iglesias, monumentos, río, oficios y fiestas: qué ver en Mompox y qué mirar con calma. Toca cualquier cuadro para conocer su historia.",
+    "tagline": "Iglesias, monumentos, río, oficios, sabores y fiestas: qué ver en Mompox y qué mirar con calma. Toca cualquier cuadro para conocer su historia.",
     "indice": "Secciones",
     "lugarLabel": "Lugar",
     "detalleLabel": "Detalle",
@@ -1836,6 +1836,8 @@
     "visitaLabel": "Visita",
     "momentoLabel": "Mejor momento",
     "verMapa": "Ver en el mapa",
+    "dondeLabel": "Dónde encontrarlo",
+    "verRestaurantes": "Dónde probarlo: restaurantes en el mapa",
     "secciones": [
       {
         "id": "iglesias",
@@ -2068,6 +2070,81 @@
             "text": "Bolsos pintados a mano con vírgenes, peces e iglesias momposinas.",
             "alt": "Bolso pintado a mano con la imagen de una virgen",
             "credit": "Foto: Icultur · Alcaldía de Mompox"
+          }
+        ]
+      },
+      {
+        "id": "sabores",
+        "title": "Sabores",
+        "text": "Queso de capa, vinos de frutas, dulces y ahumados: lo que se prueba en Mompox.",
+        "lugares": [],
+        "detalles": [],
+        "sabores": [
+          {
+            "id": "casabito",
+            "thumb": "media/images/de-cerca/sabores/casabito-thumb.webp",
+            "src": "media/images/de-cerca/sabores/casabito.webp",
+            "title": "Casabito momposino",
+            "resumen": "Torta delgada y crocante de yuca.",
+            "text": "El casabe y el casabito son tortas delgadas y crocantes de yuca. Se consiguen en la calle, junto a la butifarra y el chorizo ahumados.",
+            "alt": "Casabitos de yuca en un plato",
+            "credit": "Foto: Dianazuluagag · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "vino",
+            "thumb": "media/images/de-cerca/sabores/vino-thumb.webp",
+            "src": "media/images/de-cerca/sabores/vino.webp",
+            "title": "Vino de corozo",
+            "resumen": "Vino artesanal de fruta; muchos comercios dan a probar.",
+            "text": "Mompox es conocida por sus vinos artesanales de frutas, sobre todo de corozo; también los hay de tamarindo, guayaba agria o naranja agria. Muchos comercios dan a probar antes de comprar.",
+            "donde": "Comercios del centro histórico",
+            "alt": "Botella de vino de corozo con etiqueta de Mompox",
+            "credit": "Foto: Xemenendura · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "butifarra",
+            "thumb": "media/images/de-cerca/sabores/butifarra-thumb.webp",
+            "src": "media/images/de-cerca/sabores/butifarra.webp",
+            "title": "Butifarra",
+            "resumen": "Ahumada; elegida la mejor del Caribe en 2024.",
+            "text": "La butifarra y el chorizo ahumados son parte de la mesa momposina. La butifarra de Mompox fue elegida la mejor del Caribe en Sabor Barranquilla 2024.",
+            "alt": "Butifarras amarradas en racimo",
+            "credit": "Foto: Jdvillalobos · Wikimedia Commons · CC BY 3.0 · Butifarras de Soledad, Atlántico"
+          },
+          {
+            "id": "dulces",
+            "thumb": "media/images/de-cerca/sabores/dulce-thumb.webp",
+            "src": "media/images/de-cerca/sabores/dulce.webp",
+            "title": "Dulces tradicionales",
+            "resumen": "De corozo, limón y tamarindo, bolón de coco y panochas.",
+            "text": "Entre los dulces tradicionales están el dulce de limón, de tamarindo y de corozo, el bolón de coco y las panochas.",
+            "alt": "Dulce de corozo servido con queso costeño",
+            "credit": "Foto: Hurluberlue · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "licores",
+            "thumb": "media/images/de-cerca/sabores/licores-thumb.webp",
+            "src": "media/images/jazz/fotos/feria-licores.webp",
+            "title": "Licores en la feria",
+            "resumen": "Vino de corozo a la venta en la feria.",
+            "text": "Botellas de vino de corozo en la feria. Junto al queso de capa, es uno de los recuerdos típicos para llevar.",
+            "alt": "Botellas de vino de corozo en un puesto de la feria",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "queso-capa",
+            "icono": "queso",
+            "title": "Queso de capa",
+            "resumen": "En láminas, solo o con bocadillo; se vende en cajas de madera.",
+            "text": "Queso de leche de vaca hecho en láminas, solo o relleno de bocadillo. Lo elaboran unas pocas familias y lo venden por las calles en cajas de madera; aguanta unos días, así que sirve de recuerdo.",
+            "donde": "Por las calles, en cajas de madera"
+          },
+          {
+            "id": "jugos",
+            "icono": "jugo",
+            "title": "Jugos y sodas",
+            "resumen": "Corozo, guayaba agria, jamaica o maracuyá para el calor.",
+            "text": "Para el calor: jugo de corozo y sodas de guayaba agria, jamaica o maracuyá."
           }
         ]
       },
