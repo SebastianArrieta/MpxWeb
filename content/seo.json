@@ -191,15 +191,15 @@
     },
     {
       "path": "/galeria",
-      "image": "media/images/mompox-calles.jpg",
+      "image": "media/images/de-cerca/faroles.webp",
       "priority": 0.5,
       "es": {
-        "title": "Galería de Mompox",
-        "description": "Fotos de Mompox: sus calles coloniales, iglesias, la albarrada, la Semana Santa, el Festival de Jazz y los oficios que le dan alma a la ciudad."
+        "title": "Mompox de cerca",
+        "description": "Los detalles de Mompox en fotos: portales, faroles, torres, filigrana, pasos de Semana Santa, polleras del Festival de Jazz y el río Magdalena."
       },
       "en": {
-        "title": "Mompox gallery",
-        "description": "Photos of Mompox: its colonial streets, churches, riverfront, Holy Week, the Jazz Festival and the crafts that give the town its soul."
+        "title": "Mompox up close",
+        "description": "The details of Mompox in photos: portals, lanterns, towers, filigree, Holy Week floats, Jazz Festival polleras and the Magdalena River."
       }
     },
     {

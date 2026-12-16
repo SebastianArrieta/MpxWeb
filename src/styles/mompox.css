@@ -340,8 +340,6 @@
 .event-detail__tips h2 { color: #344426; }
 .event-detail__tips ul { margin: 0; padding-left: 1.25rem; color: #454d3c; display: grid; gap: 0.65rem; }
 .event-detail__tips .btn { grid-column: 2; justify-self: start; }
-.gallery-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem; }
-.gallery__note { color: var(--muted); font-size: 0.87rem; margin-bottom: 1.1rem; }
 .travel-note { max-width: 760px; margin: 1.25rem 0; border-left: 3px solid var(--mpx-ocre); padding: 0.5rem 1rem; color: var(--muted); }
 .itinerarios-map-link { margin-top: 0.25rem; }
 .about-intro { max-width: 68ch; margin: -1rem 0 2rem; color: var(--muted); font-size: 1.15rem; line-height: 1.7; }
@@ -583,12 +581,6 @@ h4 { font-family: var(--font-serif); }
    Tamaño de objetivos táctiles (WCAG 2.5.8 / guía móvil 44px)
    =========================================================================== */
 .rio__nav { width: 44px; height: 44px; }
-.gallery__close {
-  min-width: 44px;
-  min-height: 44px;
-  display: inline-grid;
-  place-items: center;
-}
 .map-sheet__close { min-height: 44px; padding: 0.35rem 0.5rem; }
 
 /* Área táctil ampliada para los marcadores del mapa (pin visual 17px). */

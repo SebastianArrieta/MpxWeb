@@ -1,0 +1,290 @@
+/* ===========================================================================
+   Mompox de cerca — square details grouped by time of year, one full-bleed
+   band per group. Each detail opens a viewer with the full photo, its
+   place, a short story and the photo credit.
+   =========================================================================== */
+
+.de-cerca__head {
+  max-width: 44rem;
+  margin: clamp(1rem, 3vw, 2.5rem) 0 clamp(1.75rem, 4vw, 2.75rem);
+}
+
+.de-cerca__head h1 {
+  margin: 0 0 0.85rem;
+  font: 600 clamp(2.6rem, 6vw, 4.4rem)/1 var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+.de-cerca__head p {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.detalles__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(0.5rem, 1.2vw, 0.9rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* One full-bleed band per time of year: title column + tiles. */
+.detalles__grupo {
+  --grupo-bg: oklch(94.5% 0.02 84);
+  --grupo-ink: var(--foreground);
+  --grupo-muted: var(--muted-foreground);
+  display: grid;
+  grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+  width: 100vw;
+  margin-inline: calc(50% - 50vw);
+  padding: clamp(2.75rem, 6vw, 4.5rem) max(1.25rem, calc((100vw - 1180px) / 2 + 1.25rem));
+  background: var(--grupo-bg);
+  color: var(--grupo-ink);
+}
+
+.detalles__grupo--ss {
+  --grupo-bg: oklch(24% 0.04 330);
+  --grupo-ink: oklch(93% 0.02 330);
+  --grupo-muted: oklch(78% 0.04 330);
+}
+
+.detalles__grupo--jazz {
+  --grupo-bg: oklch(21% 0.025 60);
+  --grupo-ink: oklch(93% 0.03 75);
+  --grupo-muted: oklch(78% 0.05 70);
+}
+
+/* The last band meets the footer with no page-coloured gap. */
+.app-main:has(.de-cerca) {
+  padding-bottom: 0;
+}
+
+.detalles__grupo--ss .detalles__tile,
+.detalles__grupo--jazz .detalles__tile {
+  background: oklch(100% 0 0 / 0.06);
+}
+
+.detalles__intro {
+  position: sticky;
+  top: calc(var(--header-h, 4rem) + 1.5rem);
+}
+
+.detalles__intro h2 {
+  margin: 0 0 0.75rem;
+  font: 600 clamp(1.9rem, 3.2vw, 2.6rem)/1.05 var(--font-serif);
+  letter-spacing: -0.01em;
+}
+
+.detalles__intro p {
+  margin: 0;
+  color: var(--grupo-muted);
+  line-height: 1.6;
+}
+
+.detalles__grupo--ss .detalles__tile:focus-visible,
+.detalles__grupo--jazz .detalles__tile:focus-visible {
+  outline-color: var(--grupo-ink);
+}
+
+.detalles__tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 4px;
+  background: var(--secondary);
+  cursor: pointer;
+}
+
+.detalles__tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease);
+}
+
+.detalles__tile::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, oklch(15% 0.02 50 / 0.72));
+  pointer-events: none;
+}
+
+.detalles__tile:hover img,
+.detalles__tile:focus-visible img {
+  transform: scale(1.05);
+}
+
+.detalles__tile:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.detalles__name {
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.75rem;
+  z-index: 1;
+  color: oklch(98% 0.01 80);
+  font: 600 clamp(1.15rem, 2vw, 1.6rem)/1.1 var(--font-serif);
+  text-align: left;
+}
+
+/* Viewer ------------------------------------------------------------------ */
+.detalles__visor {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: clamp(0.75rem, 3vw, 2rem);
+  background: oklch(13% 0.015 50 / 0.97);
+  animation: page-in 0.3s var(--ease) both;
+}
+
+.detalles__frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 1fr);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+  width: min(1180px, 100%);
+  max-height: 100%;
+  color: oklch(94% 0.015 80);
+}
+
+.detalles__photo {
+  margin: 0;
+}
+
+.detalles__photo img {
+  display: block;
+  width: 100%;
+  max-height: 82vh;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.detalles__info {
+  align-self: end;
+  padding-bottom: 0.5rem;
+}
+
+.detalles__count {
+  margin: 0 0 0.6rem;
+  color: oklch(80% 0.1 70);
+  font-weight: 600;
+}
+
+.detalles__info h2 {
+  margin: 0 0 0.35rem;
+  color: oklch(98% 0.01 80);
+  font: 600 clamp(2rem, 3.4vw, 2.8rem)/1.05 var(--font-serif);
+}
+
+.detalles__place {
+  margin: 0 0 1rem;
+  font-weight: 700;
+}
+
+.detalles__info p {
+  margin-top: 0;
+  line-height: 1.65;
+}
+
+.detalles__credit {
+  color: oklch(75% 0.015 80);
+  font-size: 0.82rem;
+}
+
+.detalles__nav {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.detalles__nav button,
+.detalles__close {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid oklch(100% 0 0 / 0.25);
+  border-radius: 50%;
+  color: oklch(98% 0.01 80);
+  background: oklch(100% 0 0 / 0.06);
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+.detalles__nav button:hover,
+.detalles__close:hover {
+  background: oklch(100% 0 0 / 0.16);
+}
+
+.detalles__close {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.25rem;
+  font-size: 1.6rem;
+}
+
+@media (max-width: 860px) {
+  .detalles__grupo {
+    grid-template-columns: 1fr;
+  }
+
+  .detalles__intro {
+    position: static;
+    max-width: 34rem;
+  }
+
+  .detalles__frame {
+    grid-template-columns: 1fr;
+    align-content: center;
+    gap: 1rem;
+    overflow-y: auto;
+  }
+
+  .detalles__photo img {
+    max-height: 52vh;
+  }
+
+  .detalles__close {
+    top: 0;
+    right: 0;
+    background: oklch(14% 0.015 50 / 0.7);
+  }
+}
+
+@media (max-width: 560px) {
+  .detalles__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .detalles__tile img {
+    transition: none;
+  }
+
+  .detalles__tile:hover img,
+  .detalles__tile:focus-visible img {
+    transform: none;
+  }
+
+  .detalles__visor {
+    animation: none;
+  }
+}

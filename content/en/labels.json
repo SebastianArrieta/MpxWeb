@@ -137,7 +137,7 @@
     "mapa": "Map",
     "tours": "Tours",
     "carreras": "15K & 10K races",
-    "galeria": "Gallery",
+    "galeria": "Mompox up close",
     "comoLlegar": "Getting here",
     "itinerarios": "Itineraries",
     "descubre": "Discover",
@@ -205,10 +205,10 @@
       },
       {
         "to": "/galeria",
-        "label": "Gallery",
-        "tag": "Visual archive",
-        "hint": "Photos of the architecture, river, processions and jazz.",
-        "image": "media/images/mompox-calles.jpg"
+        "label": "Mompox up close",
+        "tag": "Details",
+        "hint": "Portals, lanterns, filigree and polleras: the town in its details.",
+        "image": "media/images/de-cerca/faroles.webp"
       },
       {
         "to": "/como-llegar",
@@ -308,7 +308,7 @@
           "links": [
             {
               "to": "/galeria",
-              "label": "See the gallery"
+              "label": "See Mompox up close"
             },
             {
               "to": "/mapa",
@@ -390,9 +390,9 @@
         },
         {
           "to": "/galeria",
-          "label": "Gallery",
-          "hint": "Architecture, the river and the festivities.",
-          "image": "media/images/mompox-calles.jpg"
+          "label": "Mompox up close",
+          "hint": "Portals, lanterns, filigree and polleras.",
+          "image": "media/images/de-cerca/faroles.webp"
         },
         {
           "to": "/que-ver",
@@ -1435,48 +1435,200 @@
     ]
   },
   "galeriaPagina": {
-    "title": "Gallery",
-    "tagline": "Images of events, streets, crafts and landscapes that capture the soul of the town.",
-    "nota": "These are sample images while the team's own photos are prepared.",
+    "title": "Mompox up close",
+    "tagline": "The details that make the town unique, by time of year. Tap one to see the full photo and where it is.",
+    "abrir": "See full photo of",
     "visor": {
-      "aria": "Image viewer",
-      "anterior": "Previous image",
-      "siguiente": "Next image",
-      "cerrar": "Close viewer"
+      "aria": "Photo viewer",
+      "anterior": "Previous detail",
+      "siguiente": "Next detail",
+      "cerrar": "Close viewer",
+      "contador": "{n} of {total}"
     },
-    "filtros": {
-      "todos": "All",
-      "semanaSanta": "Holy Week",
-      "jazz": "Jazz",
-      "calles": "Streets",
-      "filigrana": "Filigree",
-      "rio": "Magdalena River"
-    },
-    "fotos": [
+    "grupos": [
       {
-        "src": "media/images/hero-mompox.jpg",
-        "caption": "Church of Santa Bárbara at sunset",
-        "categoria": "calles"
+        "id": "anio",
+        "tone": "year",
+        "title": "All year round",
+        "text": "What you find on any day: the stone town, the river and its crafts.",
+        "detalles": [
+          {
+            "id": "portales",
+            "thumb": "media/images/de-cerca/portales.webp",
+            "src": "media/images/calle-real-del-medio.jpg",
+            "title": "Portals",
+            "place": "Calle Real del Medio",
+            "text": "Colonial mansions frame their doorways with lime-white and ochre portals.",
+            "alt": "Ochre colonial portal on Calle Real del Medio",
+            "credit": "Photo: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
+          },
+          {
+            "id": "torres",
+            "thumb": "media/images/de-cerca/torres.webp",
+            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
+            "title": "Towers",
+            "place": "Church of Santa Bárbara",
+            "text": "The tower of Santa Bárbara, with its balcony and reliefs, is the best-known image of Mompox.",
+            "alt": "Tower of the church of Santa Bárbara under a cloudy sky",
+            "credit": ""
+          },
+          {
+            "id": "faroles",
+            "thumb": "media/images/de-cerca/faroles.webp",
+            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
+            "title": "Lanterns",
+            "place": "Facing Santa Bárbara",
+            "text": "Wrought-iron lanterns light up the streets and the riverfront as evening falls.",
+            "alt": "Wrought-iron lantern lit at sunset",
+            "credit": ""
+          },
+          {
+            "id": "arcos",
+            "thumb": "media/images/de-cerca/arcos.webp",
+            "src": "media/images/hero/hero-03-mercado-noche.webp",
+            "title": "Arches",
+            "place": "Old market",
+            "text": "The old market, beside the river, opens its arches onto the square.",
+            "alt": "Lit arches of the old market at dusk",
+            "credit": ""
+          },
+          {
+            "id": "filigrana",
+            "thumb": "media/images/de-cerca/filigrana.webp",
+            "src": "media/images/jazz/fotos/feria-filigrana.webp",
+            "title": "Filigree",
+            "place": "Craft fair",
+            "text": "Fine threads of silver and gold worked by hand: the jewellery that defines Mompox.",
+            "alt": "Artisan showing a filigree necklace",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "saxofon",
+            "thumb": "media/images/de-cerca/saxofon.webp",
+            "src": "media/images/jazz/fotos/sax-dia.webp",
+            "title": "Iron and gold",
+            "place": "San Francisco square",
+            "text": "A filigree saxophone reminds everyone that Mompox is jazz country all year round.",
+            "alt": "Golden filigree saxophone monument",
+            "credit": "Photo via Instagram (@mompoxretro, @okitrujillo)"
+          },
+          {
+            "id": "lanchas",
+            "thumb": "media/images/de-cerca/lanchas.webp",
+            "src": "media/images/historia/rio-lancha.jpg",
+            "title": "Boats",
+            "place": "Magdalena River",
+            "text": "Boats are still the natural route between Mompox and the river towns.",
+            "alt": "Passenger boat on the Magdalena River",
+            "credit": "Photo: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "ceibas",
+            "thumb": "media/images/de-cerca/ceibas.webp",
+            "src": "media/images/historia/ceiba-albarrada.jpg",
+            "title": "Ceiba trees",
+            "place": "The riverfront",
+            "text": "Huge ceiba trees shade the walk along the river.",
+            "alt": "Centuries-old ceiba tree by the river",
+            "credit": "Photo via Wikimedia Commons · CC BY-SA"
+          }
+        ]
       },
       {
-        "src": "media/images/semana-santa.jpg",
-        "caption": "Holy Week procession through Mompox",
-        "categoria": "semanaSanta"
+        "id": "semana-santa",
+        "tone": "ss",
+        "title": "During Holy Week",
+        "text": "Floats, canopies and candles: the whole town becomes a procession.",
+        "detalles": [
+          {
+            "id": "pasos",
+            "thumb": "media/images/de-cerca/pasos.webp",
+            "src": "media/images/semana-santa/hero-pasos-noche.webp",
+            "title": "Processional floats",
+            "place": "Holy Week",
+            "text": "The images go out at night on their floats, among flowers and lanterns, during the processions.",
+            "alt": "Holy Week float with an image of the Virgin",
+            "credit": ""
+          },
+          {
+            "id": "palio",
+            "thumb": "media/images/de-cerca/palio.webp",
+            "src": "media/images/semana-santa/pasos/palio.webp",
+            "title": "Canopy",
+            "place": "Holy Week processions",
+            "text": "A purple velvet canopy embroidered in gold, carried on poles by the nazarenos. In the processions it is a sign of honour and respect.",
+            "alt": "Nazarenos in white and purple carry a gold-embroidered velvet canopy on poles",
+            "credit": ""
+          },
+          {
+            "id": "nazareno",
+            "thumb": "media/images/de-cerca/nazareno.webp",
+            "src": "media/images/semana-santa/pasos/nazareno.webp",
+            "title": "The Pae Jesús",
+            "place": "Our Father Jesus of Nazareth",
+            "text": "Jesus carrying the cross towards Calvary, among flowers and lanterns. It is one of the most revered images in town.",
+            "alt": "Float of Jesus of Nazareth in an embroidered purple robe, surrounded by flowers and lit lanterns",
+            "credit": ""
+          },
+          {
+            "id": "velas",
+            "thumb": "media/images/de-cerca/velas.webp",
+            "src": "media/images/semana-santa.jpg",
+            "title": "Candles",
+            "place": "Night procession",
+            "text": "At night, nazarenos dressed in white follow the floats through the cobbled streets with lit candles.",
+            "alt": "Nazarenos in white holding lit candles behind a flower-covered float, at night",
+            "credit": ""
+          }
+        ]
       },
       {
-        "src": "media/images/jazz.jpg",
-        "caption": "Mompox Jazz Festival concert",
-        "categoria": "jazz"
-      },
-      {
-        "src": "media/images/filigrana.jpg",
-        "caption": "Momposino filigree craftwork",
-        "categoria": "filigrana"
-      },
-      {
-        "src": "media/images/rio-magdalena.jpg",
-        "caption": "The Magdalena River by Mompox",
-        "categoria": "rio"
+        "id": "jazz",
+        "tone": "jazz",
+        "title": "At the Jazz Festival",
+        "text": "Parades, a craft fair and music in the squares.",
+        "detalles": [
+          {
+            "id": "polleras",
+            "thumb": "media/images/de-cerca/polleras.webp",
+            "src": "media/images/jazz/fotos/rio-pollera.webp",
+            "title": "Polleras",
+            "place": "Río de Gente parade",
+            "text": "The red gingham skirts of the comparsas open the Jazz Festival through the town centre.",
+            "alt": "Dancers in red gingham polleras at the parade",
+            "credit": "Photo: Alcaldía de Mompox"
+          },
+          {
+            "id": "bailadoras",
+            "thumb": "media/images/de-cerca/bailadoras.webp",
+            "src": "media/images/jazz/fotos/rio-canasta.webp",
+            "title": "Dancers",
+            "place": "Río de Gente parade",
+            "text": "Red gingham dresses, lace and flowers in their hair: the comparsa dancers fill the town centre during the festival.",
+            "alt": "Two smiling dancers in red and white gingham dresses, with red flowers in their hair and straw on their heads",
+            "credit": "Photo: Alcaldía de Mompox"
+          },
+          {
+            "id": "contrabajo",
+            "thumb": "media/images/de-cerca/contrabajo.webp",
+            "src": "media/images/jazz/fotos/concierto-cantante.webp",
+            "title": "Double bass",
+            "place": "Parque del Jazz",
+            "text": "Every September, Jazz Festival concerts fill the park.",
+            "alt": "Sélène Saint-Aimé with her double bass on stage",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "pintura",
+            "thumb": "media/images/de-cerca/pintura.webp",
+            "src": "media/images/jazz/fotos/feria-pintados.webp",
+            "title": "Folk painting",
+            "place": "Craft fair",
+            "text": "Hand-painted bags with virgins, fish and Momposino churches.",
+            "alt": "Hand-painted bag with an image of the Virgin",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          }
+        ]
       }
     ]
   },
