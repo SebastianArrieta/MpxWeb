@@ -136,14 +136,12 @@
     "queVer": "What to see",
     "mapa": "Map",
     "tours": "Tours",
-    "autor": "Authors",
-    "sobreNosotros": "About us",
+    "carreras": "15K & 10K races",
     "galeria": "Gallery",
     "comoLlegar": "Getting here",
     "itinerarios": "Itineraries",
     "descubre": "Discover",
     "planea": "Plan your trip",
-    "nosotros": "About",
     "contacto": "Contact",
     "principal": "Main",
     "abrirMenu": "Open menu",
@@ -407,10 +405,126 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The two celebrations that shape the year in Mompox: Holy Week and Festijazz.",
+    "tagline": "Holy Week, Festijazz and the 15K and 10K races: what is celebrated and run in Mompox.",
     "jumpAria": "Festivities",
     "semanaSanta": "Holy Week",
-    "festijazz": "Festijazz"
+    "festijazz": "Festijazz",
+    "tags": {
+      "semanaSanta": "Tradition",
+      "festivalJazz": "Music",
+      "carreras": "Sport"
+    },
+    "carreras": {
+      "title": "15K and 10K races",
+      "tagline": "The Mompox 10K (2021 and 2022) and the Mompox 15K (2024 and 2026), with figures and linked sources.",
+      "image": "media/images/mompox-albarrada.jpg",
+      "imageNote": "Context image: the Albarrada riverfront. Not a photo of the race.",
+      "chips": ["15K", "7.5K", "10K"],
+      "yearsLabel": "Documented years",
+      "years": ["2021", "2022", "2024", "2026"]
+    }
+  },
+  "carreras": {
+    "eyebrow": "Events · Sport",
+    "title": "Races in Mompox",
+    "tagline": "From the Mompox 10K of 2021 and 2022 to the Mompox 15K of 2024 and 2026: an archive of the races documented in town, with their figures and sources.",
+    "heroAlt": "The Albarrada riverfront in Mompox beside the Magdalena River",
+    "heroCaption": "Context image: the Albarrada in Mompox. It is not a photograph of the races.",
+    "distanciasTitle": "Distances",
+    "distancias": [
+      { "valor": "15K", "texto": "Mompox 15K · 2024 and 2026" },
+      { "valor": "7.5K", "texto": "Companion distance of the 15K" },
+      { "valor": "10K", "texto": "Mompox 10K · 2021 and 2022 (historic)" }
+    ],
+    "yearsLabel": "Documented years",
+    "years": ["2021", "2022", "2024", "2026"],
+    "statsTitle": "Reported figures",
+    "stats": [
+      { "valor": "1,000+", "texto": "participants in the first Mompox 10K (2021)", "fuentes": ["zetta", "caracol2021"] },
+      { "valor": "800+", "texto": "athletes in the second Mompox 10K (2022)", "fuentes": ["caracol2022", "eluniversal2022"] },
+      { "valor": "2,000", "texto": "runners in the 2024 Mompox 15K, across the 15K and 7.5K", "fuentes": ["icultur"] }
+    ],
+    "statsNota": "Figures as published by the sources; not our own count.",
+    "carrerasTitle": "Two races, two eras",
+    "carrerasLead": "They are not the same race: the 10K is historic and the 15K is the most recent format. The 7.5K runs alongside the 15K; it is not the 10K.",
+    "fuenteLabel": "Sources",
+    "cards": [
+      {
+        "id": "15k",
+        "valor": "15K",
+        "estado": "Most recent format",
+        "title": "Mompox 15K",
+        "intro": "A race with 15K and 7.5K distances. Its first edition was in August 2024 and the latest documented here took place in August 2026.",
+        "datos": [
+          { "k": "First edition", "v": "18 August 2024" },
+          { "k": "Distances", "v": "15K and 7.5K" },
+          { "k": "2024 turnout", "v": "2,000 runners, according to the official ICULTUR report" },
+          { "k": "2026 edition", "v": "16 August 2026, with a night-time start through the historic centre and the Albarrada" }
+        ],
+        "fuentes": ["icultur", "org2026", "reglamento2026"]
+      },
+      {
+        "id": "10k",
+        "valor": "10K",
+        "estado": "Historic edition",
+        "title": "Mompox 10K",
+        "intro": "A 10-kilometre race documented in 2021 and 2022. The sources on this page record no later editions.",
+        "datos": [
+          { "k": "First edition", "v": "21 August 2021, with more than 1,000 participants" },
+          { "k": "Second edition", "v": "October 2022, with more than 800 athletes" },
+          { "k": "2021 route", "v": "10 km from Plaza de Santa Bárbara, by road to the airport and back along the Albarrada. This is the route published in 2021 (historic), not a current course." }
+        ],
+        "fuentes": ["zetta", "caracol2021", "caracol2022", "eluniversal2022"]
+      }
+    ],
+    "lineaTitle": "Timeline",
+    "linea": [
+      {
+        "year": "2021",
+        "fecha": "21 August",
+        "title": "First Mompox 10K",
+        "texto": "More than 1,000 participants on a 10 km route that left from Plaza de Santa Bárbara and returned along the Albarrada.",
+        "fuentes": ["zetta", "caracol2021"]
+      },
+      {
+        "year": "2022",
+        "fecha": "October",
+        "title": "Second Mompox 10K",
+        "texto": "More than 800 athletes from across the country took part in the second edition.",
+        "fuentes": ["caracol2022", "eluniversal2022"]
+      },
+      {
+        "year": "2024",
+        "fecha": "18 August",
+        "title": "First Mompox 15K",
+        "texto": "Debut of the 15K and 7.5K format. The official ICULTUR report records 2,000 runners.",
+        "fuentes": ["icultur"]
+      },
+      {
+        "year": "2026",
+        "fecha": "16 August",
+        "title": "Mompox 15K 2026",
+        "texto": "An edition with 15K and 7.5K distances and a night-time start through the historic centre and the Albarrada.",
+        "fuentes": ["org2026", "reglamento2026"]
+      }
+    ],
+    "avisoTitle": "An archive page",
+    "aviso": "This page gathers what the linked sources say. It does not handle registrations or confirm new editions: for that, contact the organiser directly.",
+    "fuentesTitle": "Sources consulted",
+    "fuentesLead": "Every fact on this page comes from one of these links. They open in a new tab. The sources are in Spanish.",
+    "fuentes": [
+      { "id": "zetta", "corto": "Revista Zetta", "label": "Revista Zetta — Mompox 10K, 2021", "url": "https://revistazetta.com/?p=41735" },
+      { "id": "caracol2021", "corto": "Caracol Radio 2021", "label": "Caracol Radio — Mompox 10K, August 2021", "url": "https://caracol.com.co/emisora/2021/08/22/cartagena/1629587715_226249.html" },
+      { "id": "caracol2022", "corto": "Caracol 2022", "label": "Caracol — 800+ athletes at the Mompox 10K, 2022", "url": "https://caracol.com.co/2022/10/16/mas-de-800-atletas-de-todo-el-pais-participaron-de-la-carrera-mompox-10k/" },
+      { "id": "eluniversal2022", "corto": "El Universal 2022", "label": "El Universal — Mompox 10K race, 2022", "url": "https://www.eluniversal.com.co/deportes/2022/10/15/carrera-10k-mompox-un-reto-cumplido-que-genera-felicidad/" },
+      { "id": "icultur", "corto": "ICULTUR report 2024", "label": "ICULTUR — Impact assessment report, Mompox 15K 2024 (PDF)", "url": "https://www.icultur.gov.co/Documentos/Transp_InformesGestion/%20Informe%20de%20Medicion%20de%20Impacto%20Carrera%20Deportiva%20Mompox%2015K%202024__2024-08-30_141329.pdf" },
+      { "id": "org2026", "corto": "Organiser's site", "label": "Mompox 15K — organiser's website", "url": "https://mompox15k.com/index.html" },
+      { "id": "reglamento2026", "corto": "Rules", "label": "Mompox 15K — rules", "url": "https://mompox15k.com/reglamento.html" }
+    ],
+    "cta": {
+      "eventos": "See all events",
+      "comoLlegar": "Getting to Mompox"
+    }
   },
   "historia": {
     "eyebrow": "Memory of the river",
@@ -1948,12 +2062,8 @@
     "muelleLabel": "Watercolor of a two-deck covered riverboat moored at the Albarrada in Mompox, in front of the river steps and the arcades."
   },
   "autor": {
-    "title": "About us",
-    "tagline": "A site created by two friends to share Mompox with the world.",
-    "bio": "This personal project brings together information to help visitors and residents discover, plan and enjoy the town: its events, places, itineraries and culture.",
     "whatsapp": "WhatsApp",
-    "instagram": "Instagram",
-    "enfoque": "Instagram and GitHub"
+    "instagram": "Instagram"
   },
   "contacto": {
     "title": "Contact",

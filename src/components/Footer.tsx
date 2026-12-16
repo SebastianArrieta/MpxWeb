@@ -9,8 +9,10 @@ export default function Footer() {
   const other = isLocal ? labels.audiencia.chipVisitante : labels.audiencia.chipMomposino
 
   const discoverLinks = [
+    { to: '/eventos', label: labels.nav.eventos },
     { to: '/semana-santa', label: labels.nav.semanaSanta },
     { to: '/festival-jazz', label: labels.nav.festivalJazz },
+    { to: '/carreras', label: labels.nav.carreras },
     { to: '/que-ver', label: labels.nav.queVer },
     { to: '/galeria', label: labels.nav.galeria },
     { to: '/historia', label: labels.nav.historia },

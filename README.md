@@ -26,15 +26,14 @@ Cada página existe en español en la raíz y en inglés bajo `/en` (p. ej. `/ma
 - `/` – Inicio
 - `/semana-santa` – Semana Santa
 - `/festival-jazz` – Festival Jazz
+- `/carreras` – Carreras Mompox 10K (2021, 2022) y Mompox 15K (2024, 2026), con fuentes
 - `/que-ver` – Que ver
 - `/mapa` – Mapa interactivo OpenStreetMap
 - `/tours` – Tours
-- `/eventos` – Resumen de eventos
+- `/eventos` – Resumen de eventos (Semana Santa, Festival Jazz y carreras)
 - `/itinerarios` – Itinerarios
 - `/como-llegar` – Cómo llegar
 - `/galeria` – Galería
-- `/sobre-nosotros` – Sobre nosotros
-- `/autor` – Alias de Sobre nosotros
 - `/contacto` – Contacto
 
 ## Notas del maquetado

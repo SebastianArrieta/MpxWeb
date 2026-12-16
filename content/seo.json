@@ -22,7 +22,7 @@
     {
       "path": "/",
       "image": "media/images/og-mompox.png",
-      "priority": 1.0,
+      "priority": 1,
       "es": {
         "title": "Mompox, Colombia — Semana Santa, Jazz, mapa y tours",
         "description": "Guía de Santa Cruz de Mompox, Bolívar: Semana Santa, Festival de Jazz, mapa con sitios, hoteles y restaurantes, itinerarios y tours con guías locales."
@@ -56,6 +56,19 @@
       "en": {
         "title": "Mompox Jazz Festival",
         "description": "Jazz, Caribbean music and Momposino tradition in the squares and along the riverfront. The festival's origins and tips for attending Festijazz."
+      }
+    },
+    {
+      "path": "/carreras",
+      "image": "media/images/mompox-albarrada.jpg",
+      "priority": 0.7,
+      "es": {
+        "title": "Carreras 15K y 10K en Mompox",
+        "description": "Mompox 10K (2021 y 2022) y Mompox 15K (2024 y 2026): cifras, hitos y fuentes de las carreras documentadas en Santa Cruz de Mompox."
+      },
+      "en": {
+        "title": "15K and 10K races in Mompox",
+        "description": "Mompox 10K (2021 and 2022) and Mompox 15K (2024 and 2026): figures, milestones and sources for the races documented in Santa Cruz de Mompox."
       }
     },
     {
@@ -156,11 +169,11 @@
       "priority": 0.6,
       "es": {
         "title": "Eventos en Mompox",
-        "description": "Las dos celebraciones que marcan el año en Mompox: la Semana Santa y el Festival de Jazz. Qué son, cuándo ocurren y cómo vivirlas."
+        "description": "Eventos en Mompox: Semana Santa, Festival de Jazz y las carreras 15K y 10K. Qué son, qué se sabe de cada una y cómo vivirlas en la ciudad."
       },
       "en": {
         "title": "Events in Mompox",
-        "description": "The two celebrations that shape the year in Mompox: Holy Week and the Jazz Festival. What they are, when they happen and how to enjoy them."
+        "description": "Events in Mompox: Holy Week, the Jazz Festival and the 15K and 10K races. What each one is, what is known about it and how to enjoy it in town."
       }
     },
     {
@@ -174,21 +187,6 @@
       "en": {
         "title": "Mompox gallery",
         "description": "Photos of Mompox: its colonial streets, churches, riverfront, Holy Week, the Jazz Festival and the crafts that give the town its soul."
-      }
-    },
-    {
-      "path": "/sobre-nosotros",
-      "aliases": [
-        "/autor"
-      ],
-      "priority": 0.3,
-      "es": {
-        "title": "Sobre nosotros",
-        "description": "Mompox Mágico es un sitio creado por dos amigos para mostrar Santa Cruz de Mompox al mundo, a visitantes y a momposinos."
-      },
-      "en": {
-        "title": "About us",
-        "description": "Mompox Mágico is a site created by two friends to share Santa Cruz de Mompox with the world, for visitors and locals alike."
       }
     },
     {

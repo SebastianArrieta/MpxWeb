@@ -136,14 +136,12 @@
     "queVer": "Qué ver",
     "mapa": "Mapa",
     "tours": "Tours",
-    "autor": "Autores",
-    "sobreNosotros": "Sobre nosotros",
+    "carreras": "Carreras 15K y 10K",
     "galeria": "Galería",
     "comoLlegar": "Cómo llegar",
     "itinerarios": "Itinerarios",
     "descubre": "Descubre",
     "planea": "Planea tu viaje",
-    "nosotros": "Nosotros",
     "contacto": "Contacto",
     "principal": "Principal",
     "abrirMenu": "Abrir menú",
@@ -407,10 +405,126 @@
   "eventos": {
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
-    "tagline": "Las dos celebraciones que marcan el año en Mompox: Semana Santa y Festijazz.",
+    "tagline": "Semana Santa, Festijazz y las carreras 15K y 10K: lo que se celebra y se corre en Mompox.",
     "jumpAria": "Festividades",
     "semanaSanta": "Semana Santa",
-    "festijazz": "Festijazz"
+    "festijazz": "Festijazz",
+    "tags": {
+      "semanaSanta": "Tradición",
+      "festivalJazz": "Música",
+      "carreras": "Deporte"
+    },
+    "carreras": {
+      "title": "Carreras 15K y 10K",
+      "tagline": "La Mompox 10K (2021 y 2022) y la Mompox 15K (2024 y 2026), con cifras y fuentes enlazadas.",
+      "image": "media/images/mompox-albarrada.jpg",
+      "imageNote": "Imagen de contexto: la Albarrada. No es una foto de la carrera.",
+      "chips": ["15K", "7,5K", "10K"],
+      "yearsLabel": "Años documentados",
+      "years": ["2021", "2022", "2024", "2026"]
+    }
+  },
+  "carreras": {
+    "eyebrow": "Eventos · Deporte",
+    "title": "Carreras en Mompox",
+    "tagline": "Del Mompox 10K de 2021 y 2022 al Mompox 15K de 2024 y 2026: un archivo de las carreras documentadas en la ciudad, con sus cifras y fuentes.",
+    "heroAlt": "La Albarrada de Mompox junto al río Magdalena",
+    "heroCaption": "Imagen de contexto: la Albarrada de Mompox. No es una fotografía de las carreras.",
+    "distanciasTitle": "Distancias",
+    "distancias": [
+      { "valor": "15K", "texto": "Mompox 15K · 2024 y 2026" },
+      { "valor": "7,5K", "texto": "Distancia complementaria de la 15K" },
+      { "valor": "10K", "texto": "Mompox 10K · 2021 y 2022 (histórica)" }
+    ],
+    "yearsLabel": "Años documentados",
+    "years": ["2021", "2022", "2024", "2026"],
+    "statsTitle": "En cifras reportadas",
+    "stats": [
+      { "valor": "+1.000", "texto": "participantes en la primera Mompox 10K (2021)", "fuentes": ["zetta", "caracol2021"] },
+      { "valor": "+800", "texto": "atletas en la segunda Mompox 10K (2022)", "fuentes": ["caracol2022", "eluniversal2022"] },
+      { "valor": "2.000", "texto": "corredores en la Mompox 15K de 2024, en 15K y 7,5K", "fuentes": ["icultur"] }
+    ],
+    "statsNota": "Cifras tal como las publican las fuentes; no son un conteo propio.",
+    "carrerasTitle": "Dos carreras, dos épocas",
+    "carrerasLead": "No son la misma carrera: la 10K es histórica y la 15K es el formato más reciente. La 7,5K acompaña a la 15K; no es la 10K.",
+    "fuenteLabel": "Fuentes",
+    "cards": [
+      {
+        "id": "15k",
+        "valor": "15K",
+        "estado": "Formato más reciente",
+        "title": "Mompox 15K",
+        "intro": "Carrera con distancias de 15K y 7,5K. Su primera edición fue en agosto de 2024 y la última documentada aquí se celebró en agosto de 2026.",
+        "datos": [
+          { "k": "Primera edición", "v": "18 de agosto de 2024" },
+          { "k": "Distancias", "v": "15K y 7,5K" },
+          { "k": "Participación 2024", "v": "2.000 corredores, según el informe oficial de ICULTUR" },
+          { "k": "Edición 2026", "v": "16 de agosto de 2026, con salida nocturna por el centro histórico y la Albarrada" }
+        ],
+        "fuentes": ["icultur", "org2026", "reglamento2026"]
+      },
+      {
+        "id": "10k",
+        "valor": "10K",
+        "estado": "Edición histórica",
+        "title": "Mompox 10K",
+        "intro": "Carrera de 10 kilómetros documentada en 2021 y 2022. No hay ediciones posteriores registradas en las fuentes de esta página.",
+        "datos": [
+          { "k": "Primera edición", "v": "21 de agosto de 2021, con más de 1.000 participantes" },
+          { "k": "Segunda edición", "v": "Octubre de 2022, con más de 800 atletas" },
+          { "k": "Trazado de 2021", "v": "10 km desde la Plaza de Santa Bárbara, por carretera hasta el aeropuerto y retorno por la Albarrada. Es el recorrido publicado en 2021 (histórico), no un trazado vigente." }
+        ],
+        "fuentes": ["zetta", "caracol2021", "caracol2022", "eluniversal2022"]
+      }
+    ],
+    "lineaTitle": "Línea de tiempo",
+    "linea": [
+      {
+        "year": "2021",
+        "fecha": "21 de agosto",
+        "title": "Primera Mompox 10K",
+        "texto": "Más de 1.000 participantes en una ruta de 10 km que salió de la Plaza de Santa Bárbara y regresó por la Albarrada.",
+        "fuentes": ["zetta", "caracol2021"]
+      },
+      {
+        "year": "2022",
+        "fecha": "Octubre",
+        "title": "Segunda Mompox 10K",
+        "texto": "Más de 800 atletas de todo el país participaron en la segunda edición.",
+        "fuentes": ["caracol2022", "eluniversal2022"]
+      },
+      {
+        "year": "2024",
+        "fecha": "18 de agosto",
+        "title": "Primera Mompox 15K",
+        "texto": "Estreno del formato de 15K y 7,5K. El informe oficial de ICULTUR registra 2.000 corredores.",
+        "fuentes": ["icultur"]
+      },
+      {
+        "year": "2026",
+        "fecha": "16 de agosto",
+        "title": "Mompox 15K 2026",
+        "texto": "Edición con distancias de 15K y 7,5K y salida nocturna por el centro histórico y la Albarrada.",
+        "fuentes": ["org2026", "reglamento2026"]
+      }
+    ],
+    "avisoTitle": "Una página de archivo",
+    "aviso": "Aquí se reúne lo que dicen las fuentes enlazadas. Esta página no gestiona inscripciones ni confirma nuevas ediciones: para eso, consulta directamente al organizador.",
+    "fuentesTitle": "Fuentes consultadas",
+    "fuentesLead": "Cada dato de esta página proviene de alguno de estos enlaces. Se abren en una pestaña nueva.",
+    "fuentes": [
+      { "id": "zetta", "corto": "Revista Zetta", "label": "Revista Zetta — Mompox 10K, 2021", "url": "https://revistazetta.com/?p=41735" },
+      { "id": "caracol2021", "corto": "Caracol Radio 2021", "label": "Caracol Radio — Mompox 10K, agosto de 2021", "url": "https://caracol.com.co/emisora/2021/08/22/cartagena/1629587715_226249.html" },
+      { "id": "caracol2022", "corto": "Caracol 2022", "label": "Caracol — Más de 800 atletas en la Mompox 10K, 2022", "url": "https://caracol.com.co/2022/10/16/mas-de-800-atletas-de-todo-el-pais-participaron-de-la-carrera-mompox-10k/" },
+      { "id": "eluniversal2022", "corto": "El Universal 2022", "label": "El Universal — Carrera 10K Mompox, 2022", "url": "https://www.eluniversal.com.co/deportes/2022/10/15/carrera-10k-mompox-un-reto-cumplido-que-genera-felicidad/" },
+      { "id": "icultur", "corto": "Informe ICULTUR 2024", "label": "ICULTUR — Informe de medición de impacto, Mompox 15K 2024 (PDF)", "url": "https://www.icultur.gov.co/Documentos/Transp_InformesGestion/%20Informe%20de%20Medicion%20de%20Impacto%20Carrera%20Deportiva%20Mompox%2015K%202024__2024-08-30_141329.pdf" },
+      { "id": "org2026", "corto": "Sitio del organizador", "label": "Mompox 15K — sitio del organizador", "url": "https://mompox15k.com/index.html" },
+      { "id": "reglamento2026", "corto": "Reglamento", "label": "Mompox 15K — reglamento", "url": "https://mompox15k.com/reglamento.html" }
+    ],
+    "cta": {
+      "eventos": "Ver todos los eventos",
+      "comoLlegar": "Cómo llegar a Mompox"
+    }
   },
   "historia": {
     "eyebrow": "Memoria del río",
@@ -1948,12 +2062,8 @@
     "muelleLabel": "Acuarela de un planchón techado de dos pisos atracado en la Albarrada de Mompox, frente a la escalinata y los portales."
   },
   "autor": {
-    "title": "Sobre nosotros",
-    "tagline": "Un sitio creado por dos amigos para mostrar Mompox al mundo.",
-    "bio": "Este proyecto personal reúne información para que turistas y momposinos puedan descubrir, planear y disfrutar la ciudad: sus eventos, lugares, itinerarios y cultura.",
     "whatsapp": "WhatsApp",
-    "instagram": "Instagram",
-    "enfoque": "Instagram y GitHub"
+    "instagram": "Instagram"
   },
   "contacto": {
     "title": "Contacto",

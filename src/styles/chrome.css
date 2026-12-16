@@ -696,3 +696,59 @@
     animation: none;
   }
 }
+
+/* ---------- Enlace directo "Eventos" (junto a los grupos desplegables) ---------- */
+.app-shell .site-header .site-nav__link {
+  color: var(--foreground);
+  font-size: 0.88rem;
+  font-weight: 500;
+  padding: 0.48rem 0.8rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition:
+    background 0.2s var(--ease),
+    color 0.2s var(--ease);
+}
+
+.app-shell .site-header .site-nav__link:hover,
+.app-shell .site-header .site-nav__link[aria-current='page'] {
+  background: var(--secondary);
+  color: var(--accent-text);
+}
+
+.app-shell .site-header .site-nav__link[aria-current='page'] {
+  font-weight: 700;
+}
+
+.app-shell .site-header .site-nav__link:focus-visible {
+  outline: 3px solid rgba(189, 89, 61, 0.38);
+  outline-offset: 3px;
+}
+
+.app-shell.app-shell--home .site-header:not(.is-scrolled) .site-nav__link {
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 10px rgba(20, 14, 10, 0.45);
+}
+
+.app-shell.app-shell--home .site-header:not(.is-scrolled) .site-nav__link:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+@media (max-width: 1023px) {
+  .app-shell .site-header .site-nav.is-open .site-nav__link,
+  .app-shell.app-shell--home .site-header:not(.is-scrolled):has(.is-open) .site-nav__link {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0;
+    background: transparent;
+    color: var(--accent-text);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-shadow: none;
+  }
+}
