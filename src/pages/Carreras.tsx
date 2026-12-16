@@ -8,26 +8,14 @@ import { mediaUrl } from '../helpers/mediaUrl'
    content/es y content/en labels.json (sección "carreras"). La imagen es de contexto
    (la Albarrada), no una foto de las carreras. */
 
-type Source = { id: string; corto: string; label: string; url: string }
-
-function SourceLinks({ ids, sources, label }: { ids: string[]; sources: Record<string, Source>; label: string }) {
-  return (
-    <p className="rc-sources-inline">
-      <span className="rc-sources-inline__label">{label}:</span>
-      {ids.map((id) => (
-        <a key={id} href={sources[id].url} target="_blank" rel="noreferrer">
-          {sources[id].corto} <span aria-hidden="true">↗</span>
-        </a>
-      ))}
-    </p>
-  )
-}
+type Source = { id: string; grupo: string; label: string; url: string }
 
 export default function Carreras() {
   const { labels } = useApp()
   const l = labels.carreras
   const eventos = labels.eventos.carreras
-  const sources: Record<string, Source> = Object.fromEntries(l.fuentes.map((s) => [s.id, s]))
+  const fuentes: Source[] = l.fuentes
+  const grupos = Object.entries(l.fuentesGrupos as Record<string, string>)
 
   return (
     <div className="page rc-page">
@@ -72,7 +60,6 @@ export default function Carreras() {
               <li key={s.valor} className="rc-stat">
                 <span className="rc-stat__value">{s.valor}</span>
                 <span className="rc-stat__text">{s.texto}</span>
-                <SourceLinks ids={s.fuentes} sources={sources} label={l.fuenteLabel} />
               </li>
             ))}
           </ul>
@@ -104,7 +91,6 @@ export default function Carreras() {
                     </div>
                   ))}
                 </dl>
-                <SourceLinks ids={card.fuentes} sources={sources} label={l.fuenteLabel} />
               </article>
             </Reveal>
           ))}
@@ -123,7 +109,6 @@ export default function Carreras() {
                   <p className="rc-timeline__date">{step.fecha}</p>
                   <h3 className="rc-timeline__title">{step.title}</h3>
                   <p className="rc-timeline__text">{step.texto}</p>
-                  <SourceLinks ids={step.fuentes} sources={sources} label={l.fuenteLabel} />
                 </div>
               </Reveal>
             </li>
@@ -140,15 +125,27 @@ export default function Carreras() {
         <div className="rc-sources">
           <h2 id="rc-sources-title" className="rc-section__title rc-section__title--sm">{l.fuentesTitle}</h2>
           <p className="rc-section__lead">{l.fuentesLead}</p>
-          <ul className="rc-sources__list">
-            {l.fuentes.map((s) => (
-              <li key={s.id}>
-                <a href={s.url} target="_blank" rel="noreferrer">
-                  {s.label} <span aria-hidden="true">↗</span>
-                </a>
-              </li>
-            ))}
-          </ul>
+          <details className="rc-sources__details">
+            <summary className="btn btn--ghost rc-sources__toggle">{l.fuentesBoton}</summary>
+            <div className="rc-sources__panel">
+              {grupos.map(([grupo, titulo]) => (
+                <section key={grupo} className="rc-sources__group" aria-labelledby={`rc-sources-${grupo}`}>
+                  <h3 id={`rc-sources-${grupo}`} className="rc-sources__group-title">{titulo}</h3>
+                  <ul className="rc-sources__list">
+                    {fuentes
+                      .filter((s) => s.grupo === grupo)
+                      .map((s) => (
+                        <li key={s.id}>
+                          <a href={s.url} target="_blank" rel="noreferrer">
+                            {s.label} <span aria-hidden="true">↗</span>
+                          </a>
+                        </li>
+                      ))}
+                  </ul>
+                </section>
+              ))}
+            </div>
+          </details>
         </div>
       </section>
 
