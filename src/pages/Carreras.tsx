@@ -2,6 +2,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import placesData from '../../content/places/places.json'
+import Flecha from '../components/Flecha'
 
 /* Carreras — "Mompox corre de noche".
    Mompox 10K (2021, 2022) y Mompox 15K (2024, 2026). Página de archivo: todo
@@ -274,7 +275,7 @@ export default function Carreras() {
                       .map((s) => (
                         <li key={s.id}>
                           <a href={s.url} target="_blank" rel="noreferrer">
-                            {s.label} <span aria-hidden="true">↗</span>
+                            {s.label} <Flecha dir="ext" />
                           </a>
                         </li>
                       ))}

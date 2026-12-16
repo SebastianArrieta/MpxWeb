@@ -14,6 +14,7 @@ import SemanaSantaTradiciones from './SemanaSantaTradiciones'
 import SemanaSantaProgram from './SemanaSantaProgram'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from './Flecha'
 
 type FotosDocumentales = {
   iglesia: string
@@ -468,7 +469,7 @@ export default function SemanaSantaExperience() {
                 aria-label={afiches.prev}
                 disabled={!canScrollPrev}
               >
-                <span aria-hidden="true">←</span>
+                <Flecha dir="izq" plano />
               </button>
               <button
                 type="button"
@@ -477,7 +478,7 @@ export default function SemanaSantaExperience() {
                 aria-label={afiches.next}
                 disabled={!canScrollNext}
               >
-                <span aria-hidden="true">→</span>
+                <Flecha />
               </button>
             </div>
           </Reveal>
@@ -582,7 +583,7 @@ export default function SemanaSantaExperience() {
 
             <div className="ss-note__cta">
               <Link to="/guia-practica#fechas" className="btn btn--primary">
-                {event.consulta} <span aria-hidden="true">→</span>
+                {event.consulta} <Flecha />
               </Link>
             </div>
           </div>

@@ -12,11 +12,14 @@ export type EventoCalendario = {
   frase?: string
   tono: 'ss' | 'jazz' | 'otros'
   texto: string
-  to: string
+  /** Own page. Without it, "Ver más" opens the festival's tile in the mosaic. */
+  to?: string
+  /** Id of the matching item in labels.eventos.fiestas. */
+  fiesta?: string
   /** Days relative to Easter Sunday, e.g. [-10, 0]. Repeats every year. */
   pascua?: number[]
-  /** Fixed yearly date "MM-DD". */
-  anual?: string
+  /** Fixed yearly date "MM-DD", or a range ["MM-DD", "MM-DD"]. */
+  anual?: string | string[]
   /** One-off editions: "YYYY-MM-DD" or ["YYYY-MM-DD", "YYYY-MM-DD"]. */
   ediciones?: (string | string[])[]
   /** Usual month (1-12) for editions whose dates are not announced yet. */
@@ -74,9 +77,9 @@ export function occurrencesInYear(ev: EventoCalendario, y: number): Ocurrencia[]
     out.push({ evento: ev, desde: shift(sunday, from), hasta: shift(sunday, to) })
   }
   if (ev.anual) {
-    const [m, d] = ev.anual.split('-').map(Number)
-    const day = { y, m: m - 1, d }
-    out.push({ evento: ev, desde: day, hasta: day })
+    const [from, to = from] = typeof ev.anual === 'string' ? [ev.anual] : ev.anual
+    const day = (md: string) => parse(`${y}-${md}`)
+    out.push({ evento: ev, desde: day(from), hasta: day(to) })
   }
   for (const ed of ev.ediciones ?? []) {
     const [a, b = a] = Array.isArray(ed) ? ed : [ed]

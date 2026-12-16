@@ -1,6 +1,7 @@
 import { useMemo, useRef, useState } from 'react'
 import { Link } from './LocaleLink'
 import { useApp } from '../context/AppContext'
+import Flecha from './Flecha'
 import {
   dayNumber,
   icsHref,
@@ -15,6 +16,8 @@ import {
 
 type Vista = { y: number; m: number }
 
+const MAX_PROXIMOS = 5
+
 const fill = (tpl: string, vars: Record<string, string | number>) =>
   Object.entries(vars).reduce((s, [k, v]) => s.replace(`{${k}}`, String(v)), tpl)
 
@@ -28,9 +31,19 @@ const sameDay = (a: Dia, b: Dia) => dayNumber(a) === dayNumber(b)
 export default function CalendarioEventos() {
   const { labels } = useApp()
   const l = labels.eventos.calendario
-  const events = l.eventos as EventoCalendario[]
+  const fiestas = labels.eventos.fiestas.items
+  /* Title and text come from the festival in the mosaic below, so both
+     lists say the same thing; the calendar only adds the dates. */
+  const events = useMemo(
+    () =>
+      (l.eventos as Partial<EventoCalendario>[]).map((e) => {
+        const f = fiestas.find((x) => x.id === e.fiesta)
+        return { ...e, title: e.title ?? f?.title ?? e.id, texto: e.texto ?? f?.resumen ?? '' } as EventoCalendario
+      }),
+    [l.eventos, fiestas],
+  )
   const hoy = useMemo(today, [])
-  const proximos = useMemo(() => upcoming(events, hoy), [events, hoy])
+  const proximos = useMemo(() => upcoming(events, hoy).slice(0, MAX_PROXIMOS), [events, hoy])
 
   const [vista, setVista] = useState<Vista>(() => {
     if (occurrencesInMonth(events, hoy.y, hoy.m).length) return { y: hoy.y, m: hoy.m }
@@ -113,10 +126,10 @@ export default function CalendarioEventos() {
               {l.hoy}
             </button>
             <button type="button" aria-label={l.anterior} onClick={() => mover(-1)}>
-              ‹
+              <Flecha dir="izq" plano />
             </button>
             <button type="button" aria-label={l.siguiente} onClick={() => mover(1)}>
-              ›
+              <Flecha plano />
             </button>
           </div>
         </div>
@@ -228,7 +241,15 @@ export default function CalendarioEventos() {
                   <strong>{ev.title}</strong>
                   <span>{detalle}</span>
                   <span className="cal__acciones">
-                    <Link to={ev.to}>{l.verMas} →</Link>
+                    {ev.to ? (
+                      <Link to={ev.to}>
+                        {l.verMas} <Flecha />
+                      </Link>
+                    ) : (
+                      <a href={`#fiesta-${ev.fiesta}`}>
+                        {l.fiestaVerMas} <Flecha />
+                      </a>
+                    )}
                     {p.tipo === 'fecha' ? (
                       <a href={icsHref(p.ocurrencia, l.lugar)} download={`${ev.id}-${y}.ics`}>
                         {l.agregar}

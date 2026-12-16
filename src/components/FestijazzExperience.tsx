@@ -10,6 +10,7 @@ import { Link } from './LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from './Flecha'
 
 type CursorNote = {
   id: number
@@ -262,7 +263,7 @@ export default function FestijazzExperience() {
                   }
                   aria-label={posters.prev}
                 >
-                  ←
+                  <Flecha dir="izq" plano />
                 </button>
                 <button
                   type="button"
@@ -271,7 +272,7 @@ export default function FestijazzExperience() {
                   }
                   aria-label={posters.next}
                 >
-                  →
+                  <Flecha plano />
                 </button>
               </div>
             )}
@@ -318,7 +319,7 @@ export default function FestijazzExperience() {
             ))}
           </ul>
           <Link to="/guia-practica#fechas" className="btn btn--primary">
-            {event.consulta} <span aria-hidden="true">→</span>
+            {event.consulta} <Flecha />
           </Link>
         </div>
       </section>

@@ -290,11 +290,6 @@
 
 .cal__acciones a:hover { text-decoration: underline; }
 
-.cal-mas {
-  margin: 0 0 1.2rem;
-  font: 600 clamp(1.4rem, 2.6vw, 1.9rem) var(--font-serif);
-}
-
 @media (max-width: 860px) {
   .cal { grid-template-columns: minmax(0, 1fr); }
   .cal__d { min-height: 52px; padding: 0.35rem; font-size: 0.85rem; }

@@ -446,3 +446,18 @@
     transition: none;
   }
 }
+
+/* Festivity tile highlighted as the lead (e.g. the Holy Christ on /eventos). */
+.detalles__tile--destacado {
+  background:
+    radial-gradient(ellipse 80% 70% at 85% 10%, oklch(78% 0.12 80 / 0.25), transparent 70%),
+    oklch(30% 0.07 30);
+}
+.detalles__tile--destacado .detalles__name,
+.detalles__tile--destacado .detalles__name small,
+.detalles__tile--destacado .detalles__dato {
+  color: oklch(97% 0.01 80);
+}
+.detalles__tile--destacado .detalles__name small { color: oklch(84% 0.1 80); }
+.detalles__tile--destacado .detalles__icono { stroke: oklch(84% 0.1 80); }
+.detalles__tile--destacado:hover { filter: brightness(1.06); }

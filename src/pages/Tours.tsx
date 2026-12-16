@@ -2,6 +2,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from '../components/Flecha'
 
 /* Tours — "El tablón del pueblo"
    Como la entrada de una oficina de guías: una pizarra de tiza con las
@@ -61,7 +62,7 @@ export default function Tours() {
                 <span className="tb-pizarra__k">{v.contactLabel}:</span> {v.phone}
               </span>
               <a href={v.instagram} target="_blank" rel="noreferrer">
-                {v.instagramLabel} ↗
+                {v.instagramLabel} <Flecha dir="ext" />
               </a>
             </div>
             {/* garabatos de tiza */}
@@ -105,7 +106,7 @@ export default function Tours() {
                 <p className="tb-nota__meta">{t.meta}</p>
                 <p className="tb-nota__txt">{t.detalle}</p>
                 <a className="tb-nota__cta" href={juan.instagramUrl} target="_blank" rel="noreferrer">
-                  {l.consulta} ↗
+                  {l.consulta} <Flecha dir="ext" />
                 </a>
               </article>
             </Reveal>
@@ -130,7 +131,7 @@ export default function Tours() {
                 <span className="tb-funcion__txt">{t.detalle}</span>
               </span>
               <a className="tb-funcion__cta" href={juan.instagramUrl} target="_blank" rel="noreferrer">
-                {l.consulta} ↗
+                {l.consulta} <Flecha dir="ext" />
               </a>
             </li>
           ))}
@@ -146,8 +147,8 @@ export default function Tours() {
           ))}
         </ul>
         <p className="tb-servicios__links">
-          <Link to="/mapa">{labels.mapa.title} →</Link>
-          <Link to="/como-llegar">{labels.comoLlegarPagina.title} →</Link>
+          <Link to="/mapa">{labels.mapa.title} <Flecha /></Link>
+          <Link to="/como-llegar">{labels.comoLlegarPagina.title} <Flecha /></Link>
         </p>
       </section>
     </div>
