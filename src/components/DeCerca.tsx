@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Link } from './LocaleLink'
 import { mediaUrl } from '../helpers/mediaUrl'
@@ -27,18 +27,32 @@ export type Detalle = {
   credit: string
 }
 
+export type Sabor = {
+  id: string
+  title: string
+  resumen: string
+  text: string
+  donde?: string
+  thumb?: string
+  src?: string
+  alt?: string
+  credit?: string
+  icono?: string
+}
+
 export type Seccion = {
   id: string
   title: string
   text: string
   lugares: Lugar[]
   detalles: Detalle[]
+  sabores?: Sabor[]
 }
 
 /** One tile of the mosaic and one step of the viewer. */
 type Entry = {
   key: string
-  kind: 'lugar' | 'detalle'
+  kind: 'lugar' | 'detalle' | 'sabor'
   title: string
   sub: string
   text: string
@@ -50,6 +64,30 @@ type Entry = {
   visita?: string
   momento?: string
   mapa?: string
+  resumen?: string
+  donde?: string
+  icono?: string
+}
+
+/** Line icons for food tiles without a photo. */
+const ICONOS: Record<string, ReactNode> = {
+  queso: (
+    <>
+      <path d="M8 40l24-14 24 14-24 14z" />
+      <path d="M8 40v6l24 14 24-14v-6" />
+      <path d="M14 34l18-10 18 10" />
+      <path d="M20 28l12-7 12 7" />
+    </>
+  ),
+  jugo: (
+    <>
+      <path d="M18 18h28l-4 38H22z" />
+      <path d="M20 30h24" />
+      <path d="M36 18l6-12 6 2" />
+      <circle cx="28" cy="40" r="2.5" />
+      <circle cx="35" cy="46" r="2" />
+    </>
+  ),
 }
 
 const PLACES = Object.fromEntries(placesData.items.map((p) => [p.id, p]))
@@ -60,6 +98,23 @@ const FOCUSABLE = 'button, [href], input, select, textarea, [tabindex]:not([tabi
  * tile); without one, the first detail leads. Places come before details.
  */
 function sectionEntries(sec: Seccion, lang: string): Entry[] {
+  if (sec.sabores?.length) {
+    // Food keeps its authored order: the first item is the lead tile.
+    return sec.sabores.map((s) => ({
+      key: `sabor-${s.id}`,
+      kind: 'sabor',
+      title: s.title,
+      sub: sec.title,
+      text: s.text,
+      thumb: s.thumb,
+      media: s.src,
+      alt: s.alt ?? s.title,
+      credit: s.credit,
+      resumen: s.resumen,
+      donde: s.donde,
+      icono: s.icono,
+    }))
+  }
   const lugares: Entry[] = sec.lugares.map((l) => {
     const place = PLACES[l.lugar]
     const title = place ? (lang === 'en' ? place.nombre_en : place.nombre_es) : l.lugar
@@ -198,7 +253,12 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
             <ul className="detalles__grid">
               {entries.map((entry, i) => {
                 const kindLabel = entry.kind === 'lugar' ? l.lugarLabel : l.detalleLabel
-                const tone = entry.thumb ? '' : ` detalles__tile--texto detalles__tile--t${textTiles++ % 3}`
+                const tone = entry.thumb
+                  ? entry.resumen
+                    ? ' detalles__tile--resumen'
+                    : ''
+                  : ` detalles__tile--texto detalles__tile--t${textTiles++ % 3}`
+                const icono = !entry.thumb && entry.icono ? ICONOS[entry.icono] : null
                 return (
                   <li key={entry.key} className={i === 0 ? 'detalles__lead' : undefined}>
                     <button
@@ -210,12 +270,25 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
                       {entry.thumb ? (
                         <img src={mediaUrl(entry.thumb)} alt="" loading="lazy" decoding="async" />
                       ) : null}
+                      {icono ? (
+                        <svg
+                          className="detalles__icono"
+                          viewBox="0 0 64 64"
+                          aria-hidden="true"
+                          focusable="false"
+                        >
+                          {icono}
+                        </svg>
+                      ) : null}
                       <span className="detalles__name">
                         {entry.kind === 'lugar' ? <small>{kindLabel}</small> : null}
                         {entry.title}
+                        {entry.thumb && entry.resumen ? (
+                          <span className="detalles__resumen">{entry.resumen}</span>
+                        ) : null}
                       </span>
-                      {!entry.thumb && entry.dato ? (
-                        <span className="detalles__dato">{entry.dato}</span>
+                      {!entry.thumb && (entry.dato ?? entry.resumen) ? (
+                        <span className="detalles__dato">{entry.dato ?? entry.resumen}</span>
                       ) : null}
                     </button>
                   </li>
@@ -273,6 +346,19 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
                         </div>
                       ) : null}
                     </dl>
+                  ) : null}
+                  {current.donde ? (
+                    <dl className="detalles__datos">
+                      <div>
+                        <dt>{l.dondeLabel}</dt>
+                        <dd>{current.donde}</dd>
+                      </div>
+                    </dl>
+                  ) : null}
+                  {current.kind === 'sabor' ? (
+                    <Link to="/mapa?categoria=restaurantes" className="detalles__mapa">
+                      {l.verRestaurantes} →
+                    </Link>
                   ) : null}
                   {current.mapa ? (
                     <Link to={`/mapa?lugar=${current.mapa}`} className="detalles__mapa">

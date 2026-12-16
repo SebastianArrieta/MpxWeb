@@ -47,7 +47,12 @@ export default function Mapa() {
   const markerElementsRef = useRef<Map<string, HTMLButtonElement>>(new Map())
   const [mapReady, setMapReady] = useState(false)
   const [query, setQuery] = useState('')
-  const [cat, setCat] = useState('todos')
+  // ?categoria=<id> abre el mapa con ese filtro activo (enlaces desde Sabores)
+  const [cat, setCat] = useState(() => {
+    if (typeof window === 'undefined') return 'todos'
+    const param = new URLSearchParams(window.location.search).get('categoria')
+    return categoriesData.items.some((c) => c.id === param) ? (param as string) : 'todos'
+  })
   // ?lugar=<id> abre el mapa con ese lugar seleccionado (enlaces desde Qué ver)
   const [selectedId, setSelectedId] = useState<string | null>(() =>
     typeof window === 'undefined' ? null : new URLSearchParams(window.location.search).get('lugar'),
