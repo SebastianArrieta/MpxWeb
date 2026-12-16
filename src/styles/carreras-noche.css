@@ -1,0 +1,382 @@
+/* ===========================================================================
+   Carreras — "Mompox corre de noche".
+   Noche azul, luz de farol (ámbar) y el rojo de la bandera de Mompox.
+   Los estilos compartidos (rc-section, rc-notes, rc-sources, rc-cta) siguen
+   en carreras.css; aquí solo lo propio de esta página (prefijo mk-).
+   =========================================================================== */
+
+.mk-page {
+  --mk-noche: oklch(22% 0.045 255);
+  --mk-noche-2: oklch(30% 0.06 250);
+  --mk-farol: oklch(82% 0.13 80);
+  --mk-rojo: #da121a;
+  --mk-sepia: oklch(90% 0.035 80);
+  --mk-sepia-tinta: oklch(40% 0.06 60);
+}
+
+.mk-eyebrow {
+  margin: 0 0 0.7rem;
+  color: var(--mk-farol);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+.mk-titulo {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+.mk-titulo--claro { color: #fff; }
+
+/* ---------- 1 · Cabecera nocturna ---------- */
+.mk-hero {
+  position: relative;
+  display: grid;
+  gap: clamp(2rem, 5vw, 3rem);
+  align-items: center;
+  margin: clamp(0.5rem, 2vw, 1.25rem) 0 clamp(3rem, 6vw, 4.5rem);
+  padding: clamp(2rem, 5vw, 3.5rem) clamp(1.25rem, 4vw, 3.5rem);
+  overflow: hidden;
+  border-radius: calc(var(--radius-lg) + 0.4rem);
+  background:
+    radial-gradient(ellipse 60% 70% at 85% 110%, color-mix(in srgb, var(--mk-farol) 28%, transparent), transparent 70%),
+    radial-gradient(ellipse 70% 60% at 10% -10%, var(--mk-noche-2), transparent 70%),
+    var(--mk-noche);
+  color: #fff;
+  isolation: isolate;
+}
+.mk-hero__cielo { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.mk-hero__luz {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: var(--mk-farol);
+  box-shadow: 0 0 8px 2px color-mix(in srgb, var(--mk-farol) 60%, transparent);
+  opacity: 0.55;
+  animation: mk-titilar 4.5s ease-in-out infinite;
+}
+@keyframes mk-titilar { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.8; } }
+
+.mk-hero__copy { min-width: 0; }
+.mk-hero__title {
+  margin: 0 0 0.9rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 600;
+  line-height: 0.98;
+}
+.mk-hero__tagline { margin: 0 0 1.4rem; max-width: 34rem; color: oklch(88% 0.02 250); font-size: 1.05rem; line-height: 1.65; }
+.mk-years { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: 0; }
+.mk-years__label { margin-right: 0.3rem; color: oklch(78% 0.03 250); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.mk-years__year {
+  padding: 0.25rem 0.6rem;
+  border: 1px solid oklch(60% 0.04 250);
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* Dorsales */
+.mk-dorsales { position: relative; height: clamp(270px, 36vw, 340px); }
+.mk-dorsal {
+  position: absolute;
+  width: min(270px, 66%);
+  padding: 1.1rem 1.3rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 1.2rem 2.4rem rgba(0, 0, 0, 0.4);
+  color: var(--foreground);
+  text-align: center;
+}
+.mk-dorsal__alfiler {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff, #9aa3ad 55%, #5d656e);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+.mk-dorsal__alfiler.is-tl { top: 9px; left: 9px; }
+.mk-dorsal__alfiler.is-tr { top: 9px; right: 9px; }
+.mk-dorsal__alfiler.is-bl { bottom: 9px; left: 9px; }
+.mk-dorsal__alfiler.is-br { bottom: 9px; right: 9px; }
+.mk-dorsal__marca { display: flex; justify-content: center; align-items: center; gap: 0.4rem; margin: 0; font-size: 0.74rem; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; }
+.mk-dorsal__cruz { width: 26px; height: auto; border-radius: 2px; }
+.mk-dorsal__num {
+  margin: 0.2rem 0 0.1rem;
+  font-family: var(--font-sans);
+  font-size: clamp(3.2rem, 7.5vw, 4.6rem);
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+.mk-dorsal__pie { margin: 0; font-size: 0.78rem; font-weight: 600; }
+
+.mk-dorsal--15 {
+  right: 0;
+  top: 30%;
+  z-index: 2;
+  border-top: 14px solid var(--mk-rojo);
+  background: #fff;
+  transform: rotate(3deg);
+  animation: mk-colgar 6s ease-in-out infinite;
+  transform-origin: 50% -20px;
+}
+.mk-dorsal__mas { color: var(--mk-rojo); }
+.mk-dorsal__chip {
+  display: block;
+  height: 16px;
+  margin: 0.7rem auto 0;
+  width: 70%;
+  background: repeating-linear-gradient(90deg, var(--foreground) 0 2px, transparent 2px 4px, var(--foreground) 4px 5px, transparent 5px 8px);
+  opacity: 0.75;
+}
+.mk-dorsal--10 {
+  left: 2%;
+  top: 2%;
+  z-index: 1;
+  border: 1px solid oklch(78% 0.04 75);
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.5), transparent 60%),
+    var(--mk-sepia);
+  color: var(--mk-sepia-tinta);
+  transform: rotate(-7deg);
+  filter: saturate(0.85);
+}
+.mk-dorsal__sello {
+  position: absolute;
+  right: 1.2rem;
+  top: 2.2rem;
+  padding: 0.2rem 0.5rem;
+  border: 2px solid color-mix(in srgb, var(--mk-sepia-tinta) 70%, transparent);
+  border-radius: 0.25rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  transform: rotate(12deg);
+  opacity: 0.7;
+}
+@keyframes mk-colgar { 0%, 100% { transform: rotate(3deg); } 50% { transform: rotate(1.2deg); } }
+
+@media (min-width: 860px) {
+  .mk-hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
+}
+
+/* ---------- 2 · Las dos carreras ---------- */
+.mk-dos__grid { display: grid; gap: 1.4rem; align-items: stretch; }
+.mk-dos__grid > div { height: 100%; }
+.mk-ficha {
+  position: relative;
+  height: 100%;
+  padding: clamp(1.3rem, 3vw, 1.8rem);
+  border-radius: var(--radius-lg);
+}
+.mk-ficha__head { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.9rem; }
+.mk-ficha__valor {
+  display: grid;
+  place-items: center;
+  min-width: 4.6rem;
+  height: 4.6rem;
+  border-radius: 0.4rem;
+  font-size: 1.6rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+}
+.mk-ficha__estado { margin: 0 0 0.15rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+.mk-ficha__title { margin: 0; font-family: var(--font-serif); font-size: 1.8rem; font-weight: 600; line-height: 1.05; }
+.mk-ficha__intro { margin: 0 0 1rem; font-size: 0.98rem; line-height: 1.6; }
+
+.mk-datos { display: grid; gap: 0; margin: 0; }
+.mk-datos > div { display: grid; grid-template-columns: minmax(7rem, 0.38fr) 1fr; gap: 0.8rem; padding: 0.6rem 0; border-top: 1px dashed currentColor; border-top-color: color-mix(in srgb, currentColor 22%, transparent); }
+.mk-datos dt { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.75; }
+.mk-datos dd { margin: 0; font-size: 0.95rem; line-height: 1.45; }
+
+.mk-ficha--15 {
+  border-top: 10px solid var(--mk-rojo);
+  background: var(--mk-noche);
+  color: oklch(92% 0.015 250);
+  box-shadow: 0 1rem 2.4rem rgba(20, 28, 45, 0.25);
+}
+.mk-ficha--15 .mk-ficha__valor { background: #fff; color: var(--mk-noche); box-shadow: inset 0 6px 0 var(--mk-rojo); }
+.mk-ficha--15 .mk-ficha__estado { color: var(--mk-farol); }
+.mk-ficha--15 .mk-ficha__title { color: #fff; }
+
+.mk-ficha--10 {
+  border: 1px solid oklch(80% 0.04 75);
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(255, 255, 255, 0.6), transparent 55%),
+    var(--mk-sepia);
+  color: var(--mk-sepia-tinta);
+}
+.mk-ficha--10 .mk-ficha__valor { border: 2px dashed var(--mk-sepia-tinta); color: var(--mk-sepia-tinta); }
+.mk-ficha--10 .mk-ficha__title { color: oklch(32% 0.05 55); }
+
+/* Trazado de 2021: tramo ida y vuelta */
+.mk-tramo { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid color-mix(in srgb, var(--mk-sepia-tinta) 30%, transparent); }
+.mk-tramo__title { margin: 0 0 0.8rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.mk-tramo__lista {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mk-tramo__lista::before {
+  position: absolute;
+  top: 7px;
+  left: 10%;
+  right: 10%;
+  border-top: 3px dotted var(--mk-sepia-tinta);
+  content: '';
+}
+.mk-tramo__lista li { position: relative; display: grid; align-content: start; justify-items: center; gap: 0.35rem; text-align: center; }
+.mk-tramo__punto { width: 16px; height: 16px; border: 3px solid var(--mk-sepia-tinta); border-radius: 50%; background: var(--mk-sepia); }
+.mk-tramo__lista li:first-child .mk-tramo__punto { background: var(--mk-sepia-tinta); }
+.mk-tramo__nombre { font-size: 0.74rem; font-weight: 600; line-height: 1.25; }
+.mk-tramo__giro { font-size: 0.68rem; font-style: italic; opacity: 0.8; }
+.is-giro .mk-tramo__punto { border-style: dashed; }
+
+@media (min-width: 860px) {
+  .mk-dos__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------- 3 · La noche de 2026 ---------- */
+.mk-noche {
+  margin: 0 0 clamp(3rem, 6vw, 4.5rem);
+  padding: clamp(1.8rem, 5vw, 3rem) clamp(1.25rem, 4vw, 3rem);
+  border-radius: calc(var(--radius-lg) + 0.4rem);
+  background:
+    radial-gradient(ellipse 50% 50% at 100% 0%, var(--mk-noche-2), transparent 70%),
+    var(--mk-noche);
+  color: oklch(90% 0.015 250);
+}
+.mk-noche__head { max-width: 42rem; margin-bottom: clamp(1.5rem, 4vw, 2.2rem); }
+.mk-noche__lead { margin: 0; color: oklch(84% 0.02 250); font-size: 1.02rem; line-height: 1.6; }
+.mk-noche__grid { display: grid; gap: clamp(1.8rem, 4vw, 2.6rem); align-items: start; }
+
+.mk-programa__title { margin: 0 0 1rem; color: #fff; font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; }
+.mk-programa__lista { display: grid; gap: 0.55rem; margin: 0 0 1rem; padding: 0; list-style: none; }
+.mk-programa__lista li { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: center; }
+.mk-reloj {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.25rem;
+  min-width: 6.4rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid oklch(45% 0.05 250);
+  border-radius: 0.35rem;
+  background: oklch(17% 0.04 255);
+  color: var(--mk-farol);
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 1.35rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 10px color-mix(in srgb, var(--mk-farol) 55%, transparent);
+}
+.mk-reloj small { font-size: 0.7rem; opacity: 0.8; text-shadow: none; }
+.mk-programa__texto { font-size: 0.98rem; }
+.mk-programa__nota { margin: 0 0 1.2rem; color: oklch(76% 0.025 250); font-size: 0.88rem; }
+.mk-premio {
+  margin: 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 4px solid var(--mk-rojo);
+  border-radius: 0 0.4rem 0.4rem 0;
+  background: oklch(27% 0.05 252);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.mk-premio strong { display: block; color: #fff; font-family: var(--font-serif); font-size: 1.9rem; font-weight: 600; line-height: 1.1; }
+
+/* Esquema de ruta */
+.mk-ruta { margin: 0; }
+.mk-ruta__title { margin: 0 0 0.6rem; color: #fff; font-family: var(--font-serif); font-size: 1.5rem; font-weight: 600; }
+.mk-ruta svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid oklch(40% 0.05 250);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(circle at 1px 1px, oklch(40% 0.04 250) 1px, transparent 1.5px) 0 0 / 18px 18px,
+    oklch(19% 0.04 255);
+}
+.mk-ruta__rio { fill: none; stroke: oklch(32% 0.06 230); stroke-width: 46; stroke-linecap: round; stroke-linejoin: round; opacity: 0.9; }
+.mk-ruta__orilla { fill: none; stroke: oklch(55% 0.06 225); stroke-width: 1.5; }
+.mk-ruta__rio-label { fill: oklch(76% 0.05 225); font-family: var(--font-serif); font-size: 14px; font-style: italic; letter-spacing: 0.08em; }
+.mk-ruta__brillo { fill: none; stroke: var(--mk-farol); stroke-width: 10; opacity: 0.16; filter: blur(3px); }
+.mk-ruta__lazo {
+  fill: none;
+  stroke: var(--mk-farol);
+  stroke-width: 3;
+  stroke-dasharray: 2 9;
+  stroke-linecap: round;
+  animation: mk-correr 3s linear infinite;
+}
+@keyframes mk-correr { to { stroke-dashoffset: -44; } }
+.mk-ruta__pin circle { fill: oklch(19% 0.04 255); stroke: #fff; stroke-width: 2.5; }
+.mk-ruta__pin text { fill: #fff; font-family: var(--font-sans); font-size: 12.5px; font-weight: 700; paint-order: stroke; stroke: oklch(19% 0.04 255); stroke-width: 4px; }
+.mk-ruta__pin.is-salida circle { fill: var(--mk-rojo); stroke: #fff; stroke-width: 3; }
+.mk-ruta__sub { fill: var(--mk-farol) !important; font-size: 10.5px !important; letter-spacing: 0.12em; text-transform: uppercase; }
+.mk-ruta__vueltas { fill: var(--mk-farol); font-family: var(--font-serif); font-size: 18px; font-style: italic; font-weight: 600; }
+.mk-ruta__nota { margin: 0.6rem 0 0; color: oklch(74% 0.025 250); font-size: 0.82rem; line-height: 1.45; }
+
+@media (min-width: 860px) {
+  .mk-noche__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+/* ---------- 4 · Historial: pista ---------- */
+.mk-pista {
+  position: relative;
+  display: grid;
+  gap: 1.1rem;
+  margin: 1.4rem 0 0.8rem;
+  padding: 0;
+  list-style: none;
+}
+.mk-pista__vuelta > div {
+  position: relative;
+  height: 100%;
+  padding: 2.6rem 1.1rem 1.1rem;
+  border-radius: var(--radius-lg);
+  background:
+    repeating-linear-gradient(90deg, transparent 0 calc(100% / 6 - 1px), rgba(255, 255, 255, 0.55) calc(100% / 6 - 1px) calc(100% / 6)) top / 100% 1.9rem no-repeat,
+    var(--card);
+  box-shadow: inset 0 1.9rem 0 var(--pista, oklch(58% 0.13 35)), 0 0 0 1px var(--border);
+}
+.mk-pista__vuelta.is-10 { --pista: oklch(66% 0.08 70); }
+.mk-pista__vuelta.is-15 { --pista: oklch(48% 0.15 30); }
+.mk-pista__year {
+  position: absolute;
+  top: 0.22rem;
+  left: 1.1rem;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 900;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+}
+.mk-pista__cifra { margin: 0 0 0.3rem; color: var(--muted-foreground); font-size: 0.85rem; }
+.mk-pista__cifra strong { display: block; color: var(--foreground); font-family: var(--font-serif); font-size: 2.1rem; font-weight: 600; line-height: 1; }
+.mk-pista__title { margin: 0.5rem 0 0.1rem; font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.15; }
+.mk-pista__fecha { margin: 0 0 0.5rem; color: var(--accent-text); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.mk-pista__texto { margin: 0; color: var(--muted-foreground); font-size: 0.9rem; line-height: 1.5; }
+.mk-pista__nota { margin: 0; color: var(--muted-foreground); font-size: 0.82rem; font-style: italic; }
+
+@media (min-width: 640px) {
+  .mk-pista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 1000px) {
+  .mk-pista { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mk-hero__luz,
+  .mk-dorsal--15,
+  .mk-ruta__lazo { animation: none; }
+}
