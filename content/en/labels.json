@@ -539,12 +539,10 @@
     ],
     "ilustracionesTitulo": "Illustrations of the cruise and Mompox",
     "ilustraciones": [
-      { "id": "barco", "alt": "Illustration of a river ship sailing", "texto": "A journey along the river" },
-      { "id": "cubierta", "alt": "Illustration of the cruise ship's open deck", "texto": "Life on board" },
-      { "id": "mompox", "alt": "Illustration of the cruise ship beside Mompox's historic center", "texto": "Mompox from the water" }
+      { "id": "barco", "alt": "Watercolor illustration of the AmaMagdalena's bow", "texto": "A journey along the river" },
+      { "id": "cubierta", "alt": "Illustration of the cruise ship's sun deck, with pool, loungers and bar", "texto": "Life on board" },
+      { "id": "mompox", "alt": "Watercolor illustration of the AmaMagdalena sailing past Mompox's historic center, with Santa Bárbara church in the background", "texto": "Mompox from the water" }
     ],
-    "vistaAlt": "Illustrated vignette of the cruise ship sailing past Mompox's historic center",
-    "vistaCaption": "Arriving in town is part of the journey.",
     "tierra": "Looking for activities on land? They are in",
     "toursLink": "Tours",
     "confirmaTitle": "Confirm itinerary and conditions",

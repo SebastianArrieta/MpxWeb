@@ -1,156 +1,262 @@
 /* ===========================================================================
-   Cruceros fluviales — página informativa breve.
-   Reutiliza rc-page / rc-hero / rc-section / rc-notice / rc-sources de carreras.css;
-   aquí solo lo propio de /cruceros. Solo tokens de src/styles/tokens.css.
+   Cruceros fluviales — "Cartel de travesía".
+   Cartel de época en acuarela: marco con adornos, el crucero llegando a Mompox,
+   placa de datos, ruta del río con boyas, bocetos del barco y regla de nivel.
+   Reutiliza rc-page / rc-section / rc-sources de carreras.css.
    =========================================================================== */
 
-.cr-facts { max-width: 34rem; }
+.cr-page {
+  --cr-papel: oklch(96.5% 0.022 84);
+  --cr-tinta: oklch(34% 0.045 50);
+  --cr-agua: oklch(62% 0.06 210);
+  --cr-agua-claro: oklch(86% 0.04 205);
+  --cr-oxido: oklch(52% 0.12 45);
+}
 
-/* Foto principal con tratamiento de postal de viaje */
-.cr-photo {
-  isolation: isolate;
-  border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
-  border-radius: calc(var(--radius-lg) + 0.55rem);
-  box-shadow: 0 1.2rem 3rem rgba(38, 29, 18, 0.2);
+/* ---------- 1 · Cartel ---------- */
+.cr-cartel {
+  position: relative;
+  margin: clamp(0.5rem, 2vw, 1.5rem) 0 clamp(3rem, 6vw, 4.5rem);
+  padding: clamp(2rem, 5vw, 3.4rem) clamp(1.1rem, 4vw, 3.5rem) clamp(1.6rem, 4vw, 2.4rem);
+  border: 1px solid color-mix(in srgb, var(--cr-tinta) 35%, transparent);
+  border-radius: 0.2rem;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, color-mix(in srgb, #fff 55%, transparent), transparent 70%),
+    var(--cr-papel);
+  box-shadow:
+    inset 0 0 0 6px var(--cr-papel),
+    inset 0 0 0 7px color-mix(in srgb, var(--cr-tinta) 28%, transparent),
+    0 1.4rem 3rem rgba(60, 42, 20, 0.12);
+  text-align: center;
 }
-.cr-photo::before {
+.cr-cartel__esquina {
   position: absolute;
-  z-index: 1;
-  inset: 0.45rem;
-  border: 1px solid rgba(255, 255, 255, 0.55);
-  border-radius: calc(var(--radius-lg) + 0.15rem);
-  content: '';
-  pointer-events: none;
+  width: clamp(34px, 5vw, 54px);
+  height: auto;
+  fill: none;
+  stroke: color-mix(in srgb, var(--cr-tinta) 55%, transparent);
+  stroke-width: 1.4;
+  stroke-linecap: round;
 }
-.cr-photo::after {
-  position: absolute;
-  z-index: 0;
-  inset: 35% 0 0;
-  background: linear-gradient(transparent, rgba(25, 22, 17, 0.65));
-  content: '';
-  pointer-events: none;
-}
-.cr-photo img { object-position: center 56%; }
-.cr-photo__stamp {
-  position: absolute;
-  z-index: 2;
-  top: 1.2rem;
-  left: 1.2rem;
-  padding: 0.48rem 0.8rem;
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  border-radius: 999px;
-  background: rgba(35, 43, 37, 0.56);
-  color: #fff;
-  font-size: 0.7rem;
+.cr-cartel__esquina circle { fill: color-mix(in srgb, var(--cr-tinta) 55%, transparent); stroke: none; }
+.cr-cartel__esquina.is-tl { top: 12px; left: 12px; }
+.cr-cartel__esquina.is-tr { top: 12px; right: 12px; transform: scaleX(-1); }
+.cr-cartel__esquina.is-bl { bottom: 12px; left: 12px; transform: scaleY(-1); }
+.cr-cartel__esquina.is-br { bottom: 12px; right: 12px; transform: scale(-1, -1); }
+
+.cr-cartel__texto { max-width: 44rem; margin: 0 auto; }
+.cr-cartel__eyebrow {
+  margin: 0 0 0.8rem;
+  color: var(--cr-oxido);
+  font-size: 0.74rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
-  backdrop-filter: blur(8px);
 }
-.cr-photo figcaption { z-index: 2; display: grid; gap: 0.12rem; padding: 1.2rem 1.4rem 1.25rem; background: transparent; }
-.cr-photo figcaption strong { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; }
-
-/* Viñetas recortadas del collage original, repartidas junto al itinerario */
-.cr-route { display: grid; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
-.cr-route__copy { min-width: 0; }
-.cr-vignettes {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.75rem;
-  align-items: start;
-}
-.cr-vignette {
-  min-width: 0;
+.cr-cartel__title {
   margin: 0;
-  overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--primary) 23%, var(--border));
-  border-radius: var(--radius-lg);
-  background: var(--card);
-  box-shadow: 0 0.5rem 1.4rem rgba(38, 29, 18, 0.1);
+  color: var(--cr-tinta);
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 6.4vw, 4.6rem);
+  font-weight: 600;
+  font-variant: small-caps;
+  letter-spacing: 0.02em;
+  line-height: 0.98;
+  text-wrap: balance;
 }
-.cr-vignette--barco { transform: translateY(1.2rem); }
-.cr-vignette--mompox { grid-column: 1 / -1; width: 78%; justify-self: center; }
-.cr-vignette__crop { position: relative; height: 8.5rem; overflow: hidden; background: #e8deca; }
-.cr-vignette__crop img { position: absolute; top: -65%; left: -2%; width: 400%; max-width: none; height: auto; }
-.cr-vignette--cubierta .cr-vignette__crop img { top: -65%; left: -250%; }
-.cr-vignette--mompox .cr-vignette__crop img,
-.cr-vignette__crop--town img { top: -330%; left: -250%; }
-.cr-vignette figcaption,
-.cr-mompox-sketch figcaption { padding: 0.55rem 0.75rem 0.7rem; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.35; }
+.cr-cartel__filete {
+  display: block;
+  width: min(16rem, 60%);
+  height: 10px;
+  margin: 1rem auto 1.1rem;
+  background:
+    radial-gradient(circle, var(--cr-oxido) 2.4px, transparent 3px) center / 12px 10px no-repeat,
+    linear-gradient(var(--cr-tinta), var(--cr-tinta)) left center / calc(50% - 14px) 1px no-repeat,
+    linear-gradient(var(--cr-tinta), var(--cr-tinta)) right center / calc(50% - 14px) 1px no-repeat;
+  opacity: 0.6;
+}
+.cr-cartel__tagline {
+  margin: 0 auto;
+  max-width: 38rem;
+  color: var(--muted-foreground);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
 
-/* Escala en el itinerario */
-.cr-stops {
+.cr-cartel__escena { margin: clamp(0.4rem, 1.5vw, 0.8rem) auto 0; max-width: 800px; }
+.cr-cartel__escena img { display: block; width: 100%; height: auto; }
+
+/* Placa de datos */
+.cr-placa {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 0.8rem;
-  margin: 0 0 1.2rem;
+  max-width: 52rem;
+  margin: clamp(0.4rem, 1.5vw, 0.8rem) auto 0;
   padding: 0;
+}
+.cr-placa__dato { padding: 0.7rem 1rem; }
+.cr-placa__dato + .cr-placa__dato { border-top: 1px dashed color-mix(in srgb, var(--cr-tinta) 30%, transparent); }
+.cr-placa dt {
+  margin: 0 0 0.2rem;
+  color: var(--cr-oxido);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+.cr-placa dd { margin: 0; color: var(--cr-tinta); font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+
+@media (max-width: 480px) {
+  .cr-cartel__eyebrow { letter-spacing: 0.16em; font-size: 0.68rem; padding: 0 1.2rem; }
+}
+
+@media (min-width: 720px) {
+  .cr-placa { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cr-placa__dato + .cr-placa__dato { border-top: 0; border-left: 1px dashed color-mix(in srgb, var(--cr-tinta) 30%, transparent); }
+}
+
+/* ---------- Títulos de sección ---------- */
+.cr-titulo {
+  margin: 0 0 0.6rem;
+  color: var(--cr-tinta);
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  font-weight: 600;
+  font-variant: small-caps;
+  line-height: 1.05;
+}
+
+/* ---------- 2 · Ruta del río ---------- */
+.cr-ruta { display: grid; gap: clamp(2rem, 5vw, 3.5rem); align-items: center; }
+.cr-ruta__copy { min-width: 0; }
+
+.cr-rio {
+  position: relative;
+  display: grid;
+  gap: 1.4rem;
+  margin: 0.4rem 0 1.6rem;
+  padding: 0.4rem 0 0.4rem 2.6rem;
   list-style: none;
 }
-.cr-stop {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  align-items: center;
-  gap: 0.9rem;
-  padding: 0.55rem 1rem 0.55rem 0.55rem;
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  background: var(--card);
+/* el río: línea ondulada vertical */
+.cr-rio::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0.55rem;
+  width: 18px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='40' viewBox='0 0 18 40'%3E%3Cpath d='M9 0c6 5 6 15 0 20s-6 15 0 20' fill='none' stroke='%237fa7b8' stroke-width='5' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E") repeat-y center top / 18px 40px;
+  content: '';
 }
-.cr-stop__day {
-  display: grid;
-  place-items: center;
-  min-width: 5.2rem;
-  padding: 0.35rem 0.7rem;
-  border: 2px solid var(--river);
-  border-radius: var(--radius);
-  background: var(--river);
-  color: var(--card);
-  font-family: var(--font-serif);
-  font-size: 1.35rem;
-  font-weight: 700;
-  line-height: 1.1;
-  white-space: nowrap;
+.cr-boya { position: relative; display: grid; gap: 0.15rem; }
+.cr-boya__marca {
+  position: absolute;
+  top: 0.35rem;
+  left: -2.45rem;
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 3px solid var(--card);
+  border-radius: 50%;
+  background: conic-gradient(var(--cr-oxido) 0 25%, var(--card) 0 50%, var(--cr-oxido) 0 75%, var(--card) 0);
+  box-shadow: 0 0 0 1.5px var(--cr-tinta), 0 3px 6px rgba(40, 30, 20, 0.2);
+  animation: cr-boya 4.5s ease-in-out infinite;
 }
-.cr-stop__text { color: var(--foreground); font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
+.cr-boya:nth-child(2) .cr-boya__marca { animation-delay: -2s; }
+.cr-boya__dia { color: var(--cr-oxido); font-family: var(--font-serif); font-size: 1.7rem; font-weight: 700; line-height: 1; }
+.cr-boya__texto { color: var(--foreground); font-size: 1rem; line-height: 1.5; }
+@keyframes cr-boya { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(3px) rotate(6deg); } }
 
-@media (min-width: 760px) {
-  .cr-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-
-/* Enlace discreto hacia Tours */
 .cr-land { margin: 0; color: var(--muted-foreground); font-size: 0.95rem; line-height: 1.5; }
 .cr-land__link { color: var(--primary-text); font-weight: 600; text-underline-offset: 3px; }
 .cr-land__link:hover { color: var(--accent-text); }
 
-/* Confirmar itinerario */
-.cr-notice { max-width: 46rem; margin: 0 0 1.4rem; }
-.cr-notice p + p { margin-top: 0.7rem; }
-.cr-notice__tag {
-  display: inline-block;
-  margin-right: 0.3rem;
-  color: var(--accent-text);
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
+/* Bocetos del barco */
+.cr-bitacora { position: relative; display: grid; gap: 1.2rem; }
+.cr-boceto { margin: 0; }
+.cr-boceto img { display: block; width: 100%; height: auto; }
+.cr-boceto figcaption {
+  margin-top: -0.2rem;
+  color: var(--cr-tinta);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-style: italic;
+}
+.cr-boceto--barco { width: 78%; }
+.cr-boceto--cubierta { width: 86%; margin-top: -2.5rem; justify-self: end; text-align: right; }
+
+@media (min-width: 860px) {
+  .cr-ruta { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+}
+
+/* ---------- 3 · Regla de nivel + postal ---------- */
+.cr-confirm__grid { display: grid; gap: 1.6rem; align-items: center; }
+
+.cr-nivel {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: clamp(1rem, 3vw, 1.6rem);
+  align-items: center;
+  padding: clamp(1.1rem, 3vw, 1.6rem);
+  border: 1px solid color-mix(in srgb, var(--cr-agua) 35%, var(--border));
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, var(--card), color-mix(in srgb, var(--cr-agua-claro) 35%, var(--card)));
+}
+.cr-nivel__regla { width: clamp(48px, 8vw, 64px); height: auto; overflow: hidden; }
+.cr-nivel__tabla { fill: oklch(97% 0.01 90); stroke: var(--cr-tinta); stroke-width: 1.2; }
+.cr-nivel__raya { stroke: var(--cr-oxido); stroke-width: 2; }
+.cr-nivel__num { fill: var(--cr-tinta); font-family: var(--font-sans); font-size: 11px; font-weight: 700; }
+.cr-nivel__agua path { fill: var(--cr-agua); opacity: 0.72; }
+.cr-nivel__agua { animation: cr-nivel 5s ease-in-out infinite; }
+@keyframes cr-nivel { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-12px, 8px); } }
+
+.cr-nivel__title { margin: 0 0 0.4rem; color: var(--cr-tinta); font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+.cr-nivel__texto p { margin: 0; color: var(--foreground); font-size: 0.98rem; line-height: 1.55; }
+.cr-nivel__texto p + p { margin-top: 0.7rem; }
+.cr-nivel__reporte { color: var(--muted-foreground) !important; font-size: 0.92rem !important; }
+.cr-nivel__tag {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--cr-oxido);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
-.cr-confirm__grid { display: grid; gap: 1rem; align-items: stretch; }
-.cr-notice { max-width: none; }
-.cr-mompox-sketch {
-  align-self: center;
-  width: 100%;
-  max-width: 24rem;
-  margin: 0 auto;
-  overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--river) 30%, var(--border));
-  border-radius: var(--radius-lg);
-  background: var(--card);
-}
-.cr-vignette__crop--town { height: 10rem; }
 
-@media (min-width: 760px) {
-  .cr-route { grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 0.8fr); }
-  .cr-vignette__crop { height: 10rem; }
-  .cr-confirm__grid { grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.68fr); }
-  .cr-mompox-sketch { max-width: none; }
+/* Postal con la foto real */
+.cr-postal {
+  position: relative;
+  margin: 0;
+  padding: 0.6rem 0.6rem 0;
+  border-radius: 0.2rem;
+  background: var(--card);
+  box-shadow: 0 0 0 1px var(--border), 0 1rem 2.2rem rgba(60, 42, 20, 0.16);
+  transform: rotate(1.2deg);
+}
+.cr-postal img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 56%; }
+.cr-postal__sello {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  padding: 0.4rem 0.7rem;
+  border: 2px dashed rgba(255, 255, 255, 0.85);
+  border-radius: 0.2rem;
+  background: rgba(30, 40, 36, 0.5);
+  color: #fff;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transform: rotate(4deg);
+}
+.cr-postal figcaption { display: grid; gap: 0.1rem; padding: 0.7rem 0.4rem 0.9rem; }
+.cr-postal figcaption strong { color: var(--cr-tinta); font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; font-style: italic; }
+.cr-postal figcaption span { color: var(--muted-foreground); font-size: 0.85rem; }
+
+@media (min-width: 860px) {
+  .cr-confirm__grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cr-boya__marca,
+  .cr-nivel__agua { animation: none; }
 }
