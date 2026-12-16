@@ -6,13 +6,13 @@ import Home from './pages/Home'
 import Eventos from './pages/Eventos'
 import QueVer from './pages/QueVer'
 import Tours from './pages/Tours'
-import Autor from './pages/Autor'
 import Contacto from './pages/Contacto'
 import Historia from './pages/Historia'
 import Galeria from './pages/Galeria'
 import ComoLlegar from './pages/ComoLlegar'
 import Itinerarios from './pages/Itinerarios'
 import EventoDetalle from './pages/EventoDetalle'
+import Carreras from './pages/Carreras'
 import NotFound from './pages/NotFound'
 import GuiaPractica from './pages/GuiaPractica'
 
@@ -29,6 +29,7 @@ const pages = (
     <Route path="eventos" element={<Eventos />} />
     <Route path="semana-santa" element={<EventoDetalle tipo="semanaSanta" />} />
     <Route path="festival-jazz" element={<EventoDetalle tipo="festivalJazz" />} />
+    <Route path="carreras" element={<Carreras />} />
     <Route path="que-ver" element={<QueVer />} />
     <Route
       path="mapa"
@@ -43,8 +44,6 @@ const pages = (
     <Route path="como-llegar" element={<ComoLlegar />} />
     <Route path="itinerarios" element={<Itinerarios />} />
     <Route path="guia-practica" element={<GuiaPractica />} />
-    <Route path="autor" element={<Autor />} />
-    <Route path="sobre-nosotros" element={<Autor />} />
     <Route path="contacto" element={<Contacto />} />
     <Route path="*" element={<NotFound />} />
   </>

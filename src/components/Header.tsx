@@ -84,6 +84,7 @@ export default function Header() {
   const discover = [
     { to: '/semana-santa', label: labels.nav.semanaSanta },
     { to: '/festival-jazz', label: labels.nav.festivalJazz },
+    { to: '/carreras', label: labels.nav.carreras },
     { to: '/que-ver', label: labels.nav.queVer },
     { to: '/galeria', label: labels.nav.galeria },
     { to: '/historia', label: labels.nav.historia },
@@ -139,13 +140,9 @@ export default function Header() {
               ))}
             </div>
           </details>
-          <details className="site-nav-group" onToggle={handleGroupToggle}>
-            <summary>{labels.nav.nosotros}</summary>
-            <div className="site-nav-group__menu">
-              <NavLink to="/sobre-nosotros" onClick={closeNav}>{labels.nav.sobreNosotros}</NavLink>
-              <NavLink to="/contacto" onClick={closeNav}>{labels.nav.contacto}</NavLink>
-            </div>
-          </details>
+          <NavLink to="/eventos" onClick={closeNav} className="site-nav__link">
+            {labels.nav.eventos}
+          </NavLink>
           <NavLink to="/mapa" onClick={closeNav} className="site-nav__map-link">
             {labels.nav.mapa}
           </NavLink>

@@ -23,6 +23,7 @@ import './styles/como-llegar.css'
 import './styles/itinerarios.css'
 import './styles/album.css'
 import './styles/tours.css'
+import './styles/carreras.css'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
