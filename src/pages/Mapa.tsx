@@ -21,6 +21,7 @@ const categoryColors: Record<string, string> = {
   parqueaderos: '#6b5a45',
   artesanias: '#0081c0',
   servicios: '#525d66',
+  murales: '#77513f',
 }
 
 const mapStyle: maplibregl.StyleSpecification = {
