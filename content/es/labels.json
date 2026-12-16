@@ -401,29 +401,10 @@
   "eventos": {
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
-    "tagline": "Las carreras, la feria nocturna Mompox Midnight y las fiestas que marcan el año en Mompox, con fuentes en cada página.",
-    "tags": {
-      "carreras": "Deporte",
-      "midnight": "Feria nocturna"
-    },
-    "carreras": {
-      "title": "Carreras 15K y 10K",
-      "tagline": "La Mompox 10K (2021 y 2022) y la Mompox 15K (2024 y 2026), con cifras reportadas y fuentes al final de la página.",
-      "image": "media/images/mompox-albarrada.jpg",
-      "imageNote": "Imagen de contexto: la Albarrada. No es una foto de la carrera.",
-      "chips": ["15K", "7,5K", "10K"],
-      "yearsLabel": "Años documentados",
-      "years": ["2021", "2022", "2024", "2026"]
-    },
-    "midnight": {
-      "title": "Mompox Midnight",
-      "tagline": "La feria nocturna de la Calle del Medio: música, cine al parque, danza y negocios locales de 5:00 p.m. a medianoche.",
-      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
-      "nota": "Edición 2025 · Sábado 12 de julio"
-    },
+    "tagline": "Las fiestas, carreras y ferias que marcan el año en Mompox, empezando por su Santísimo Cristo.",
     "fiestas": {
-      "title": "Fiestas del año",
-      "text": "Las fechas que más mueven a Mompox, empezando por su Cristo. Toca cualquier cuadro para ver qué pasa ese día.",
+      "title": "El año en Mompox",
+      "text": "Fiestas, carreras y ferias, empezando por su Cristo. Toca cualquier cuadro para ver qué pasa ese día.",
       "cuandoLabel": "Cuándo",
       "dondeLabel": "Dónde",
       "fuente": "Información de las fiestas tomada del blog Mompox Colombia, de Luis Alfredo Domínguez Hazbún, con su autorización.",
@@ -436,11 +417,13 @@
           "fecha": "14 de septiembre",
           "donde": "Basílica de San Agustín",
           "icono": "cruz",
-          "destacado": true,
           "resumen": "Novena, misas cada hora y un castillo de fuegos para cerrar el día.",
           "text": "Del 5 al 13 de septiembre hay novena cada noche en San Agustín, y al terminar estallan los voladores. El 14 la iglesia se llena de flores y hay misa cada hora para los fieles de Mompox y de toda la depresión momposina. La procesión, que no salía desde 1964, volvió en el año 2000. Por la noche, después de la última misa, se quema un castillo en honor al Santísimo.",
           "dato": "Según la leyenda de los tres Cristos, este es el que se quedó en Mompox.",
-          "enlace": {"to": "/semana-santa", "label": "Leer la leyenda de los tres Cristos"}
+          "enlace": {"to": "/semana-santa", "label": "Leer la leyenda de los tres Cristos"},
+          "thumb": "media/images/eventos/santisimo-cristo-thumb.webp",
+          "src": "media/images/eventos/santisimo-cristo.webp",
+          "alt": "El Santísimo Cristo de Mompox en su altar de la Basílica de San Agustín, entre flores y velas"
         },
         {
           "id": "semana-santa",
@@ -465,6 +448,16 @@
           "dato": "El tabernáculo original se lo llevaron a Jamaica durante la independencia; el de hoy es una réplica del siglo XIX, pero la custodia sí es la original."
         },
         {
+          "id": "midnight",
+          "title": "Mompox Midnight",
+          "fecha": "Sin fecha fija (2025: 12 de julio)",
+          "donde": "Calle del Medio",
+          "icono": "bombillo",
+          "resumen": "Feria nocturna de 5:00 p.m. a medianoche.",
+          "text": "Una noche de música, cine al parque, danza y negocios locales a lo largo de la Calle del Medio. La idea salió de Mompox y hoy recorre otros municipios de Bolívar. Tiene su propia página.",
+          "enlace": {"to": "/mompox-midnight", "label": "Ver Mompox Midnight"}
+        },
+        {
           "id": "patrias",
           "title": "Fiestas Patrias",
           "fecha": "Del 3 al 8 de agosto",
@@ -473,6 +466,16 @@
           "resumen": "Alboradas, desfile patrio y juegos tradicionales.",
           "text": "Arrancan con un desfile de carrozas. Cada día, a las 5 a.m., una banda recorre la ciudad en camión tocando porros. El 6 de agosto, después del Te Deum, sale el desfile patrio. Desde las 10 a.m. hay juegos con banda papayera: la cucaña, las ollas mágicas, el gallo enterrado y la puerca pelá. También hay cuatro tardes de corralejas.",
           "dato": "El 6 de agosto se celebra porque ese día de 1810 Mompox declaró su independencia absoluta."
+        },
+        {
+          "id": "carreras",
+          "title": "Carreras 15K y 10K",
+          "fecha": "Agosto",
+          "donde": "Calles del centro histórico",
+          "icono": "dorsal",
+          "resumen": "La 15K se corre de noche por el centro histórico.",
+          "text": "La Mompox 15K, con su versión de 7,5K, se corre de noche entre iglesias y plazas del centro histórico; antes estuvo la Mompox 10K, en 2021 y 2022. Tienen su propia página con el historial, el recorrido y las fuentes.",
+          "enlace": {"to": "/carreras", "label": "Ver las carreras"}
         },
         {
           "id": "jazz",
@@ -506,15 +509,6 @@
           "alt": "Iglesia de la Inmaculada Concepción de Mompox",
           "resumen": "La Virgen sale de madrugada entre andenes llenos de velas.",
           "text": "Después de varios días de novena, en la madrugada del 8 la imagen de la Virgen recorre las calles mientras los andenes se llenan de velas encendidas. Ese día hay misa especial."
-        },
-        {
-          "id": "pito",
-          "title": "Misas de pito y bolas de candela",
-          "fecha": "Del 16 al 24 de diciembre",
-          "donde": "San Francisco y Santa Bárbara",
-          "icono": "fuego",
-          "resumen": "Novena al amanecer con pitos y, después, bolas de fuego en las plazas.",
-          "text": "La novena al Niño Dios es a las 5 a.m. en San Francisco, en el barrio Abajo, y en Santa Bárbara, en el barrio Arriba. Durante la misa los niños hacen sonar pitos y caracoles. Al salir, en las plazas, los jóvenes patean bolas de trapo encendidas: las bolas de candela."
         }
       ]
     }
@@ -1223,9 +1217,12 @@
       },
       {
         "dia": "Miércoles Santo",
-        "texto": "No hay procesión: al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música para la serenata a los difuntos. En la noche, concurso de nazarenos corneteros, y en San Francisco se exhiben los pasos del Jueves Santo.",
-        "recorrido": "",
-        "pasos": []
+        "texto": "En la mañana sale la procesión de Jesús Cautivo. Al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música para el alumbrado y la serenata a los difuntos. En la noche, concurso de nazarenos corneteros, y en San Francisco se exhiben los pasos del Jueves Santo.",
+        "recorrido": "Jesús Cautivo, en la mañana; alumbrado en el Cementerio, al atardecer.",
+        "pasos": [
+          {"id": "jesus-cautivo", "nombre": "Jesús Cautivo", "descripcion": "Jesús prisionero, con las manos atadas y túnica blanca. Su procesión sale en la mañana del Miércoles Santo; en la foto, frente a la capilla del Cementerio."},
+          {"id": "alumbrado-cementerio", "nombre": "Alumbrado del Cementerio", "descripcion": "Al caer la tarde, las familias llenan el Cementerio de velas, flores y música para acompañar a sus difuntos. Es una de las noches más particulares de la Semana Santa momposina."}
+        ]
       },
       {
         "dia": "Jueves Santo",
