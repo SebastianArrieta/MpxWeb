@@ -401,22 +401,167 @@
   "eventos": {
     "title": "Eventos",
     "eyebrow": "Calendario vivo",
-    "tagline": "Las carreras 15K y 10K y la feria nocturna Mompox Midnight: lo que se ha vivido en la ciudad, con fuentes reunidas en cada página.",
-    "tags": {"carreras": "Deporte", "midnight": "Feria nocturna"},
+    "tagline": "Las fechas que llenan el pueblo durante el año. Toca un evento para verlo en el calendario.",
+    "tags": {
+      "carreras": "Deporte",
+      "midnight": "Feria nocturna"
+    },
     "carreras": {
       "title": "Carreras 15K y 10K",
       "tagline": "La Mompox 10K (2021 y 2022) y la Mompox 15K (2024 y 2026), con cifras reportadas y fuentes al final de la página.",
       "image": "media/images/mompox-albarrada.jpg",
       "imageNote": "Imagen de contexto: la Albarrada. No es una foto de la carrera.",
-      "chips": ["15K", "7,5K", "10K"],
+      "chips": [
+        "15K",
+        "7,5K",
+        "10K"
+      ],
       "yearsLabel": "Años documentados",
-      "years": ["2021", "2022", "2024", "2026"]
+      "years": [
+        "2021",
+        "2022",
+        "2024",
+        "2026"
+      ]
     },
     "midnight": {
       "title": "Mompox Midnight",
       "tagline": "La feria nocturna de la Calle del Medio: música, cine al parque, danza y negocios locales de 5:00 p.m. a medianoche.",
-      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
+      "chips": [
+        "5:00 p.m. – 12:00",
+        "Calle del Medio"
+      ],
       "nota": "Edición 2025 · Sábado 12 de julio"
+    },
+    "calendario": {
+      "meses": [
+        "Enero",
+        "Febrero",
+        "Marzo",
+        "Abril",
+        "Mayo",
+        "Junio",
+        "Julio",
+        "Agosto",
+        "Septiembre",
+        "Octubre",
+        "Noviembre",
+        "Diciembre"
+      ],
+      "mesesCortos": [
+        "Ene",
+        "Feb",
+        "Mar",
+        "Abr",
+        "May",
+        "Jun",
+        "Jul",
+        "Ago",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dic"
+      ],
+      "dias": [
+        "Lun",
+        "Mar",
+        "Mié",
+        "Jue",
+        "Vie",
+        "Sáb",
+        "Dom"
+      ],
+      "hoy": "Hoy",
+      "anterior": "Mes anterior",
+      "siguiente": "Mes siguiente",
+      "proximos": "Próximos eventos",
+      "faltan": "Faltan {n} días para {evento}",
+      "manana": "Mañana empieza {evento}",
+      "enCurso": "Hoy: {evento}",
+      "porAnunciar": "{mes} · fechas {anio} por anunciar",
+      "agregar": "+ Agregar a mi calendario",
+      "verMas": "Ver más",
+      "verEnCalendario": "Ver en el calendario",
+      "sinEventos": "Este mes no hay eventos registrados.",
+      "lugar": "Santa Cruz de Mompox, Bolívar, Colombia",
+      "leyenda": {
+        "ss": "Semana Santa",
+        "jazz": "Festival de Jazz",
+        "otros": "Otros eventos"
+      },
+      "masTitle": "Conoce cada evento",
+      "eventos": [
+        {
+          "id": "semana-santa",
+          "title": "Semana Santa",
+          "frase": "la Semana Santa",
+          "tono": "ss",
+          "pascua": [
+            -10,
+            0
+          ],
+          "to": "/semana-santa",
+          "texto": "Once días de procesiones, del Jueves de Dolores al Domingo de Resurrección."
+        },
+        {
+          "id": "serenata",
+          "title": "Serenata a los difuntos",
+          "frase": "la Serenata a los difuntos",
+          "tono": "ss",
+          "pascua": [
+            -4
+          ],
+          "to": "/semana-santa",
+          "texto": "Miércoles Santo, al atardecer, en el cementerio."
+        },
+        {
+          "id": "mompox-midnight",
+          "title": "Mompox Midnight",
+          "tono": "otros",
+          "ediciones": [
+            "2025-07-12"
+          ],
+          "to": "/mompox-midnight",
+          "texto": "Feria nocturna en la Calle del Medio, de 5:00 p.m. a medianoche."
+        },
+        {
+          "id": "independencia",
+          "title": "Independencia",
+          "frase": "el desfile de la Independencia",
+          "tono": "otros",
+          "anual": "08-06",
+          "to": "/historia",
+          "texto": "Desfile que termina frente al monumento a Bolívar."
+        },
+        {
+          "id": "mompox-15k",
+          "title": "Mompox 15K",
+          "frase": "la Mompox 15K",
+          "tono": "otros",
+          "ediciones": [
+            "2024-08-18",
+            "2026-08-16"
+          ],
+          "mesHabitual": 8,
+          "to": "/carreras",
+          "texto": "Carrera de 15K y 7,5K por el centro histórico."
+        },
+        {
+          "id": "festival-jazz",
+          "title": "Festival de Jazz",
+          "frase": "el Festival de Jazz",
+          "tono": "jazz",
+          "ediciones": [
+            [
+              "2026-09-03",
+              "2026-09-05"
+            ]
+          ],
+          "mesHabitual": 9,
+          "to": "/festival-jazz",
+          "texto": "Tres noches de conciertos en el Parque del Jazz."
+        }
+      ]
     }
   },
   "midnight": {

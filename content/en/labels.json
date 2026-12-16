@@ -401,22 +401,167 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The 15K and 10K races and the Mompox Midnight night fair: what the town has lived, with sources gathered on each page.",
-    "tags": {"carreras": "Sport", "midnight": "Night fair"},
+    "tagline": "The dates that fill the town throughout the year. Tap an event to see it on the calendar.",
+    "tags": {
+      "carreras": "Sport",
+      "midnight": "Night fair"
+    },
     "carreras": {
       "title": "15K and 10K races",
       "tagline": "The Mompox 10K (2021 and 2022) and the Mompox 15K (2024 and 2026), with reported figures and sources at the bottom of the page.",
       "image": "media/images/mompox-albarrada.jpg",
       "imageNote": "Context image: the Albarrada riverfront. Not a photo of the race.",
-      "chips": ["15K", "7.5K", "10K"],
+      "chips": [
+        "15K",
+        "7.5K",
+        "10K"
+      ],
       "yearsLabel": "Documented years",
-      "years": ["2021", "2022", "2024", "2026"]
+      "years": [
+        "2021",
+        "2022",
+        "2024",
+        "2026"
+      ]
     },
     "midnight": {
       "title": "Mompox Midnight",
       "tagline": "The Calle del Medio night fair: music, outdoor cinema, dance and local businesses from 5:00 p.m. to midnight.",
-      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
+      "chips": [
+        "5:00 p.m. – 12:00",
+        "Calle del Medio"
+      ],
       "nota": "2025 edition · Saturday 12 July"
+    },
+    "calendario": {
+      "meses": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ],
+      "mesesCortos": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+        "Oct",
+        "Nov",
+        "Dec"
+      ],
+      "dias": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "hoy": "Today",
+      "anterior": "Previous month",
+      "siguiente": "Next month",
+      "proximos": "Upcoming events",
+      "faltan": "{n} days until {evento}",
+      "manana": "{evento} starts tomorrow",
+      "enCurso": "Today: {evento}",
+      "porAnunciar": "{mes} · {anio} dates to be announced",
+      "agregar": "+ Add to my calendar",
+      "verMas": "Learn more",
+      "verEnCalendario": "See on the calendar",
+      "sinEventos": "No events listed this month.",
+      "lugar": "Santa Cruz de Mompox, Bolívar, Colombia",
+      "leyenda": {
+        "ss": "Holy Week",
+        "jazz": "Jazz Festival",
+        "otros": "Other events"
+      },
+      "masTitle": "More about each event",
+      "eventos": [
+        {
+          "id": "semana-santa",
+          "title": "Holy Week",
+          "frase": "Holy Week",
+          "tono": "ss",
+          "pascua": [
+            -10,
+            0
+          ],
+          "to": "/semana-santa",
+          "texto": "Eleven days of processions, from Thursday of Sorrows to Easter Sunday."
+        },
+        {
+          "id": "serenata",
+          "title": "Serenade to the dead",
+          "frase": "the Serenade to the dead",
+          "tono": "ss",
+          "pascua": [
+            -4
+          ],
+          "to": "/semana-santa",
+          "texto": "Holy Wednesday, at sunset, in the cemetery."
+        },
+        {
+          "id": "mompox-midnight",
+          "title": "Mompox Midnight",
+          "tono": "otros",
+          "ediciones": [
+            "2025-07-12"
+          ],
+          "to": "/mompox-midnight",
+          "texto": "Night fair on Calle del Medio, from 5:00 p.m. to midnight."
+        },
+        {
+          "id": "independencia",
+          "title": "Independence Day",
+          "frase": "Independence Day",
+          "tono": "otros",
+          "anual": "08-06",
+          "to": "/historia",
+          "texto": "A parade that ends at the Bolívar monument."
+        },
+        {
+          "id": "mompox-15k",
+          "title": "Mompox 15K",
+          "frase": "the Mompox 15K",
+          "tono": "otros",
+          "ediciones": [
+            "2024-08-18",
+            "2026-08-16"
+          ],
+          "mesHabitual": 8,
+          "to": "/carreras",
+          "texto": "15K and 7.5K race through the historic center."
+        },
+        {
+          "id": "festival-jazz",
+          "title": "Jazz Festival",
+          "frase": "the Jazz Festival",
+          "tono": "jazz",
+          "ediciones": [
+            [
+              "2026-09-03",
+              "2026-09-05"
+            ]
+          ],
+          "mesHabitual": 9,
+          "to": "/festival-jazz",
+          "texto": "Three nights of concerts at the Parque del Jazz."
+        }
+      ]
     }
   },
   "midnight": {

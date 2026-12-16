@@ -2,6 +2,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import CalendarioEventos from '../components/CalendarioEventos'
 
 export default function Eventos() {
   const { labels } = useApp()
@@ -16,6 +17,8 @@ export default function Eventos() {
         <h1>{l.title}</h1>
         <p>{l.tagline}</p>
       </header>
+      <CalendarioEventos />
+      <h2 className="cal-mas">{l.calendario.masTitle}</h2>
       <div className="home__start-grid event-overview-grid">
         <Reveal className="event-overview-grid__wide">
           <Link to="/carreras" className="start-card start-card--races">
