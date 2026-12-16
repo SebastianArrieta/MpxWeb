@@ -1,7 +1,7 @@
 /* ===========================================================================
    Carreras 15K y 10K — página de archivo + tarjetas en /eventos.
    Dorsales (chips 15K / 7,5K / 10K), cifras reportadas, dos tarjetas,
-   línea de tiempo y fuentes. Solo tokens de src/styles/tokens.css.
+   línea de tiempo y fuentes (desplegable al final). Solo tokens de src/styles/tokens.css.
    =========================================================================== */
 
 /* ---------- Tarjetas de /eventos (extienden .start-card) ---------- */
@@ -214,9 +214,6 @@
 .rc-stat__value { font-family: var(--font-serif); font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 600; line-height: 1; color: #fff; }
 .rc-stat__text { max-width: 22rem; font-size: 0.98rem; line-height: 1.45; color: var(--palette-sand); }
 .rc-stats__note { margin: 1.3rem 0 0; font-size: 0.82rem; font-style: italic; color: var(--palette-sand); opacity: 0.9; }
-.rc-stats .rc-sources-inline__label { color: var(--palette-sand); }
-.rc-stats .rc-sources-inline a { color: #fff; }
-.rc-stats .rc-sources-inline a:hover { color: var(--primary); }
 
 @media (min-width: 760px) {
   .rc-stats__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
@@ -233,26 +230,6 @@
 }
 .rc-section__title--sm { font-size: 1.6rem; }
 .rc-section__lead { margin: 0 0 1.4rem; max-width: 46rem; color: var(--muted-foreground); font-size: 1.02rem; line-height: 1.6; }
-
-/* Fuentes en línea */
-.rc-sources-inline {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.2rem 0.9rem;
-  align-items: baseline;
-  margin: 0.35rem 0 0;
-  font-size: 0.84rem;
-  line-height: 1.4;
-}
-.rc-sources-inline__label {
-  color: var(--muted-foreground);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-.rc-sources-inline a { color: var(--primary-text); font-weight: 700; text-underline-offset: 3px; }
-.rc-sources-inline a:hover { color: var(--accent-text); }
 
 /* Tarjetas de carrera */
 .rc-cards { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
@@ -300,7 +277,6 @@
   text-transform: uppercase;
 }
 .rc-facts dd { margin: 0; color: var(--foreground); font-size: 0.98rem; line-height: 1.5; }
-.rc-card .rc-sources-inline { margin-top: auto; padding-top: 0.2rem; }
 
 @media (min-width: 880px) {
   .rc-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -362,8 +338,50 @@
 }
 .rc-notice__title { margin: 0 0 0.4rem; font-size: 1.4rem; font-weight: 500; }
 .rc-notice p { margin: 0; line-height: 1.6; }
+/* Desplegable de fuentes (details/summary nativo, cerrado por defecto) */
+.rc-sources__details { margin: 0; }
+.rc-sources__toggle {
+  list-style: none;
+  max-width: 100%;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.1rem;
+  text-align: center;
+  white-space: normal;
+  user-select: none;
+}
+.rc-sources__toggle::-webkit-details-marker { display: none; }
+.rc-sources__toggle::marker { content: ''; }
+.rc-sources__toggle::after {
+  content: '⌄';
+  display: inline-block;
+  font-size: 0.9em;
+  line-height: 1;
+  transition: transform 0.2s var(--ease);
+}
+.rc-sources__details[open] > .rc-sources__toggle { background: var(--color-linen); }
+.rc-sources__details[open] > .rc-sources__toggle::after { transform: rotate(180deg); }
+.rc-sources__toggle:focus-visible { outline: 3px solid rgba(189, 89, 61, 0.38); outline-offset: 3px; }
+.rc-sources__panel {
+  display: grid;
+  gap: 1.3rem;
+  margin-top: 1rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+.rc-sources__group-title {
+  margin: 0 0 0.6rem;
+  color: var(--muted-foreground);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
 .rc-sources__list { display: grid; gap: 0.55rem; margin: 0; padding: 0; list-style: none; }
 .rc-sources__list li { padding-bottom: 0.55rem; border-bottom: 1px solid var(--border); }
+.rc-sources__list li:last-child { padding-bottom: 0; border-bottom: 0; }
 .rc-sources__list a { color: var(--primary-text); font-weight: 600; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .rc-sources__list a:hover { color: var(--accent-text); }
 
@@ -375,5 +393,5 @@
 .rc-cta .btn { text-decoration: none; }
 
 @media (prefers-reduced-motion: reduce) {
-  .rc-card, .start-card--races { transition: none; }
+  .rc-card, .start-card--races, .rc-sources__toggle::after { transition: none; }
 }
