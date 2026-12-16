@@ -1,5 +1,6 @@
 import { useApp } from '../context/AppContext'
 import Reveal from './Reveal'
+import Flecha from './Flecha'
 
 /* Semana Santa — tradiciones (contenido ampliado).
    Secciones editoriales en el mismo lenguaje del "programa impreso" (.ss-*):
@@ -172,7 +173,7 @@ export default function SemanaSantaTradiciones({ parte }: { parte: Parte }) {
             {f.items.map((s) => (
               <li key={s.url}>
                 <a href={s.url} target="_blank" rel="noreferrer">
-                  {s.label} <span aria-hidden="true">↗</span>
+                  {s.label} <Flecha dir="ext" />
                 </a>
               </li>
             ))}

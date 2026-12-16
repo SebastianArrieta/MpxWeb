@@ -2,6 +2,7 @@ import { useMemo, useState, type CSSProperties } from 'react'
 import { useApp } from '../context/AppContext'
 import { CUENTAS, TRACKS, formatTime, useMarchas, type Track } from '../context/MarchasContext'
 import Vela from './Vela'
+import Flecha from './Flecha'
 
 const ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV']
 
@@ -101,7 +102,7 @@ export default function MarchasPlayer() {
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z" /></svg>
               </button>
               <a className="marchas__sc" href={featured.url} target="_blank" rel="noreferrer">
-                {l.abrirSoundcloud} ↗
+                {l.abrirSoundcloud} <Flecha dir="ext" />
               </a>
             </div>
             {status === 'blocked' ? <p className="marchas__notice">{l.bloqueado}</p> : null}
@@ -154,7 +155,7 @@ export default function MarchasPlayer() {
                       <span className="marchas__num">{ROMANOS[i] ?? i + 1}</span>
                       <span className="marchas__flame" aria-hidden="true" />
                       <span className="marchas__name">
-                        {t.titulo} <em>· {l.soloSoundcloud} ↗</em>
+                        {t.titulo} <em>· {l.soloSoundcloud} <Flecha dir="ext" /></em>
                       </span>
                       <span className="marchas__year">{t.anio ?? ''}</span>
                       <span className="marchas__dur">{formatTime(t.duracion * 1000)}</span>

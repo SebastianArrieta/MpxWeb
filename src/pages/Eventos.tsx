@@ -3,6 +3,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import DeCerca, { type Fiesta, type Seccion } from '../components/DeCerca'
+import Flecha from '../components/Flecha'
 
 export default function Eventos() {
   const { labels } = useApp()
@@ -50,7 +51,7 @@ export default function Eventos() {
                   <span key={year} className="race-years__year">{year}</span>
                 ))}
               </span>
-              <span className="start-card__more">{labels.comunes.explorar} ↗</span>
+              <span className="start-card__more">{labels.comunes.explorar} <Flecha dir="ext" /></span>
             </span>
           </Link>
         </Reveal>
@@ -76,7 +77,7 @@ export default function Eventos() {
                   <span key={chip} className="race-chip">{chip}</span>
                 ))}
               </span>
-              <span className="start-card__more">{labels.comunes.explorar} ↗</span>
+              <span className="start-card__more">{labels.comunes.explorar} <Flecha dir="ext" /></span>
             </span>
           </Link>
         </Reveal>
@@ -87,7 +88,7 @@ export default function Eventos() {
         <p className="eventos-fiestas__fuente">
           {fiestas.fuente}{' '}
           <a href={fiestas.fuenteLink} target="_blank" rel="noreferrer">
-            {fiestas.fuenteLinkLabel} ↗
+            {fiestas.fuenteLinkLabel} <Flecha dir="ext" />
           </a>
         </p>
       </div>

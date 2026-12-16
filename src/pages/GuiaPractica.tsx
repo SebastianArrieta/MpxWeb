@@ -4,6 +4,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import SelloViaje from '../components/SelloViaje'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from '../components/Flecha'
 
 /* Guía práctica — "Libreta de viaje"
    Ambientada en la preparación del viaje: la cabecera es una postal con
@@ -230,7 +231,7 @@ export default function GuiaPractica() {
           <p className="guia-mes-panel__nota">{m.nota}</p>
           {evento?.to && (
             <Link to={evento.to} className="guia-mes-panel__evento">
-              {l.eventoLabel} {evento.evento} <span aria-hidden="true">→</span>
+              {l.eventoLabel} {evento.evento} <Flecha />
             </Link>
           )}
         </div>
@@ -300,7 +301,7 @@ export default function GuiaPractica() {
             ))}
           </div>
           <Link to="/mapa" className="btn btn--primary guia-faq__cta">
-            {l.cta} <span aria-hidden="true">→</span>
+            {l.cta} <Flecha />
           </Link>
         </div>
       </section>

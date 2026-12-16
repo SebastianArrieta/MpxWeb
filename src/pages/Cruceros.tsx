@@ -2,6 +2,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from '../components/Flecha'
 
 /* Cruceros fluviales — "Cartel de travesía".
    Un cartel de época en acuarela: el crucero llegando a Mompox como encabezado,
@@ -155,7 +156,7 @@ export default function Cruceros() {
               {fuentes.map((s) => (
                 <li key={s.id}>
                   <a href={s.url} target="_blank" rel="noreferrer">
-                    {s.label} <span aria-hidden="true">↗</span>
+                    {s.label} <Flecha dir="ext" />
                   </a>
                 </li>
               ))}

@@ -1,6 +1,7 @@
 import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
+import Flecha from '../components/Flecha'
 
 /* Mompox Midnight — "Verbena de medianoche".
    Feria nocturna en la Calle del Medio (Corporación Todos por Mompox, 2025) y
@@ -78,7 +79,7 @@ export default function Midnight() {
           </svg>
           <figcaption>
             <span className="mn-reloj__hora">{l.relojDesde}</span>
-            <span className="mn-reloj__flecha" aria-hidden="true">→</span>
+            <span className="mn-reloj__flecha" aria-hidden="true"><Flecha plano /></span>
             <span className="mn-reloj__hora is-fin">{l.relojHasta}</span>
           </figcaption>
         </figure>
@@ -162,7 +163,7 @@ export default function Midnight() {
                 {fuentes.map((s) => (
                   <li key={s.id}>
                     <a href={s.url} target="_blank" rel="noreferrer">
-                      {s.label} <span aria-hidden="true">↗</span>
+                      {s.label} <Flecha dir="ext" />
                     </a>
                   </li>
                 ))}

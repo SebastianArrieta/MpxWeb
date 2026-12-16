@@ -4,6 +4,7 @@ import { Link } from './LocaleLink'
 import { mediaUrl } from '../helpers/mediaUrl'
 import { useApp } from '../context/AppContext'
 import placesData from '../../content/places/places.json'
+import Flecha from './Flecha'
 
 export type Lugar = {
   lugar: string
@@ -452,26 +453,26 @@ export default function DeCerca({ secciones }: { secciones: Seccion[] }) {
                   ) : null}
                   {current.enlace ? (
                     <Link to={current.enlace.to} className="detalles__mapa">
-                      {current.enlace.label} →
+                      {current.enlace.label} <Flecha />
                     </Link>
                   ) : null}
                   {current.kind === 'sabor' ? (
                     <Link to="/mapa?categoria=restaurantes" className="detalles__mapa">
-                      {l.verRestaurantes} →
+                      {l.verRestaurantes} <Flecha />
                     </Link>
                   ) : null}
                   {current.mapa ? (
                     <Link to={`/mapa?lugar=${current.mapa}`} className="detalles__mapa">
-                      {l.verMapa} →
+                      {l.verMapa} <Flecha />
                     </Link>
                   ) : null}
                   {current.credit ? <p className="detalles__credit">{current.credit}</p> : null}
                   <div className="detalles__nav">
                     <button type="button" aria-label={l.visor.anterior} onClick={() => step(-1)}>
-                      ←
+                      <Flecha dir="izq" plano />
                     </button>
                     <button type="button" aria-label={l.visor.siguiente} onClick={() => step(1)}>
-                      →
+                      <Flecha plano />
                     </button>
                   </div>
                 </div>

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useReducedMotion } from 'motion/react'
 import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
+import Flecha from './Flecha'
 
 type Line = { kicker: string; text: string; big: boolean }
 type Scene = {
@@ -377,7 +378,7 @@ function LiveRelato({ scenes, wires }: ViewProps) {
           </div>
 
           <Link ref={ctaRef} to="/que-ver" className="relato__cta">
-            {relato.cta} →
+            {relato.cta} <Flecha />
           </Link>
 
           <div className="relato__bar" aria-hidden="true">
@@ -419,7 +420,7 @@ function StaticRelato({ scenes, wires }: ViewProps) {
         </figure>
       ))}
       <Link to="/que-ver" className="relato__cta">
-        {relato.cta} →
+        {relato.cta} <Flecha />
       </Link>
     </section>
   )
