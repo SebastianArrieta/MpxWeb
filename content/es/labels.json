@@ -424,23 +424,43 @@
     "eyebrow": "Eventos · Deporte",
     "title": "Carreras en Mompox",
     "tagline": "Del Mompox 10K de 2021 y 2022 al Mompox 15K de 2024 y 2026: un archivo de las carreras documentadas en la ciudad, con sus cifras y fuentes.",
-    "heroAlt": "La Albarrada de Mompox junto al río Magdalena",
-    "heroCaption": "Imagen de contexto: la Albarrada de Mompox. No es una fotografía de las carreras.",
-    "distanciasTitle": "Distancias",
-    "distancias": [
-      { "valor": "15K", "texto": "Mompox 15K · 2024 y 2026" },
-      { "valor": "7,5K", "texto": "Distancia complementaria de la 15K" },
-      { "valor": "10K", "texto": "Mompox 10K · 2021 y 2022 (histórica)" }
-    ],
     "yearsLabel": "Años documentados",
     "years": ["2021", "2022", "2024", "2026"],
-    "statsTitle": "En cifras reportadas",
-    "stats": [
-      { "valor": "+1.000", "texto": "participantes en la primera Mompox 10K (2021)" },
-      { "valor": "+800", "texto": "atletas en la segunda Mompox 10K (2022)" },
-      { "valor": "2.000", "texto": "corredores en la Mompox 15K de 2024, en 15K y 7,5K" }
-    ],
     "statsNota": "Cifras tal como las publican las fuentes; no son un conteo propio.",
+    "dorsal15": "Salida nocturna · Parque del Jazz",
+    "dorsal10": "Al amanecer · Plaza de Santa Bárbara",
+    "dorsalArchivo": "Archivo",
+    "nocheEyebrow": "Edición 2026",
+    "nocheTitle": "Una carrera de noche",
+    "nocheLead": "La 15K sale cuando ya ha caído el sol: el circuito pasa por iglesias, plazas y la orilla del río con el pueblo iluminado.",
+    "programaTitle": "Así fue la noche del 16 de agosto",
+    "programa": [
+      {"hora": "6:00", "texto": "Llamado de atletas en el punto de salida"},
+      {"hora": "6:30", "texto": "Encuentro y calentamiento guiado"},
+      {"hora": "7:00", "texto": "Salida de la 15K"},
+      {"hora": "7:05", "texto": "Salida de la 7,5K"},
+      {"hora": "9:30", "texto": "Cierre oficial de meta"}
+    ],
+    "programaPm": "p.m.",
+    "limites": "Tiempo límite: 2 h 30 min en la 15K y 1 h en la 7,5K.",
+    "premioValor": "$35.300.000",
+    "premioTexto": "en premios, con montos iguales para hombres y mujeres",
+    "rutaTitle": "Por dónde pasa",
+    "rutaNota": "Esquema con los lugares que menciona el organizador; no es el trazado oficial. La 15K da dos vueltas al circuito.",
+    "rutaVueltas": "×2 en la 15K",
+    "rutaSalida": "Salida y meta",
+    "rioLabel": "Río Magdalena",
+    "rutaPuntos": [
+      {"lugar": "parque-plaza-jazz", "nombre": "Parque del Jazz"},
+      {"lugar": "san-agustin", "nombre": "San Agustín"},
+      {"lugar": "santo-domingo", "nombre": "Santo Domingo"},
+      {"lugar": "san-juan-de-dios", "nombre": "San Juan de Dios"},
+      {"lugar": "san-francisco", "nombre": "San Francisco"},
+      {"lugar": "cementerio", "nombre": "Cementerio"}
+    ],
+    "ruta10Title": "Trazado de 2021",
+    "ruta10": ["Plaza de Santa Bárbara", "Escuela Normal", "Sagrado Corazón", "Aeropuerto", "Albarrada"],
+    "ruta10Giro": "giro",
     "carrerasTitle": "Dos carreras, dos épocas",
     "carrerasLead": "No son la misma carrera: la 10K es histórica y la 15K es el formato más reciente. La 7,5K acompaña a la 15K; no es la 10K.",
     "cards": [
@@ -451,10 +471,11 @@
         "title": "Mompox 15K",
         "intro": "Carrera con distancias de 15K y 7,5K. Su primera edición fue en agosto de 2024 y la última documentada aquí se celebró en agosto de 2026.",
         "datos": [
-          { "k": "Primera edición", "v": "18 de agosto de 2024" },
-          { "k": "Distancias", "v": "15K y 7,5K" },
-          { "k": "Participación 2024", "v": "2.000 corredores, según el informe oficial de ICULTUR" },
-          { "k": "Edición 2026", "v": "16 de agosto de 2026, con salida nocturna por el centro histórico y la Albarrada" }
+          {"k": "Organiza", "v": "Gobernación de Bolívar, a través de Iderbol"},
+          {"k": "Primera edición", "v": "18 de agosto de 2024"},
+          {"k": "Distancias", "v": "15K y 7,5K"},
+          {"k": "Participación 2024", "v": "2.000 corredores, según el informe oficial de ICULTUR"},
+          {"k": "Edición 2026", "v": "16 de agosto de 2026, de noche y con salida en el Parque del Jazz"}
         ]
       },
       {
@@ -464,53 +485,40 @@
         "title": "Mompox 10K",
         "intro": "Carrera de 10 kilómetros documentada en 2021 y 2022. No hay ediciones posteriores registradas en las fuentes de esta página.",
         "datos": [
-          { "k": "Primera edición", "v": "21 de agosto de 2021, con más de 1.000 participantes" },
-          { "k": "Segunda edición", "v": "Octubre de 2022, con más de 800 atletas" },
-          { "k": "Trazado de 2021", "v": "10 km desde la Plaza de Santa Bárbara, por carretera hasta el aeropuerto y retorno por la Albarrada. Es el recorrido publicado en 2021 (histórico), no un trazado vigente." }
+          {"k": "Organizó", "v": "Liga de Atletismo de Bolívar y Gobernación de Bolívar, a través de Iderbol"},
+          {"k": "Primera edición", "v": "21 de agosto de 2021, con más de 1.000 participantes y salida a las 6:00 a.m."},
+          {"k": "Categorías 2021", "v": "Élite y Abierta, en rama masculina y femenina"},
+          {"k": "Segunda edición", "v": "Octubre de 2022, con más de 800 atletas, salida a las 5:00 a.m. e inscripción gratuita"}
         ]
       }
     ],
-    "lineaTitle": "Línea de tiempo",
+    "lineaTitle": "Historial de ediciones",
     "linea": [
-      {
-        "year": "2021",
-        "fecha": "21 de agosto",
-        "title": "Primera Mompox 10K",
-        "texto": "Más de 1.000 participantes en una ruta de 10 km que salió de la Plaza de Santa Bárbara y regresó por la Albarrada."
-      },
-      {
-        "year": "2022",
-        "fecha": "Octubre",
-        "title": "Segunda Mompox 10K",
-        "texto": "Más de 800 atletas de todo el país participaron en la segunda edición."
-      },
-      {
-        "year": "2024",
-        "fecha": "18 de agosto",
-        "title": "Primera Mompox 15K",
-        "texto": "Estreno del formato de 15K y 7,5K. El informe oficial de ICULTUR registra 2.000 corredores."
-      },
-      {
-        "year": "2026",
-        "fecha": "16 de agosto",
-        "title": "Mompox 15K 2026",
-        "texto": "Edición con distancias de 15K y 7,5K y salida nocturna por el centro histórico y la Albarrada."
-      }
+      {"year": "2021", "fecha": "21 de agosto", "title": "Primera Mompox 10K", "texto": "Más de 1.000 participantes en una ruta de 10 km que salió de la Plaza de Santa Bárbara y regresó por la Albarrada.", "cifra": "+1.000", "cifraTexto": "participantes"},
+      {"year": "2022", "fecha": "Octubre", "title": "Segunda Mompox 10K", "texto": "Más de 800 atletas de todo el país participaron en la segunda edición.", "cifra": "+800", "cifraTexto": "atletas"},
+      {"year": "2024", "fecha": "18 de agosto", "title": "Primera Mompox 15K", "texto": "Estreno del formato de 15K y 7,5K. El informe oficial de ICULTUR registra 2.000 corredores.", "cifra": "2.000", "cifraTexto": "corredores"},
+      {"year": "2026", "fecha": "16 de agosto", "title": "Mompox 15K 2026", "texto": "Segunda edición de la 15K, con salida nocturna desde el Parque del Jazz. El Universal reporta más de 2.500 atletas.", "cifra": "+2.500", "cifraTexto": "atletas"}
     ],
     "avisoTitle": "Una página de archivo",
     "aviso": "Aquí se reúne lo que dicen las fuentes enlazadas. Esta página no gestiona inscripciones ni confirma nuevas ediciones: para eso, consulta directamente al organizador.",
     "fuentesTitle": "Fuentes consultadas",
     "fuentesLead": "Cada dato de esta página se apoya en alguno de estos enlaces. Se abren en una pestaña nueva.",
     "fuentesBoton": "Ver fuentes consultadas",
-    "fuentesGrupos": { "10k": "Mompox 10K · 2021 y 2022", "15k": "Mompox 15K · 2024 y 2026" },
+    "fuentesGrupos": {
+      "10k": "Mompox 10K · 2021 y 2022",
+      "15k": "Mompox 15K · 2024 y 2026"
+    },
     "fuentes": [
-      { "id": "zetta", "grupo": "10k", "label": "Revista Zetta — Mompox 10K, 2021", "url": "https://revistazetta.com/?p=41735" },
-      { "id": "caracol2021", "grupo": "10k", "label": "Caracol Radio — Mompox 10K, agosto de 2021", "url": "https://caracol.com.co/emisora/2021/08/22/cartagena/1629587715_226249.html" },
-      { "id": "caracol2022", "grupo": "10k", "label": "Caracol — Más de 800 atletas en la Mompox 10K, 2022", "url": "https://caracol.com.co/2022/10/16/mas-de-800-atletas-de-todo-el-pais-participaron-de-la-carrera-mompox-10k/" },
-      { "id": "eluniversal2022", "grupo": "10k", "label": "El Universal — Carrera 10K Mompox, 2022", "url": "https://www.eluniversal.com.co/deportes/2022/10/15/carrera-10k-mompox-un-reto-cumplido-que-genera-felicidad/" },
-      { "id": "icultur", "grupo": "15k", "label": "ICULTUR — Informe de medición de impacto, Mompox 15K 2024 (PDF)", "url": "https://www.icultur.gov.co/Documentos/Transp_InformesGestion/%20Informe%20de%20Medicion%20de%20Impacto%20Carrera%20Deportiva%20Mompox%2015K%202024__2024-08-30_141329.pdf" },
-      { "id": "org2026", "grupo": "15k", "label": "Mompox 15K — sitio del organizador", "url": "https://mompox15k.com/index.html" },
-      { "id": "reglamento2026", "grupo": "15k", "label": "Mompox 15K — reglamento", "url": "https://mompox15k.com/reglamento.html" }
+      {"id": "zetta", "grupo": "10k", "label": "Revista Zetta — Mompox 10K, 2021", "url": "https://revistazetta.com/?p=41735"},
+      {"id": "caracol2021", "grupo": "10k", "label": "Caracol Radio — Mompox 10K, agosto de 2021", "url": "https://caracol.com.co/emisora/2021/08/22/cartagena/1629587715_226249.html"},
+      {"id": "caracol2022", "grupo": "10k", "label": "Caracol — Más de 800 atletas en la Mompox 10K, 2022", "url": "https://caracol.com.co/2022/10/16/mas-de-800-atletas-de-todo-el-pais-participaron-de-la-carrera-mompox-10k/"},
+      {"id": "eluniversal2022", "grupo": "10k", "label": "El Universal — Carrera 10K Mompox, 2022", "url": "https://www.eluniversal.com.co/deportes/2022/10/15/carrera-10k-mompox-un-reto-cumplido-que-genera-felicidad/"},
+      {"id": "icultur", "grupo": "15k", "label": "ICULTUR — Informe de medición de impacto, Mompox 15K 2024 (PDF)", "url": "https://www.icultur.gov.co/Documentos/Transp_InformesGestion/%20Informe%20de%20Medicion%20de%20Impacto%20Carrera%20Deportiva%20Mompox%2015K%202024__2024-08-30_141329.pdf"},
+      {"id": "org2026", "grupo": "15k", "label": "Mompox 15K — sitio del organizador", "url": "https://mompox15k.com/index.html"},
+      {"id": "reglamento2026", "grupo": "15k", "label": "Mompox 15K — reglamento", "url": "https://mompox15k.com/reglamento.html"},
+      {"id": "eluniversal2021", "grupo": "10k", "label": "El Universal — Gobernación de Bolívar impulsa el deporte en Mompox (Mompox 10K, 2021)", "url": "https://www.eluniversal.com.co/deportes/gobernacion-de-bolivar-impulsa-el-deporte-en-mompox-XC5224044"},
+      {"id": "eluniversal2022previa", "grupo": "10k", "label": "El Universal — Carrera 10K Mompox, todo listo para correr (2022)", "url": "https://www.eluniversal.com.co/deportes/carrera-10k-mompox-todo-listo-para-correr-y-reactivar-la-economia-GN7348899"},
+      {"id": "eluniversal2026", "grupo": "15k", "label": "El Universal — Carrera Mompox 15K corre y dice: “Todos somos Colombia” (agosto de 2026)", "url": "https://www.eluniversal.com.co/deportes/2026/08/17/carrera-mompox-15k-corre-y-dice-todos-somos-colombia/"}
     ],
     "cta": {
       "eventos": "Ver todos los eventos",
