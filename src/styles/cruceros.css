@@ -1,0 +1,64 @@
+/* ===========================================================================
+   Cruceros fluviales — página informativa breve.
+   Reutiliza rc-page / rc-hero / rc-section / rc-notice / rc-sources de carreras.css;
+   aquí solo lo propio de /cruceros. Solo tokens de src/styles/tokens.css.
+   =========================================================================== */
+
+.cr-facts { max-width: 34rem; }
+
+/* Escala en el itinerario */
+.cr-stops {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+  margin: 0 0 1.2rem;
+  padding: 0;
+  list-style: none;
+}
+.cr-stop {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.55rem 1rem 0.55rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+.cr-stop__day {
+  display: grid;
+  place-items: center;
+  min-width: 5.2rem;
+  padding: 0.35rem 0.7rem;
+  border: 2px solid var(--river);
+  border-radius: var(--radius);
+  background: var(--river);
+  color: var(--card);
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.cr-stop__text { color: var(--foreground); font-size: 0.98rem; font-weight: 600; line-height: 1.4; }
+
+@media (min-width: 760px) {
+  .cr-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Enlace discreto hacia Tours */
+.cr-land { margin: 0; color: var(--muted-foreground); font-size: 0.95rem; line-height: 1.5; }
+.cr-land__link { color: var(--primary-text); font-weight: 600; text-underline-offset: 3px; }
+.cr-land__link:hover { color: var(--accent-text); }
+
+/* Confirmar itinerario */
+.cr-notice { max-width: 46rem; margin: 0 0 1.4rem; }
+.cr-notice p + p { margin-top: 0.7rem; }
+.cr-notice__tag {
+  display: inline-block;
+  margin-right: 0.3rem;
+  color: var(--accent-text);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}

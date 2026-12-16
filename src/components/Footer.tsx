@@ -24,6 +24,7 @@ export default function Footer() {
     { to: '/como-llegar', label: labels.nav.comoLlegar },
     { to: '/guia-practica', label: labels.nav.guiaPractica },
     { to: '/tours', label: labels.nav.tours },
+    { to: '/cruceros', label: labels.nav.cruceros },
     { to: '/contacto', label: labels.nav.contacto },
   ]
 

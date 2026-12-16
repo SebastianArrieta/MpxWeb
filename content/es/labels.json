@@ -146,7 +146,8 @@
     "principal": "Principal",
     "abrirMenu": "Abrir menú",
     "cerrarMenu": "Cerrar menú",
-    "guiaPractica": "Guía práctica"
+    "guiaPractica": "Guía práctica",
+    "cruceros": "Cruceros fluviales"
   },
   "inicio": {
     "eyebrow": "Distrito Especial Turístico, Cultural e Histórico",
@@ -515,6 +516,41 @@
       "eventos": "Ver todos los eventos",
       "comoLlegar": "Cómo llegar a Mompox"
     }
+  },
+  "cruceros": {
+    "eyebrow": "Planea tu viaje · Río Magdalena",
+    "title": "Cruceros fluviales a Mompox",
+    "tagline": "Nuevos cruceros de turismo navegan el río Magdalena y Mompox aparece como escala en sus itinerarios. Esta página reúne solo lo esencial para ubicarte; el detalle lo da el operador.",
+    "heroAlt": "El río Magdalena a la altura de Mompox",
+    "heroCaption": "Imagen de contexto: el río Magdalena. No es una fotografía de los cruceros.",
+    "datosTitle": "El crucero en breve",
+    "datos": [
+      { "k": "Operador", "v": "AmaWaterways" },
+      { "k": "Barcos", "v": "AmaMagdalena y AmaMelodia" },
+      { "k": "Río", "v": "Magdalena, con escala en Mompox" }
+    ],
+    "escalaTitle": "Mompox como escala",
+    "escalaLead": "En el itinerario oficial del operador, Mompox es una parada dentro de un recorrido más largo por el río.",
+    "escala": [
+      { "etiqueta": "Día 4", "texto": "Mompox figura como escala del itinerario." },
+      { "etiqueta": "Día 5", "texto": "Jornada de navegación panorámica en Mompox." }
+    ],
+    "tierra": "¿Buscas actividades en tierra? Están en",
+    "toursLink": "Tours",
+    "confirmaTitle": "Confirma itinerario y condiciones",
+    "confirma": "Esta página no publica calendario de llegadas, precios ni disponibilidad. Consulta el itinerario vigente con el operador; su enlace está entre las fuentes al final.",
+    "avisoTitle": "Sujeto al nivel del río",
+    "aviso": "El itinerario efectivo depende del nivel del río y de la operación del crucero, y puede cambiar.",
+    "reporteEtiqueta": "Reporte de octubre de 2026",
+    "reporte": "Una nota que cita a Cormagdalena informó restricciones por bajo calado en el Brazo de Mompox y que algunas visitas se trasladaban por tierra desde Magangué. Es un reporte fechado, no el estado actual confirmado.",
+    "fuentesTitle": "Fuentes consultadas",
+    "fuentesLead": "Estos son los enlaces en los que se apoya la página. Se abren en una pestaña nueva; el operador publica en inglés.",
+    "fuentesBoton": "Ver fuentes consultadas",
+    "fuentes": [
+      { "id": "amawaterways", "label": "AmaWaterways — Itinerario por el río Magdalena (Wonders of Colombia)", "url": "https://www.amawaterways.com/river-cruises/south-america/magdalena/wonders-colombia" },
+      { "id": "mincit", "label": "MinCIT / Fontur — Inversiones históricas en destinos del primer crucero por el río Magdalena (2025)", "url": "https://www.mincit.gov.co/prensa/noticias/turismo/turismo-fluvial-con-primer-crucero-rio-magdalena" },
+      { "id": "eluniversal2026", "label": "El Universal — El Niño disminuye el nivel del río Magdalena e impacta la carga y los cruceros (octubre de 2026)", "url": "https://www.eluniversal.com.co/economica/2026/10/12/el-nino-disminuye-el-nivel-del-rio-magdalena-e-impacta-la-carga-y-cruceros/?outputType=amp" }
+    ]
   },
   "historia": {
     "eyebrow": "Memoria del río",

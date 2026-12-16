@@ -30,6 +30,7 @@ Cada página existe en español en la raíz y en inglés bajo `/en` (p. ej. `/ma
 - `/que-ver` – Que ver
 - `/mapa` – Mapa interactivo OpenStreetMap
 - `/tours` – Tours
+- `/cruceros` – Cruceros fluviales por el Magdalena con escala en Mompox (informativa, con fuentes)
 - `/eventos` – Resumen de eventos (Semana Santa, Festival Jazz y carreras)
 - `/itinerarios` – Itinerarios
 - `/como-llegar` – Cómo llegar
