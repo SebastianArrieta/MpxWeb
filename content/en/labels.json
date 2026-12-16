@@ -401,29 +401,10 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The races, the Mompox Midnight night fair and the festivities that mark the year in Mompox, with sources on each page.",
-    "tags": {
-      "carreras": "Sport",
-      "midnight": "Night fair"
-    },
-    "carreras": {
-      "title": "15K and 10K races",
-      "tagline": "The Mompox 10K (2021 and 2022) and the Mompox 15K (2024 and 2026), with reported figures and sources at the bottom of the page.",
-      "image": "media/images/mompox-albarrada.jpg",
-      "imageNote": "Context image: the Albarrada riverfront. Not a photo of the race.",
-      "chips": ["15K", "7.5K", "10K"],
-      "yearsLabel": "Documented years",
-      "years": ["2021", "2022", "2024", "2026"]
-    },
-    "midnight": {
-      "title": "Mompox Midnight",
-      "tagline": "The Calle del Medio night fair: music, outdoor cinema, dance and local businesses from 5:00 p.m. to midnight.",
-      "chips": ["5:00 p.m. – 12:00", "Calle del Medio"],
-      "nota": "2025 edition · Saturday 12 July"
-    },
+    "tagline": "The festivities, races and fairs that mark the year in Mompox, starting with its Holy Christ.",
     "fiestas": {
-      "title": "Festivities of the year",
-      "text": "The dates that move Mompox the most, starting with its Christ. Tap any tile to see what happens that day.",
+      "title": "The year in Mompox",
+      "text": "Festivities, races and fairs, starting with its Christ. Tap any tile to see what happens that day.",
       "cuandoLabel": "When",
       "dondeLabel": "Where",
       "fuente": "Festivity information taken from the Mompox Colombia blog by Luis Alfredo Domínguez Hazbún, used with his permission.",
@@ -436,11 +417,13 @@
           "fecha": "14 September",
           "donde": "Basilica of San Agustín",
           "icono": "cruz",
-          "destacado": true,
           "resumen": "Novena, Masses every hour and fireworks to close the day.",
           "text": "From 5 to 13 September there is a novena every night at San Agustín, ending with rockets. On the 14th the church fills with flowers and there is Mass every hour for the faithful from Mompox and the whole Mompox depression. The procession, which had not gone out since 1964, returned in 2000. At night, after the last Mass, a firework castle is lit in honour of the Holy Christ.",
           "dato": "According to the legend of the three Christs, this is the one that stayed in Mompox.",
-          "enlace": {"to": "/semana-santa", "label": "Read the legend of the three Christs"}
+          "enlace": {"to": "/semana-santa", "label": "Read the legend of the three Christs"},
+          "thumb": "media/images/eventos/santisimo-cristo-thumb.webp",
+          "src": "media/images/eventos/santisimo-cristo.webp",
+          "alt": "The Holy Christ of Mompox on its altar at the Basilica of San Agustín, among flowers and candles"
         },
         {
           "id": "semana-santa",
@@ -465,6 +448,16 @@
           "dato": "The original tabernacle was taken to Jamaica during independence; today's is a 19th-century replica, but the monstrance is the original."
         },
         {
+          "id": "midnight",
+          "title": "Mompox Midnight",
+          "fecha": "No fixed date (2025: 12 July)",
+          "donde": "Calle del Medio",
+          "icono": "bombillo",
+          "resumen": "Night fair from 5:00 p.m. to midnight.",
+          "text": "A night of music, outdoor cinema, dance and local businesses along Calle del Medio. The idea started in Mompox and now travels to other towns in Bolívar. It has its own page.",
+          "enlace": {"to": "/mompox-midnight", "label": "See Mompox Midnight"}
+        },
+        {
           "id": "patrias",
           "title": "Patriotic festivities",
           "fecha": "3 to 8 August",
@@ -473,6 +466,16 @@
           "resumen": "Dawn bands, the patriotic parade and traditional games.",
           "text": "They open with a parade of floats. Every day at 5 a.m. a band tours the town on a truck playing porros. On 6 August, after the Te Deum, comes the patriotic parade. From 10 a.m. there are games with a brass band: the greasy pole, the magic pots, the buried rooster and the greased pig. There are also four afternoons of corralejas.",
           "dato": "6 August is celebrated because on that day in 1810 Mompox declared absolute independence."
+        },
+        {
+          "id": "carreras",
+          "title": "15K and 10K races",
+          "fecha": "August",
+          "donde": "Streets of the historic centre",
+          "icono": "dorsal",
+          "resumen": "The 15K is run at night through the historic centre.",
+          "text": "The Mompox 15K, with a 7.5K version, is run at night past churches and squares of the historic centre; before it came the Mompox 10K, in 2021 and 2022. They have their own page with the history, route and sources.",
+          "enlace": {"to": "/carreras", "label": "See the races"}
         },
         {
           "id": "jazz",
@@ -506,15 +509,6 @@
           "alt": "Church of the Immaculate Conception in Mompox",
           "resumen": "The Virgin goes out before dawn past pavements full of candles.",
           "text": "After several days of novena, in the early hours of the 8th the image of the Virgin tours the streets while the pavements fill with lit candles. There is a special Mass that day."
-        },
-        {
-          "id": "pito",
-          "title": "Whistle Masses and fireballs",
-          "fecha": "16 to 24 December",
-          "donde": "San Francisco and Santa Bárbara",
-          "icono": "fuego",
-          "resumen": "A dawn novena with whistles, then balls of fire in the squares.",
-          "text": "The novena to the Child Jesus is at 5 a.m. at San Francisco, in the lower neighbourhood, and at Santa Bárbara, in the upper one. During Mass children blow whistles and conch shells. Afterwards, in the squares, young people kick flaming rag balls: the bolas de candela."
         }
       ]
     }
@@ -1223,9 +1217,12 @@
       },
       {
         "dia": "Holy Wednesday",
-        "texto": "No procession: at sunset, locals go to the cemetery in their best clothes, with flowers, candles and music, for the serenade to the dead. At night, the contest of bugler Nazarenes, while the Maundy Thursday floats are put on display in San Francisco.",
-        "recorrido": "",
-        "pasos": []
+        "texto": "In the morning the procession of Jesús Cautivo goes out. At dusk, the people of Mompox go to the cemetery in their best clothes, with flowers, candles and music for the lighting of the graves and the serenade to the dead. At night there is a nazareno bugler contest, and the Holy Thursday pasos are displayed at San Francisco.",
+        "recorrido": "Jesús Cautivo in the morning; cemetery lighting at dusk.",
+        "pasos": [
+          {"id": "jesus-cautivo", "nombre": "Jesús Cautivo", "descripcion": "Jesus as a prisoner, with bound hands and a white tunic. His procession goes out on the morning of Holy Wednesday; in the photo, in front of the cemetery chapel."},
+          {"id": "alumbrado-cementerio", "nombre": "Cemetery lighting", "descripcion": "At dusk, families fill the cemetery with candles, flowers and music to keep their dead company. It is one of the most unusual nights of Mompox's Holy Week."}
+        ]
       },
       {
         "dia": "Maundy Thursday",

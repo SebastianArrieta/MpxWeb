@@ -141,6 +141,24 @@ const ICONOS: Record<string, ReactNode> = {
       <path d="M18 56h28" />
     </>
   ),
+  dorsal: (
+    <>
+      <path d="M12 14h40v34H12z" />
+      <circle cx="17" cy="19" r="1.6" />
+      <circle cx="47" cy="19" r="1.6" />
+      <path d="M22 38l4-14h3l-3 14M34 24h8l-6 14" />
+      <path d="M18 54h28" />
+    </>
+  ),
+  bombillo: (
+    <>
+      <path d="M4 10q28 14 56 0" />
+      <path d="M32 17v6" />
+      <path d="M27 23h10v4H27z" />
+      <path d="M27 27c-6 3-6 15 5 17 11-2 11-14 5-17" />
+      <path d="M26 52l-3 4M38 52l3 4M32 50v6" />
+    </>
+  ),
   fuego: (
     <>
       <circle cx="30" cy="42" r="12" />

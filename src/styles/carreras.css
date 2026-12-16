@@ -400,23 +400,10 @@
   .rc-card, .start-card--races, .rc-sources__toggle::after { transition: none; }
 }
 
-/* /eventos: dos tarjetas destacadas lado a lado, más compactas */
-.event-overview-grid--pares { grid-template-columns: 1fr; }
-.event-overview-grid--pares .start-card--races,
-.event-overview-grid--pares .start-card--midnight { flex-direction: column; height: 100%; }
-.event-overview-grid--pares .start-card__image { flex: none; height: 11rem; min-height: 0; }
-.event-overview-grid--pares .start-card__copy { justify-content: flex-start; padding: 1.2rem 1.3rem 1.4rem; }
-.event-overview-grid--pares .start-card__copy > strong { font-size: clamp(1.6rem, 2.6vw, 2rem); }
-@media (min-width: 800px) {
-  .event-overview-grid--pares { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .event-overview-grid--pares .start-card--races,
-  .event-overview-grid--pares .start-card--midnight { flex-direction: column; }
-}
-
-/* Fiestas del año (mosaico de Mompox de cerca) */
-.eventos-fiestas { margin-top: clamp(2.5rem, 5vw, 3.5rem); padding: 0; }
+/* /eventos: un solo mosaico (diseño de Mompox de cerca) */
+.eventos-fiestas .detalles { margin-top: 0; }
 .eventos-fiestas__fuente {
-  margin: 1.2rem 0 0;
+  margin: 1.4rem 0 0;
   color: var(--muted-foreground);
   font-size: 0.85rem;
   line-height: 1.5;
@@ -425,6 +412,4 @@
 @media (min-width: 861px) {
   .eventos-fiestas .detalles__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-/* el último cuadro ocupa dos espacios para cerrar la grilla (4, 3 y 2 columnas) */
-.eventos-fiestas .detalles__grid > li:last-child { grid-column: span 2; }
-.eventos-fiestas .detalles__grid > li:last-child .detalles__tile { aspect-ratio: auto; height: 100%; }
+.eventos-fiestas .detalles__seccion { padding-top: 0.5rem; border-top: 0; }
