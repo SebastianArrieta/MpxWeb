@@ -1,20 +1,37 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { mediaUrl } from '../helpers/mediaUrl'
 import { useApp } from '../context/AppContext'
 
-export type GalleryItem = { src: string; caption?: string; categoria?: string }
+export type GalleryItem = {
+  id: string
+  title: string
+  place: string
+  text: string
+  thumb: string
+  src: string
+  alt: string
+  credit: string
+}
+
+export type GalleryGroup = {
+  id: string
+  tone: string
+  title: string
+  text: string
+  detalles: GalleryItem[]
+}
 
 const FOCUSABLE = 'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
 
-export default function Gallery({
-  items,
-  label,
-}: {
-  items: GalleryItem[]
-  label?: string
-}) {
+/**
+ * Details grouped by time of year, one band per group. Each detail opens the
+ * full photo with its place and story; the viewer walks through every group.
+ */
+export default function Gallery({ groups }: { groups: GalleryGroup[] }) {
+  const items = groups.flatMap((g) => g.detalles)
   const { labels } = useApp()
-  const visor = labels.galeriaPagina.visor
+  const { visor, abrir } = labels.galeriaPagina
   const [active, setActive] = useState<number | null>(null)
   const isOpen = active !== null
   const dialogRef = useRef<HTMLDivElement | null>(null)
@@ -75,50 +92,88 @@ export default function Gallery({
   }, [active, close, step])
 
   if (items.length === 0) return null
+  const current = active !== null ? items[active] : null
 
   return (
-    <div className="gallery" aria-label={label}>
-      <div className="gallery__grid">
-        {items.map((item, i) => (
-          <button
-            key={item.src + i}
-            type="button"
-            className="gallery__tile"
-            onClick={() => setActive(i)}
-            aria-label={item.caption ?? `Imagen ${i + 1}`}
+    <div className="detalles">
+      {groups.map((group) => {
+        const offset = items.indexOf(group.detalles[0])
+        return (
+          <section
+            key={group.id}
+            className={`detalles__grupo detalles__grupo--${group.tone}`}
+            aria-labelledby={`grupo-${group.id}`}
           >
-            <img src={mediaUrl(item.src)} alt={item.caption ?? ''} loading="lazy" decoding="async" />
-            {item.caption ? <span className="gallery__tile-caption">{item.caption}</span> : null}
-          </button>
-        ))}
-      </div>
+            <div className="detalles__intro">
+              <h2 id={`grupo-${group.id}`}>{group.title}</h2>
+              <p>{group.text}</p>
+            </div>
+            <ul className="detalles__grid">
+              {group.detalles.map((item, i) => (
+                <li key={item.id}>
+                  <button
+                    type="button"
+                    className="detalles__tile"
+                    onClick={() => setActive(offset + i)}
+                    aria-label={`${abrir} ${item.title} · ${item.place}`}
+                  >
+                    <img src={mediaUrl(item.thumb)} alt="" loading="lazy" decoding="async" />
+                    <span className="detalles__name">{item.title}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      })}
 
-      {active !== null && items[active] ? (
-        <div
-          className="gallery__lightbox"
-          role="dialog"
-          aria-modal="true"
-          aria-label={visor.aria}
-          ref={dialogRef}
-          onClick={close}
-        >
-          <div className="gallery__frame" onClick={(e) => e.stopPropagation()}>
-            <button type="button" className="gallery__nav gallery__nav--prev" aria-label={visor.anterior} onClick={() => step(-1)}>
-              ‹
-            </button>
-            <figure className="gallery__figure">
-              <img src={mediaUrl(items[active].src)} alt={items[active].caption ?? ''} />
-              <figcaption>{items[active].caption}</figcaption>
-            </figure>
-            <button type="button" className="gallery__nav gallery__nav--next" aria-label={visor.siguiente} onClick={() => step(1)}>
-              ›
-            </button>
-            <button type="button" className="gallery__close" aria-label={visor.cerrar} ref={closeRef} onClick={close}>
-              ×
-            </button>
-          </div>
-        </div>
-      ) : null}
+      {current && active !== null
+        ? createPortal(
+            <div
+              className="detalles__visor"
+              role="dialog"
+              aria-modal="true"
+              aria-label={visor.aria}
+              ref={dialogRef}
+              onClick={close}
+            >
+              <div className="detalles__frame" onClick={(e) => e.stopPropagation()}>
+                <figure className="detalles__photo">
+                  <img src={mediaUrl(current.src)} alt={current.alt} />
+                </figure>
+                <div className="detalles__info">
+                  <p className="detalles__count">
+                    {visor.contador
+                      .replace('{n}', String(active + 1))
+                      .replace('{total}', String(items.length))}
+                  </p>
+                  <h2>{current.title}</h2>
+                  <p className="detalles__place">{current.place}</p>
+                  <p>{current.text}</p>
+                  {current.credit ? <p className="detalles__credit">{current.credit}</p> : null}
+                  <div className="detalles__nav">
+                    <button type="button" aria-label={visor.anterior} onClick={() => step(-1)}>
+                      ←
+                    </button>
+                    <button type="button" aria-label={visor.siguiente} onClick={() => step(1)}>
+                      →
+                    </button>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  className="detalles__close"
+                  aria-label={visor.cerrar}
+                  ref={closeRef}
+                  onClick={close}
+                >
+                  ×
+                </button>
+              </div>
+            </div>,
+            document.body,
+          )
+        : null}
     </div>
   )
 }

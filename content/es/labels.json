@@ -137,7 +137,7 @@
     "mapa": "Mapa",
     "tours": "Tours",
     "carreras": "Carreras 15K y 10K",
-    "galeria": "Galería",
+    "galeria": "Mompox de cerca",
     "comoLlegar": "Cómo llegar",
     "itinerarios": "Itinerarios",
     "descubre": "Descubre",
@@ -205,10 +205,10 @@
       },
       {
         "to": "/galeria",
-        "label": "Galería",
-        "tag": "Archivo visual",
-        "hint": "Fotos de la arquitectura, el río, las procesiones y el jazz.",
-        "image": "media/images/mompox-calles.jpg"
+        "label": "Mompox de cerca",
+        "tag": "Detalles",
+        "hint": "Portales, faroles, filigrana y polleras: la ciudad en sus detalles.",
+        "image": "media/images/de-cerca/faroles.webp"
       },
       {
         "to": "/como-llegar",
@@ -308,7 +308,7 @@
           "links": [
             {
               "to": "/galeria",
-              "label": "Ver la galería"
+              "label": "Ver Mompox de cerca"
             },
             {
               "to": "/mapa",
@@ -390,9 +390,9 @@
         },
         {
           "to": "/galeria",
-          "label": "Galería",
-          "hint": "La arquitectura, el río y las fiestas.",
-          "image": "media/images/mompox-calles.jpg"
+          "label": "Mompox de cerca",
+          "hint": "Portales, faroles, filigrana y polleras.",
+          "image": "media/images/de-cerca/faroles.webp"
         },
         {
           "to": "/que-ver",
@@ -1511,48 +1511,200 @@
     ]
   },
   "galeriaPagina": {
-    "title": "Galería",
-    "tagline": "Imágenes de eventos, calles, oficios y paisajes que capturan el alma de la ciudad.",
-    "nota": "Estas imágenes son de ambiente mientras llegan las fotos reales del equipo.",
+    "title": "Mompox de cerca",
+    "tagline": "Los detalles que hacen única a la ciudad, según la época del año. Toca uno para ver la foto completa y dónde está.",
+    "abrir": "Ver foto completa de",
     "visor": {
-      "aria": "Visor de imágenes",
-      "anterior": "Imagen anterior",
-      "siguiente": "Imagen siguiente",
-      "cerrar": "Cerrar visor"
+      "aria": "Visor de fotos",
+      "anterior": "Detalle anterior",
+      "siguiente": "Detalle siguiente",
+      "cerrar": "Cerrar visor",
+      "contador": "{n} de {total}"
     },
-    "filtros": {
-      "todos": "Todas",
-      "semanaSanta": "Semana Santa",
-      "jazz": "Jazz",
-      "calles": "Calles",
-      "filigrana": "Filigrana",
-      "rio": "Río Magdalena"
-    },
-    "fotos": [
+    "grupos": [
       {
-        "src": "media/images/hero-mompox.jpg",
-        "caption": "Iglesia de Santa Bárbara en Mompox al atardecer",
-        "categoria": "calles"
+        "id": "anio",
+        "tone": "year",
+        "title": "Todo el año",
+        "text": "Lo que encuentras cualquier día: la ciudad de piedra, el río y sus oficios.",
+        "detalles": [
+          {
+            "id": "portales",
+            "thumb": "media/images/de-cerca/portales.webp",
+            "src": "media/images/calle-real-del-medio.jpg",
+            "title": "Portales",
+            "place": "Calle Real del Medio",
+            "text": "Las casonas coloniales enmarcan sus portones con portadas de cal y ocre.",
+            "alt": "Portada colonial de color ocre en la Calle Real del Medio",
+            "credit": "Foto: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
+          },
+          {
+            "id": "torres",
+            "thumb": "media/images/de-cerca/torres.webp",
+            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
+            "title": "Torres",
+            "place": "Iglesia de Santa Bárbara",
+            "text": "La torre de Santa Bárbara, con su balcón y sus relieves, es la imagen más conocida de Mompox.",
+            "alt": "Torre de la iglesia de Santa Bárbara bajo un cielo de nubes",
+            "credit": ""
+          },
+          {
+            "id": "faroles",
+            "thumb": "media/images/de-cerca/faroles.webp",
+            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
+            "title": "Faroles",
+            "place": "Frente a Santa Bárbara",
+            "text": "Faroles de hierro forjado encienden las calles y la Albarrada cuando cae la tarde.",
+            "alt": "Farol de hierro encendido al atardecer",
+            "credit": ""
+          },
+          {
+            "id": "arcos",
+            "thumb": "media/images/de-cerca/arcos.webp",
+            "src": "media/images/hero/hero-03-mercado-noche.webp",
+            "title": "Arcos",
+            "place": "Antiguo mercado",
+            "text": "El antiguo mercado, junto al río, abre sus arcos sobre la plaza.",
+            "alt": "Arcos iluminados del antiguo mercado al anochecer",
+            "credit": ""
+          },
+          {
+            "id": "filigrana",
+            "thumb": "media/images/de-cerca/filigrana.webp",
+            "src": "media/images/jazz/fotos/feria-filigrana.webp",
+            "title": "Filigrana",
+            "place": "Feria artesanal",
+            "text": "Hilos finísimos de plata y oro trabajados a mano: la joyería que identifica a Mompox.",
+            "alt": "Artesana muestra un collar de filigrana",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "saxofon",
+            "thumb": "media/images/de-cerca/saxofon.webp",
+            "src": "media/images/jazz/fotos/sax-dia.webp",
+            "title": "Hierro y oro",
+            "place": "Plaza de San Francisco",
+            "text": "Un saxofón de filigrana recuerda que Mompox es tierra de jazz todo el año.",
+            "alt": "Monumento al saxofón de filigrana dorada",
+            "credit": "Foto vía Instagram (@mompoxretro, @okitrujillo)"
+          },
+          {
+            "id": "lanchas",
+            "thumb": "media/images/de-cerca/lanchas.webp",
+            "src": "media/images/historia/rio-lancha.jpg",
+            "title": "Lanchas",
+            "place": "Río Magdalena",
+            "text": "Las lanchas siguen siendo el camino natural entre Mompox y los pueblos del río.",
+            "alt": "Lancha con pasajeros en el río Magdalena",
+            "credit": "Foto: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "ceibas",
+            "thumb": "media/images/de-cerca/ceibas.webp",
+            "src": "media/images/historia/ceiba-albarrada.jpg",
+            "title": "Ceibas",
+            "place": "La Albarrada",
+            "text": "Ceibas enormes dan sombra al paseo junto al río.",
+            "alt": "Ceiba centenaria junto al río",
+            "credit": "Foto vía Wikimedia Commons · CC BY-SA"
+          }
+        ]
       },
       {
-        "src": "media/images/semana-santa.jpg",
-        "caption": "Procesión de Semana Santa en las calles de Mompox",
-        "categoria": "semanaSanta"
+        "id": "semana-santa",
+        "tone": "ss",
+        "title": "En Semana Santa",
+        "text": "Pasos, palios y velas: la ciudad entera se vuelve procesión.",
+        "detalles": [
+          {
+            "id": "pasos",
+            "thumb": "media/images/de-cerca/pasos.webp",
+            "src": "media/images/semana-santa/hero-pasos-noche.webp",
+            "title": "Pasos",
+            "place": "Semana Santa",
+            "text": "Las imágenes salen de noche en andas, entre flores y faroles, durante las procesiones.",
+            "alt": "Paso de Semana Santa con la imagen de una virgen",
+            "credit": ""
+          },
+          {
+            "id": "palio",
+            "thumb": "media/images/de-cerca/palio.webp",
+            "src": "media/images/semana-santa/pasos/palio.webp",
+            "title": "Palio",
+            "place": "Procesiones de Semana Santa",
+            "text": "Dosel de terciopelo morado bordado en oro que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto.",
+            "alt": "Nazarenos de blanco y morado llevan sobre varas un palio de terciopelo bordado en oro",
+            "credit": ""
+          },
+          {
+            "id": "nazareno",
+            "thumb": "media/images/de-cerca/nazareno.webp",
+            "src": "media/images/semana-santa/pasos/nazareno.webp",
+            "title": "El Pae Jesús",
+            "place": "Nuestro Padre Jesús Nazareno",
+            "text": "Jesús cargando la cruz rumbo al Calvario, entre flores y faroles. Es una de las imágenes más veneradas del pueblo.",
+            "alt": "Paso de Jesús Nazareno con túnica morada bordada, rodeado de flores y faroles encendidos",
+            "credit": ""
+          },
+          {
+            "id": "velas",
+            "thumb": "media/images/de-cerca/velas.webp",
+            "src": "media/images/semana-santa.jpg",
+            "title": "Velas",
+            "place": "Procesión nocturna",
+            "text": "De noche, los nazarenos vestidos de blanco acompañan los pasos con velas encendidas por las calles empedradas.",
+            "alt": "Nazarenos de blanco con velas encendidas detrás de un paso adornado con flores, de noche",
+            "credit": ""
+          }
+        ]
       },
       {
-        "src": "media/images/jazz.jpg",
-        "caption": "Concierto del Festival de Jazz de Mompox",
-        "categoria": "jazz"
-      },
-      {
-        "src": "media/images/filigrana.jpg",
-        "caption": "Trabajo de filigrana momposina",
-        "categoria": "filigrana"
-      },
-      {
-        "src": "media/images/rio-magdalena.jpg",
-        "caption": "Río Magdalena a su paso por Mompox",
-        "categoria": "rio"
+        "id": "jazz",
+        "tone": "jazz",
+        "title": "En el Festival de Jazz",
+        "text": "Comparsas, feria artesanal y música en las plazas.",
+        "detalles": [
+          {
+            "id": "polleras",
+            "thumb": "media/images/de-cerca/polleras.webp",
+            "src": "media/images/jazz/fotos/rio-pollera.webp",
+            "title": "Polleras",
+            "place": "Río de Gente",
+            "text": "Los vuelos de cuadros rojos de las comparsas abren el Festival de Jazz por las calles del centro.",
+            "alt": "Bailarinas con polleras de cuadros rojos en el desfile",
+            "credit": "Foto: Alcaldía de Mompox"
+          },
+          {
+            "id": "bailadoras",
+            "thumb": "media/images/de-cerca/bailadoras.webp",
+            "src": "media/images/jazz/fotos/rio-canasta.webp",
+            "title": "Bailadoras",
+            "place": "Río de Gente",
+            "text": "Trajes de cuadros rojos, encajes y flores en el pelo: las bailadoras de las comparsas recorren el centro durante el festival.",
+            "alt": "Dos bailadoras sonrientes con trajes de cuadros rojos y blancos, flores rojas en el pelo y paja sobre la cabeza",
+            "credit": "Foto: Alcaldía de Mompox"
+          },
+          {
+            "id": "contrabajo",
+            "thumb": "media/images/de-cerca/contrabajo.webp",
+            "src": "media/images/jazz/fotos/concierto-cantante.webp",
+            "title": "Contrabajo",
+            "place": "Parque del Jazz",
+            "text": "Cada septiembre, los conciertos del Festival de Jazz llenan el parque.",
+            "alt": "Sélène Saint-Aimé con su contrabajo en el escenario",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "pintura",
+            "thumb": "media/images/de-cerca/pintura.webp",
+            "src": "media/images/jazz/fotos/feria-pintados.webp",
+            "title": "Pintura popular",
+            "place": "Feria artesanal",
+            "text": "Bolsos pintados a mano con vírgenes, peces e iglesias momposinas.",
+            "alt": "Bolso pintado a mano con la imagen de una virgen",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          }
+        ]
       }
     ]
   },
