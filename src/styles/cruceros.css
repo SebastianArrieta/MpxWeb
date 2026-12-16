@@ -6,6 +6,78 @@
 
 .cr-facts { max-width: 34rem; }
 
+/* Foto principal con tratamiento de postal de viaje */
+.cr-photo {
+  isolation: isolate;
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+  border-radius: calc(var(--radius-lg) + 0.55rem);
+  box-shadow: 0 1.2rem 3rem rgba(38, 29, 18, 0.2);
+}
+.cr-photo::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0.45rem;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: calc(var(--radius-lg) + 0.15rem);
+  content: '';
+  pointer-events: none;
+}
+.cr-photo::after {
+  position: absolute;
+  z-index: 0;
+  inset: 35% 0 0;
+  background: linear-gradient(transparent, rgba(25, 22, 17, 0.65));
+  content: '';
+  pointer-events: none;
+}
+.cr-photo img { object-position: center 56%; }
+.cr-photo__stamp {
+  position: absolute;
+  z-index: 2;
+  top: 1.2rem;
+  left: 1.2rem;
+  padding: 0.48rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 999px;
+  background: rgba(35, 43, 37, 0.56);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+.cr-photo figcaption { z-index: 2; display: grid; gap: 0.12rem; padding: 1.2rem 1.4rem 1.25rem; background: transparent; }
+.cr-photo figcaption strong { font-family: var(--font-serif); font-size: 1.45rem; font-weight: 500; }
+
+/* Viñetas recortadas del collage original, repartidas junto al itinerario */
+.cr-route { display: grid; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.cr-route__copy { min-width: 0; }
+.cr-vignettes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+.cr-vignette {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--primary) 23%, var(--border));
+  border-radius: var(--radius-lg);
+  background: var(--card);
+  box-shadow: 0 0.5rem 1.4rem rgba(38, 29, 18, 0.1);
+}
+.cr-vignette--barco { transform: translateY(1.2rem); }
+.cr-vignette--mompox { grid-column: 1 / -1; width: 78%; justify-self: center; }
+.cr-vignette__crop { position: relative; height: 8.5rem; overflow: hidden; background: #e8deca; }
+.cr-vignette__crop img { position: absolute; top: -65%; left: -2%; width: 400%; max-width: none; height: auto; }
+.cr-vignette--cubierta .cr-vignette__crop img { top: -65%; left: -250%; }
+.cr-vignette--mompox .cr-vignette__crop img,
+.cr-vignette__crop--town img { top: -330%; left: -250%; }
+.cr-vignette figcaption,
+.cr-mompox-sketch figcaption { padding: 0.55rem 0.75rem 0.7rem; color: var(--muted-foreground); font-size: 0.78rem; line-height: 1.35; }
+
 /* Escala en el itinerario */
 .cr-stops {
   display: grid;
@@ -61,4 +133,24 @@
   font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+.cr-confirm__grid { display: grid; gap: 1rem; align-items: stretch; }
+.cr-notice { max-width: none; }
+.cr-mompox-sketch {
+  align-self: center;
+  width: 100%;
+  max-width: 24rem;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--river) 30%, var(--border));
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+.cr-vignette__crop--town { height: 10rem; }
+
+@media (min-width: 760px) {
+  .cr-route { grid-template-columns: minmax(0, 1.2fr) minmax(16rem, 0.8fr); }
+  .cr-vignette__crop { height: 10rem; }
+  .cr-confirm__grid { grid-template-columns: minmax(0, 1fr) minmax(15rem, 0.68fr); }
+  .cr-mompox-sketch { max-width: none; }
 }
