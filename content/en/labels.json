@@ -538,18 +538,17 @@
     "tierra": "Looking for activities on land? They are in",
     "toursLink": "Tours",
     "confirmaTitle": "Confirm itinerary and conditions",
-    "confirma": "This page does not publish arrival schedules, prices or availability. Check the current itinerary directly with the operator.",
+    "confirma": "This page does not publish arrival schedules, prices or availability. Check the current operator itinerary; its link is listed in the sources at the end.",
     "avisoTitle": "Subject to river levels",
     "aviso": "The actual itinerary depends on river levels and cruise operations, and may change.",
     "reporteEtiqueta": "October 2026 report",
     "reporte": "A news report citing Cormagdalena described low-draft restrictions in the Mompox arm of the river and said some visits were transferred overland from Magangué. It is a dated report, not a confirmed current status.",
-    "itinerarioBoton": "See the official AmaWaterways itinerary",
     "fuentesTitle": "Sources consulted",
     "fuentesLead": "These are the links this page relies on. They open in a new tab. The operator publishes in English; the other two sources are in Spanish.",
     "fuentesBoton": "View sources consulted",
     "fuentes": [
       { "id": "amawaterways", "label": "AmaWaterways — Magdalena River itinerary (Wonders of Colombia)", "url": "https://www.amawaterways.com/river-cruises/south-america/magdalena/wonders-colombia" },
-      { "id": "mincit", "label": "MinCIT — River tourism with the first cruise on the Magdalena River", "url": "https://www.mincit.gov.co/prensa/noticias/turismo/turismo-fluvial-con-primer-crucero-rio-magdalena" },
+      { "id": "mincit", "label": "MinCIT / Fontur — Historic investments in destinations on the first Magdalena River cruise (2025)", "url": "https://www.mincit.gov.co/prensa/noticias/turismo/turismo-fluvial-con-primer-crucero-rio-magdalena" },
       { "id": "eluniversal2026", "label": "El Universal — El Niño lowers the Magdalena River and affects cargo and cruises (October 2026)", "url": "https://www.eluniversal.com.co/economica/2026/10/12/el-nino-disminuye-el-nivel-del-rio-magdalena-e-impacta-la-carga-y-cruceros/?outputType=amp" }
     ]
   },

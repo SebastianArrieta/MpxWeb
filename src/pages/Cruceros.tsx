@@ -14,7 +14,6 @@ export default function Cruceros() {
   const { labels } = useApp()
   const l = labels.cruceros
   const fuentes: Source[] = l.fuentes
-  const itinerario = fuentes.find((s) => s.id === 'amawaterways')
 
   return (
     <div className="page rc-page cr-page">
@@ -74,13 +73,6 @@ export default function Cruceros() {
           </p>
         </aside>
 
-        {itinerario && (
-          <p className="cr-cta">
-            <a className="btn btn--primary" href={itinerario.url} target="_blank" rel="noreferrer">
-              {l.itinerarioBoton} <span aria-hidden="true">↗</span>
-            </a>
-          </p>
-        )}
       </section>
 
       {/* Fuentes: un solo desplegable, cerrado al cargar */}
