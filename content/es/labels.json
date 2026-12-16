@@ -1126,19 +1126,19 @@
     "sections": [
       {
         "title": "Cuándo es",
-        "text": "Suele celebrarse en septiembre. La edición 2026, la duodécima, fue del 3 al 5 de septiembre con conciertos gratuitos desde las 7:00 p. m. en el Parque del Jazz, organizada por la Gobernación de Bolívar a través de Icultur."
+        "text": "FestiJazz suele celebrarse en septiembre, pero las fechas cambian cada año. En 2026, la edición XII tuvo tres noches de conciertos gratuitos (del 3 al 5 de septiembre, desde las 7:00 p. m.) en el Parque del Jazz."
       },
       {
-        "title": "Jazz frente a las iglesias",
-        "text": "Las plazas y la albarrada se llenan de tarimas. Los conciertos son gratuitos y al aire libre, con las fachadas coloniales como telón de fondo."
+        "title": "La ciudad se vuelve escenario",
+        "text": "Además del Parque del Jazz, la agenda reciente ha llevado música y actividades a calles, plazas, el Claustro de San Agustín y la Albarrada de Santa Bárbara. Cada edición publica sus propios espacios y horarios."
       },
       {
         "title": "Encuentro de músicos",
-        "text": "Llegan agrupaciones nacionales e internacionales que se mezclan con bandas, gaiteros y tamboreros de la región. El resultado no suena igual en ningún otro festival."
+        "text": "Agrupaciones colombianas e invitadas de otros países se encuentran con los sonidos del Caribe. En 2026 participaron, entre otros, Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni y Sélène Saint-Aimé."
       },
       {
         "title": "Más que conciertos",
-        "text": "Talleres, clases magistrales y descargas espontáneas en las calles: durante esos días Mompox no duerme."
+        "text": "El festival suma formación musical, cine al aire libre, desfile folclórico, circo, feria artesanal y cocina local. La programación cambia cada año: aquí reunimos actividades documentadas de la edición 2026."
       }
     ],
     "ensemble": {
@@ -1181,14 +1181,26 @@
       "Las fechas cambian cada edición (suele ser en septiembre); consulta los canales oficiales de Icultur antes de viajar."
     ],
     "origenTitle": "Origen",
-    "origenText": "El Festijazz convierte el jazz en una cita de la comunidad: músicos locales e invitados tocan en plazas, claustros y el malecón, y el río se vuelve parte del escenario.",
-    "escenariosTitle": "Escenarios",
+    "origenText": "Durante el día hay espacios para aprender, recorrer muestras y encontrarse con la cultura local; al caer la noche, los conciertos llenan el Parque del Jazz. Esta guía resume actividades realizadas en 2026: la agenda de la próxima edición debe confirmarse con sus organizadores.",
+    "escenariosTitle": "Una agenda para vivir de día y de noche",
     "escenarios": [
-      "Plaza principal",
-      "Malecón",
-      "Claustro histórico"
+      {
+        "title": "Aprender y tocar",
+        "text": "El Campamento de Jazz reunió a jóvenes músicos para jornadas intensivas de técnica, improvisación y ensamble en el Claustro de San Agustín; su cierre incluyó un concierto dentro del festival. También hubo talleres formativos en municipios vecinos."
+      },
+      {
+        "title": "La calle también suena",
+        "text": "Street Jazz llevó música a calles y plazas. El desfile cultural Río de Gente recorrió el pueblo y el circo sumó funciones para públicos familiares."
+      },
+      {
+        "title": "Cine, oficios y sabores",
+        "text": "La agenda incluyó una proyección del FICCI en la Plaza San Francisco, exposición de arte, feria artesanal y gastronómica en la Albarrada de Santa Bárbara, y espacios de promoción de lectura."
+      },
+      {
+        "title": "La noche del concierto",
+        "text": "Del 3 al 5 de septiembre de 2026, los conciertos gratuitos empezaron a las 7:00 p. m. en el Parque del Jazz. Artistas colombianos e invitados internacionales compartieron el escenario."
+      }
     ],
-    "escenariosStub": "Escenario del festival. La programación de cada noche se anuncia antes del evento.",
     "galeriaTitle": "Galería",
     "galeriaConcierto": "Concierto {n}",
     "galeria": [
@@ -1204,7 +1216,57 @@
         "src": "media/images/muestra-mompox.svg",
         "caption": "Festival Jazz — concierto 3"
       }
-    ]
+    ],
+    "afiches": {
+      "eyebrow": "Memoria gráfica",
+      "title": "Tres ediciones, tres afiches",
+      "intro": "El arte oficial de cada año también cuenta la historia del festival. Desliza para recorrer los carteles de 2024, 2025 y 2026; toca uno para verlo en grande.",
+      "hint": "Desliza para explorar",
+      "prev": "Afiche anterior",
+      "next": "Afiche siguiente",
+      "openLabel": "abrir afiche en tamaño completo",
+      "fuentes": "Fuentes de los afiches:",
+      "sourceLabel": "Ver fuente del afiche",
+      "items": [
+        {
+          "year": "2024",
+          "label": "X FestiJazz - 2024",
+          "credit": "Gobernación de Bolívar e Icultur - vía El Universal",
+          "src": "media/images/jazz/afiches/festijazz-2024.jpg",
+          "url": "https://www.eluniversal.com.co/cultural/2024/08/28/estos-son-los-artistas-confirmados-para-el-festijazz-2024/"
+        },
+        {
+          "year": "2025",
+          "label": "XI FestiJazz - 2025",
+          "credit": "Gobernación de Bolívar e Icultur - vía El Universal",
+          "src": "media/images/jazz/afiches/festijazz-2025.jpg",
+          "url": "https://www.eluniversal.com.co/cultural/2025/08/21/mompox-listo-para-vibrar-con-el-festijazz-2025-y-su-nueva-imagen/"
+        },
+        {
+          "year": "2026",
+          "label": "XII FestiJazz - 2026",
+          "credit": "Icultur",
+          "src": "media/images/jazz/afiches/festijazz-2026.jpg",
+          "url": "https://icultur.gov.co/Festijazzmompox2026/"
+        }
+      ]
+    },
+    "notaPrograma": "Archivo de la edición 2026. Fechas, artistas, escenarios y actividades pueden cambiar en futuras ediciones.",
+    "fuentesPrograma": [
+      {
+        "label": "Icultur - Festival 2026",
+        "url": "https://icultur.gov.co/Festijazzmompox2026/"
+      },
+      {
+        "label": "Ministerio de las Culturas - Campamento de Jazz",
+        "url": "https://mincultura.gov.co/noticias/Paginas/el-ministerio-de-cultura-acompana-el-desarrollo-del-campamento-de-jazz-de-mompox-2026.aspx"
+      },
+      {
+        "label": "Agenda cultural 2026 - Regi?n Caribe",
+        "url": "https://www.regioncaribe.org/post/conoce-la-programaci%C3%B3n-de-festijazz-mompox-2026"
+      }
+    ],
+    "fuentesProgramaLabel": "Fuentes de la programación"
   },
   "galeriaPagina": {
     "title": "Galería",

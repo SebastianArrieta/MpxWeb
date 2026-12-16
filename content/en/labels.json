@@ -1126,19 +1126,19 @@
     "sections": [
       {
         "title": "When it happens",
-        "text": "It is usually held in September. The 2026 edition, the twelfth, ran from 3 to 5 September with free concerts from 7 p.m. at the Parque del Jazz, organised by the Bolívar government through Icultur."
+        "text": "Festijazz is usually held in September, but dates change each year. In 2026, the 12th edition had three free concert nights (3 to 5 September, starting at 7 p.m.) at Parque del Jazz."
       },
       {
-        "title": "Jazz by the churches",
-        "text": "Stages fill the squares and riverfront. Concerts are free and outdoors, with colonial facades as their backdrop."
+        "title": "The town becomes a stage",
+        "text": "Alongside Parque del Jazz, recent programmes have brought music and activities to streets, squares, the San Agustín cloister and the Albarrada by Santa Bárbara. Venues and times vary by edition."
       },
       {
-        "title": "A gathering of musicians",
-        "text": "National and international groups meet local bands, gaita players and drummers. The result sounds unlike any other festival."
+        "title": "A meeting of musicians",
+        "text": "Colombian groups and international guests meet Caribbean sounds. In 2026, performers included Óscar Acevedo, Victoria Sur, Nicolás Ospina, Cosimo Boni and Sélène Saint-Aimé."
       },
       {
         "title": "More than concerts",
-        "text": "Workshops, master classes and impromptu street performances make Mompox come alive during the festival."
+        "text": "The festival includes music training, outdoor cinema, a folklore parade, circus, craft fair and local food. The programme changes each year; this page gathers activities documented in the 2026 edition."
       }
     ],
     "ensemble": {
@@ -1181,14 +1181,26 @@
       "Dates change with each edition (usually September); check Icultur’s official channels before you travel."
     ],
     "origenTitle": "Origins",
-    "origenText": "Festijazz turns jazz into a community gathering: local musicians and guests play in squares, cloisters and along the riverfront, and the river becomes part of the stage.",
-    "escenariosTitle": "Venues",
+    "origenText": "By day, visitors can learn, explore exhibitions and meet local culture; after dark, concerts fill Parque del Jazz. This guide summarises activities held in 2026. Confirm the next edition’s programme with the organisers.",
+    "escenariosTitle": "A festival by day and by night",
     "escenarios": [
-      "Main square",
-      "Riverfront walkway",
-      "Historic cloister"
+      {
+        "title": "Learn and play",
+        "text": "The Jazz Camp brought young musicians together for intensive sessions in technique, improvisation and ensemble playing at the San Agustín cloister. It closed with a festival concert. Training workshops also took place in nearby towns."
+      },
+      {
+        "title": "The streets have a soundtrack",
+        "text": "Street Jazz brought music to streets and squares. The Río de Gente cultural parade crossed town, while circus performances welcomed families."
+      },
+      {
+        "title": "Film, craft and flavour",
+        "text": "The programme included an outdoor FICCI screening at San Francisco Square, an art exhibition, a craft and food fair at the Albarrada by Santa Bárbara, and reading activities."
+      },
+      {
+        "title": "Concert nights",
+        "text": "From 3 to 5 September 2026, free concerts began at 7 p.m. at Parque del Jazz, bringing Colombian artists and international guests together on stage."
+      }
     ],
-    "escenariosStub": "A festival venue. The lineup for each night is announced before the event.",
     "galeriaTitle": "Gallery",
     "galeriaConcierto": "Concert {n}",
     "galeria": [
@@ -1204,7 +1216,57 @@
         "src": "media/images/muestra-mompox.svg",
         "caption": "Jazz Festival — concert 3"
       }
-    ]
+    ],
+    "afiches": {
+      "eyebrow": "Graphic archive",
+      "title": "Three editions, three posters",
+      "intro": "Each year’s official artwork tells part of the festival’s story. Scroll through the 2024, 2025 and 2026 posters; open any one to see it full size.",
+      "hint": "Scroll to explore",
+      "prev": "Previous poster",
+      "next": "Next poster",
+      "openLabel": "open poster full size",
+      "fuentes": "Poster sources:",
+      "sourceLabel": "View poster source",
+      "items": [
+        {
+          "year": "2024",
+          "label": "X FestiJazz - 2024",
+          "credit": "Gobernación de Bolívar and Icultur - via El Universal",
+          "src": "media/images/jazz/afiches/festijazz-2024.jpg",
+          "url": "https://www.eluniversal.com.co/cultural/2024/08/28/estos-son-los-artistas-confirmados-para-el-festijazz-2024/"
+        },
+        {
+          "year": "2025",
+          "label": "XI FestiJazz - 2025",
+          "credit": "Gobernación de Bolívar and Icultur - via El Universal",
+          "src": "media/images/jazz/afiches/festijazz-2025.jpg",
+          "url": "https://www.eluniversal.com.co/cultural/2025/08/21/mompox-listo-para-vibrar-con-el-festijazz-2025-y-su-nueva-imagen/"
+        },
+        {
+          "year": "2026",
+          "label": "XII FestiJazz - 2026",
+          "credit": "Icultur",
+          "src": "media/images/jazz/afiches/festijazz-2026.jpg",
+          "url": "https://icultur.gov.co/Festijazzmompox2026/"
+        }
+      ]
+    },
+    "notaPrograma": "Archive of the 2026 edition. Dates, artists, venues and activities may change in future editions.",
+    "fuentesPrograma": [
+      {
+        "label": "Icultur - 2026 Festival",
+        "url": "https://icultur.gov.co/Festijazzmompox2026/"
+      },
+      {
+        "label": "Ministry of Cultures - Jazz Camp",
+        "url": "https://mincultura.gov.co/noticias/Paginas/el-ministerio-de-cultura-acompana-el-desarrollo-del-campamento-de-jazz-de-mompox-2026.aspx"
+      },
+      {
+        "label": "2026 cultural programme - Regi?n Caribe",
+        "url": "https://www.regioncaribe.org/post/conoce-la-programaci%C3%B3n-de-festijazz-mompox-2026"
+      }
+    ],
+    "fuentesProgramaLabel": "Programme sources"
   },
   "galeriaPagina": {
     "title": "Gallery",
