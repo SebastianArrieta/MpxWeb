@@ -86,7 +86,6 @@ export default function Header() {
     { to: '/festival-jazz', label: labels.nav.festivalJazz },
     { to: '/carreras', label: labels.nav.carreras },
     { to: '/que-ver', label: labels.nav.queVer },
-    { to: '/galeria', label: labels.nav.galeria },
     { to: '/historia', label: labels.nav.historia },
   ]
   const planning = [

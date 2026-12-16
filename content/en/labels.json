@@ -133,11 +133,10 @@
     "eventos": "Events",
     "semanaSanta": "Holy Week",
     "festivalJazz": "Jazz Festival",
-    "queVer": "What to see",
+    "queVer": "Mompox up close",
     "mapa": "Map",
     "tours": "Tours",
     "carreras": "15K & 10K races",
-    "galeria": "Mompox up close",
     "comoLlegar": "Getting here",
     "itinerarios": "Itineraries",
     "descubre": "Discover",
@@ -204,10 +203,10 @@
         "image": "media/images/rio-magdalena.jpg"
       },
       {
-        "to": "/galeria",
+        "to": "/que-ver",
         "label": "Mompox up close",
         "tag": "Details",
-        "hint": "Portals, lanterns, filigree and polleras: the town in its details.",
+        "hint": "Churches, monuments, river and festivals: the town in its details.",
         "image": "media/images/de-cerca/faroles.webp"
       },
       {
@@ -307,7 +306,7 @@
           "alt": "Calle Real del Medio in Mompox: whitewashed houses with ochre doorways, iron lanterns and bicycles in the distance",
           "links": [
             {
-              "to": "/galeria",
+              "to": "/que-ver",
               "label": "See Mompox up close"
             },
             {
@@ -389,15 +388,10 @@
           "hint": "Weather, cash, food and dates."
         },
         {
-          "to": "/galeria",
-          "label": "Mompox up close",
-          "hint": "Portals, lanterns, filigree and polleras.",
-          "image": "media/images/de-cerca/faroles.webp"
-        },
-        {
           "to": "/que-ver",
-          "label": "What to see",
-          "hint": "Churches, cemetery, workshops and river."
+          "label": "Mompox up close",
+          "hint": "Churches, monuments, river, crafts and festivals.",
+          "image": "media/images/de-cerca/faroles.webp"
         }
       ],
       "cierreLead": "Best explored slowly, on foot, as the afternoon settles over the river."
@@ -1510,204 +1504,6 @@
       }
     ]
   },
-  "galeriaPagina": {
-    "title": "Mompox up close",
-    "tagline": "The details that make the town unique, by time of year. Tap one to see the full photo and where it is.",
-    "abrir": "See full photo of",
-    "visor": {
-      "aria": "Photo viewer",
-      "anterior": "Previous detail",
-      "siguiente": "Next detail",
-      "cerrar": "Close viewer",
-      "contador": "{n} of {total}"
-    },
-    "grupos": [
-      {
-        "id": "anio",
-        "tone": "year",
-        "title": "All year round",
-        "text": "What you find on any day: the stone town, the river and its crafts.",
-        "detalles": [
-          {
-            "id": "portales",
-            "thumb": "media/images/de-cerca/portales.webp",
-            "src": "media/images/calle-real-del-medio.jpg",
-            "title": "Portals",
-            "place": "Calle Real del Medio",
-            "text": "Colonial mansions frame their doorways with lime-white and ochre portals.",
-            "alt": "Ochre colonial portal on Calle Real del Medio",
-            "credit": "Photo: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
-          },
-          {
-            "id": "torres",
-            "thumb": "media/images/de-cerca/torres.webp",
-            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
-            "title": "Towers",
-            "place": "Church of Santa Bárbara",
-            "text": "The tower of Santa Bárbara, with its balcony and reliefs, is the best-known image of Mompox.",
-            "alt": "Tower of the church of Santa Bárbara under a cloudy sky",
-            "credit": ""
-          },
-          {
-            "id": "faroles",
-            "thumb": "media/images/de-cerca/faroles.webp",
-            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
-            "title": "Lanterns",
-            "place": "Facing Santa Bárbara",
-            "text": "Wrought-iron lanterns light up the streets and the riverfront as evening falls.",
-            "alt": "Wrought-iron lantern lit at sunset",
-            "credit": ""
-          },
-          {
-            "id": "arcos",
-            "thumb": "media/images/de-cerca/arcos.webp",
-            "src": "media/images/hero/hero-03-mercado-noche.webp",
-            "title": "Arches",
-            "place": "Old market",
-            "text": "The old market, beside the river, opens its arches onto the square.",
-            "alt": "Lit arches of the old market at dusk",
-            "credit": ""
-          },
-          {
-            "id": "filigrana",
-            "thumb": "media/images/de-cerca/filigrana.webp",
-            "src": "media/images/jazz/fotos/feria-filigrana.webp",
-            "title": "Filigree",
-            "place": "Craft fair",
-            "text": "Fine threads of silver and gold worked by hand: the jewellery that defines Mompox.",
-            "alt": "Artisan showing a filigree necklace",
-            "credit": "Photo: Icultur · Alcaldía de Mompox"
-          },
-          {
-            "id": "saxofon",
-            "thumb": "media/images/de-cerca/saxofon.webp",
-            "src": "media/images/jazz/fotos/sax-dia.webp",
-            "title": "Iron and gold",
-            "place": "San Francisco square",
-            "text": "A filigree saxophone reminds everyone that Mompox is jazz country all year round.",
-            "alt": "Golden filigree saxophone monument",
-            "credit": "Photo via Instagram (@mompoxretro, @okitrujillo)"
-          },
-          {
-            "id": "lanchas",
-            "thumb": "media/images/de-cerca/lanchas.webp",
-            "src": "media/images/historia/rio-lancha.jpg",
-            "title": "Boats",
-            "place": "Magdalena River",
-            "text": "Boats are still the natural route between Mompox and the river towns.",
-            "alt": "Passenger boat on the Magdalena River",
-            "credit": "Photo: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
-          },
-          {
-            "id": "ceibas",
-            "thumb": "media/images/de-cerca/ceibas.webp",
-            "src": "media/images/historia/ceiba-albarrada.jpg",
-            "title": "Ceiba trees",
-            "place": "The riverfront",
-            "text": "Huge ceiba trees shade the walk along the river.",
-            "alt": "Centuries-old ceiba tree by the river",
-            "credit": "Photo via Wikimedia Commons · CC BY-SA"
-          }
-        ]
-      },
-      {
-        "id": "semana-santa",
-        "tone": "ss",
-        "title": "During Holy Week",
-        "text": "Floats, canopies and candles: the whole town becomes a procession.",
-        "detalles": [
-          {
-            "id": "pasos",
-            "thumb": "media/images/de-cerca/pasos.webp",
-            "src": "media/images/semana-santa/hero-pasos-noche.webp",
-            "title": "Processional floats",
-            "place": "Holy Week",
-            "text": "The images go out at night on their floats, among flowers and lanterns, during the processions.",
-            "alt": "Holy Week float with an image of the Virgin",
-            "credit": ""
-          },
-          {
-            "id": "palio",
-            "thumb": "media/images/de-cerca/palio.webp",
-            "src": "media/images/semana-santa/pasos/palio.webp",
-            "title": "Canopy",
-            "place": "Holy Week processions",
-            "text": "A purple velvet canopy embroidered in gold, carried on poles by the nazarenos. In the processions it is a sign of honour and respect.",
-            "alt": "Nazarenos in white and purple carry a gold-embroidered velvet canopy on poles",
-            "credit": ""
-          },
-          {
-            "id": "nazareno",
-            "thumb": "media/images/de-cerca/nazareno.webp",
-            "src": "media/images/semana-santa/pasos/nazareno.webp",
-            "title": "The Pae Jesús",
-            "place": "Our Father Jesus of Nazareth",
-            "text": "Jesus carrying the cross towards Calvary, among flowers and lanterns. It is one of the most revered images in town.",
-            "alt": "Float of Jesus of Nazareth in an embroidered purple robe, surrounded by flowers and lit lanterns",
-            "credit": ""
-          },
-          {
-            "id": "velas",
-            "thumb": "media/images/de-cerca/velas.webp",
-            "src": "media/images/semana-santa.jpg",
-            "title": "Candles",
-            "place": "Night procession",
-            "text": "At night, nazarenos dressed in white follow the floats through the cobbled streets with lit candles.",
-            "alt": "Nazarenos in white holding lit candles behind a flower-covered float, at night",
-            "credit": ""
-          }
-        ]
-      },
-      {
-        "id": "jazz",
-        "tone": "jazz",
-        "title": "At the Jazz Festival",
-        "text": "Parades, a craft fair and music in the squares.",
-        "detalles": [
-          {
-            "id": "polleras",
-            "thumb": "media/images/de-cerca/polleras.webp",
-            "src": "media/images/jazz/fotos/rio-pollera.webp",
-            "title": "Polleras",
-            "place": "Río de Gente parade",
-            "text": "The red gingham skirts of the comparsas open the Jazz Festival through the town centre.",
-            "alt": "Dancers in red gingham polleras at the parade",
-            "credit": "Photo: Alcaldía de Mompox"
-          },
-          {
-            "id": "bailadoras",
-            "thumb": "media/images/de-cerca/bailadoras.webp",
-            "src": "media/images/jazz/fotos/rio-canasta.webp",
-            "title": "Dancers",
-            "place": "Río de Gente parade",
-            "text": "Red gingham dresses, lace and flowers in their hair: the comparsa dancers fill the town centre during the festival.",
-            "alt": "Two smiling dancers in red and white gingham dresses, with red flowers in their hair and straw on their heads",
-            "credit": "Photo: Alcaldía de Mompox"
-          },
-          {
-            "id": "contrabajo",
-            "thumb": "media/images/de-cerca/contrabajo.webp",
-            "src": "media/images/jazz/fotos/concierto-cantante.webp",
-            "title": "Double bass",
-            "place": "Parque del Jazz",
-            "text": "Every September, Jazz Festival concerts fill the park.",
-            "alt": "Sélène Saint-Aimé with her double bass on stage",
-            "credit": "Photo: Icultur · Alcaldía de Mompox"
-          },
-          {
-            "id": "pintura",
-            "thumb": "media/images/de-cerca/pintura.webp",
-            "src": "media/images/jazz/fotos/feria-pintados.webp",
-            "title": "Folk painting",
-            "place": "Craft fair",
-            "text": "Hand-painted bags with virgins, fish and Momposino churches.",
-            "alt": "Hand-painted bag with an image of the Virgin",
-            "credit": "Photo: Icultur · Alcaldía de Mompox"
-          }
-        ]
-      }
-    ]
-  },
   "comoLlegarPagina": {
     "title": "Getting to Mompox",
     "tagline": "Mompox sits on an island in the Magdalena River, in Bolívar, and getting there is easier than it looks: by road from the coast or on a direct flight from Medellín.",
@@ -2022,154 +1818,336 @@
     ]
   },
   "queVer": {
-    "title": "What to see",
-    "eyebrow": "The Mompox album",
-    "tagline": "Cards to collect as you walk around town. Flip each one to learn its story and tick it off when you visit.",
-    "progreso": "{n} of {total} cards",
-    "completo": "Album complete! Now you really know Mompox.",
-    "reiniciar": "Empty the album",
-    "guardado": "Your album is saved in this browser.",
-    "filtros": {
-      "todos": "All",
-      "templos": "Churches",
-      "memoria": "Memory",
-      "rio": "River",
-      "oficios": "Crafts"
+    "title": "Mompox up close",
+    "tagline": "Churches, monuments, river, crafts and festivals: what to see in Mompox and what to look at slowly. Tap any tile to read its story.",
+    "indice": "Sections",
+    "lugarLabel": "Place",
+    "detalleLabel": "Detail",
+    "abrir": "Learn more about",
+    "visor": {
+      "aria": "Photo viewer",
+      "anterior": "Previous detail",
+      "siguiente": "Next detail",
+      "cerrar": "Close viewer",
+      "contador": "{n} of {total}"
     },
-    "voltear": "Flip",
-    "volver": "Back to front",
     "historiaLabel": "History",
     "datoLabel": "Fun fact",
     "visitaLabel": "Visit",
     "momentoLabel": "Best time",
     "verMapa": "See on the map",
-    "marcar": "I've been here",
-    "marcada": "Visited",
-    "laminaLabel": "Card",
-    "laminas": [
+    "secciones": [
       {
-        "lugar": "santa-barbara",
-        "cat": "templos",
-        "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
-        "historia": "The first church, made of mud and straw, was finished in 1613. The building you see today was completed in 1733.",
-        "dato": "Its baroque tower has a balcony, and the façade is decorated with palms, flowers and lions.",
-        "visita": "20–30 min",
-        "momento": "At sunset"
+        "id": "iglesias",
+        "title": "Churches",
+        "text": "Seven colonial churches a few blocks from each other.",
+        "lugares": [
+          {
+            "lugar": "santa-barbara",
+            "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
+            "historia": "The first church, made of mud and straw, was finished in 1613. The building you see today was completed in 1733.",
+            "dato": "Its baroque tower has a balcony, and the façade is decorated with palms, flowers and lions.",
+            "visita": "20–30 min",
+            "momento": "At sunset"
+          },
+          {
+            "lugar": "concepcion",
+            "foto": "media/images/hero/hero-02-inmaculada.webp",
+            "historia": "It stands on the old Plaza Mayor, where the first Spanish settlement of Mompox began. The current church was built between 1843 and 1931.",
+            "dato": "It is one of the town's three great squares, along with those of San Francisco and Santa Bárbara.",
+            "visita": "20 min",
+            "momento": "In the morning"
+          },
+          {
+            "lugar": "san-agustin",
+            "historia": "Built in 1606 next to the Augustinian convent, it was made a minor basilica in 2012.",
+            "dato": "It keeps the Holy Sepulchre and a Holy Christ that, according to tradition, came from Quito.",
+            "visita": "20 min"
+          },
+          {
+            "lugar": "san-francisco",
+            "historia": "It was first built in 1564, and Friar Francisco Gonzaga founded the convent in 1580.",
+            "dato": "It is considered the oldest of the churches of Mompox.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "santo-domingo",
+            "historia": "A colonial church on the way to the cemetery, with gilded altarpieces and the image of Saint Louis Bertrand.",
+            "dato": "Next to the original church stood the Tribunal of the Holy Office of the Inquisition, destroyed during the Independence era.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "san-juan-de-dios",
+            "historia": "Founded in 1550, it belonged to the neighboring hospital, run from 1663 by the Brothers Hospitallers.",
+            "dato": "Its hospital is considered the oldest in the Americas still working in its original building.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "capilla-cementerio",
+            "mapa": "cementerio",
+            "historia": "It stands at the center of the cemetery, surrounded by walls of white vaults stacked up to six high.",
+            "dato": "The cemetery cats take shelter inside when it rains or the sun gets too strong.",
+            "visita": "10 min",
+            "momento": "In the afternoon"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "torres",
+            "thumb": "media/images/de-cerca/torres.webp",
+            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
+            "title": "Towers",
+            "place": "Church of Santa Bárbara",
+            "text": "The tower of Santa Bárbara, with its balcony and reliefs, is the best-known image of Mompox.",
+            "alt": "Tower of the church of Santa Bárbara under a cloudy sky",
+            "credit": ""
+          }
+        ]
       },
       {
-        "lugar": "concepcion",
-        "cat": "templos",
-        "foto": "media/images/hero/hero-02-inmaculada.webp",
-        "historia": "It stands on the old Plaza Mayor, where the first Spanish settlement of Mompox began. The current church was built between 1843 and 1931.",
-        "dato": "It is one of the town's three great squares, along with those of San Francisco and Santa Bárbara.",
-        "visita": "20 min",
-        "momento": "In the morning"
+        "id": "memoria",
+        "title": "Monuments and memory",
+        "text": "Squares, arcades and places where history happened.",
+        "lugares": [
+          {
+            "lugar": "piedra-bolivar",
+            "historia": "It records the comings and goings of Simón Bolívar. In 1812 he recruited about 400 men here for the Admirable Campaign.",
+            "dato": "The stone keeps the log of the Liberator's eight visits to Mompox.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "estatua-bolivar",
+            "historia": "Statue of the Liberator in Bolívar Park, inscribed “Mompox a Bolívar” (Mompox to Bolívar).",
+            "dato": "Every August 6, the independence parade ends at the Bolívar monument with military honors and a floral offering.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "cruz-libertad",
+            "historia": "In this square the people of Mompox gathered on August 6, 1810 to declare full independence from Spain, under the cry “Be free or die”.",
+            "dato": "The flag of Mompox, red with a white cross in the center, dates from that same year, 1810.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "portales-marquesa",
+            "historia": "Two late-17th-century mansions with inner courtyards: the Marquise of Torre Hoyos lived in one and the Marquis of Santa Coa in the other.",
+            "dato": "On his way through Mompox, Alexander von Humboldt stayed in a house under these arcades.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "cementerio",
+            "historia": "A colonial cemetery of white tombs, mausoleums and Masonic symbols, resting place of the town's historic families.",
+            "dato": "Dozens of cats 'guard' its tombs. They began arriving after the death of a young man the town called 'El Gato' (the Cat).",
+            "visita": "30–45 min",
+            "momento": "In the afternoon"
+          },
+          {
+            "lugar": "casa-cultura",
+            "historia": "A mansion on the Calle Real del Medio with exhibitions on the history of Mompox and its cultural program.",
+            "dato": "The Calle Real del Medio is one of the three streets running parallel to the river on which the town was laid out.",
+            "visita": "30 min"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "portales",
+            "thumb": "media/images/de-cerca/portales.webp",
+            "src": "media/images/calle-real-del-medio.jpg",
+            "title": "Portals",
+            "place": "Calle Real del Medio",
+            "text": "Colonial mansions frame their doorways with lime-white and ochre portals.",
+            "alt": "Ochre colonial portal on Calle Real del Medio",
+            "credit": "Photo: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
+          },
+          {
+            "id": "arcos",
+            "thumb": "media/images/de-cerca/arcos.webp",
+            "src": "media/images/hero/hero-03-mercado-noche.webp",
+            "title": "Arches",
+            "place": "Old market",
+            "text": "The old market, beside the river, opens its arches onto the square.",
+            "alt": "Lit arches of the old market at dusk",
+            "credit": ""
+          },
+          {
+            "id": "faroles",
+            "thumb": "media/images/de-cerca/faroles.webp",
+            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
+            "title": "Lanterns",
+            "place": "Facing Santa Bárbara",
+            "text": "Wrought-iron lanterns light up the streets and the riverfront as evening falls.",
+            "alt": "Wrought-iron lantern lit at sunset",
+            "credit": ""
+          }
+        ]
       },
       {
-        "lugar": "san-agustin",
-        "cat": "templos",
-        "historia": "Built in 1606 next to the Augustinian convent, it was made a minor basilica in 2012.",
-        "dato": "It keeps the Holy Sepulchre and a Holy Christ that, according to tradition, came from Quito.",
-        "visita": "20 min"
+        "id": "rio",
+        "title": "The river",
+        "text": "The Albarrada, the wetland and life on the Magdalena.",
+        "lugares": [
+          {
+            "lugar": "albarrada",
+            "foto": "media/images/hero/hero-06-albarrada-rio.webp",
+            "historia": "For centuries this wall has protected the town from the Magdalena's floods, and today it is the riverside promenade.",
+            "dato": "During the 2010 rainy season, the Magdalena swept away part of the walls that had held back the river for four centuries.",
+            "visita": "No rush",
+            "momento": "At sunset"
+          },
+          {
+            "lugar": "cienaga-pijino",
+            "ilus": "media/illustrations/garza.webp",
+            "historia": "A wetland downriver explored by boat, among waterbirds, iguanas and howler monkeys.",
+            "dato": "The ride back usually meets the sunset over the Magdalena.",
+            "visita": "About 2 h",
+            "momento": "In the afternoon"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "lanchas",
+            "thumb": "media/images/de-cerca/lanchas.webp",
+            "src": "media/images/historia/rio-lancha.jpg",
+            "title": "Boats",
+            "place": "Magdalena River",
+            "text": "Boats are still the natural route between Mompox and the river towns.",
+            "alt": "Passenger boat on the Magdalena River",
+            "credit": "Photo: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "ceibas",
+            "thumb": "media/images/de-cerca/ceibas.webp",
+            "src": "media/images/historia/ceiba-albarrada.jpg",
+            "title": "Ceiba trees",
+            "place": "The riverfront",
+            "text": "Huge ceiba trees shade the walk along the river.",
+            "alt": "Centuries-old ceiba tree by the river",
+            "credit": "Photo via Wikimedia Commons · CC BY-SA"
+          }
+        ]
       },
       {
-        "lugar": "san-francisco",
-        "cat": "templos",
-        "historia": "It was first built in 1564, and Friar Francisco Gonzaga founded the convent in 1580.",
-        "dato": "It is considered the oldest of the churches of Mompox.",
-        "visita": "15–20 min"
+        "id": "oficios",
+        "title": "Crafts",
+        "text": "Filigree, painting and metalwork made by hand.",
+        "lugares": [
+          {
+            "lugar": "tienda-filigrana",
+            "foto": "media/images/filigrana.jpg",
+            "historia": "Filigree arrived with colonial goldsmiths: ultra-fine threads of gold and silver woven by hand into jewelry.",
+            "dato": "It is a craft more than 300 years old, passed down within families from generation to generation.",
+            "visita": "20 min"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "filigrana",
+            "thumb": "media/images/de-cerca/filigrana.webp",
+            "src": "media/images/jazz/fotos/feria-filigrana.webp",
+            "title": "Filigree",
+            "place": "Craft fair",
+            "text": "Fine threads of silver and gold worked by hand: the jewellery that defines Mompox.",
+            "alt": "Artisan showing a filigree necklace",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "saxofon",
+            "thumb": "media/images/de-cerca/saxofon.webp",
+            "src": "media/images/jazz/fotos/sax-dia.webp",
+            "title": "Iron and gold",
+            "place": "San Francisco square",
+            "text": "A filigree saxophone reminds everyone that Mompox is jazz country all year round.",
+            "alt": "Golden filigree saxophone monument",
+            "credit": "Photo via Instagram (@mompoxretro, @okitrujillo)"
+          },
+          {
+            "id": "pintura",
+            "thumb": "media/images/de-cerca/pintura.webp",
+            "src": "media/images/jazz/fotos/feria-pintados.webp",
+            "title": "Folk painting",
+            "place": "Craft fair",
+            "text": "Hand-painted bags with virgins, fish and Momposino churches.",
+            "alt": "Hand-painted bag with an image of the Virgin",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          }
+        ]
       },
       {
-        "lugar": "santo-domingo",
-        "cat": "templos",
-        "historia": "A colonial church on the way to the cemetery, with gilded altarpieces and the image of Saint Louis Bertrand.",
-        "dato": "Next to the original church stood the Tribunal of the Holy Office of the Inquisition, destroyed during the Independence era.",
-        "visita": "15–20 min"
-      },
-      {
-        "lugar": "san-juan-de-dios",
-        "cat": "templos",
-        "historia": "Founded in 1550, it belonged to the neighboring hospital, run from 1663 by the Brothers Hospitallers.",
-        "dato": "Its hospital is considered the oldest in the Americas still working in its original building.",
-        "visita": "15–20 min"
-      },
-      {
-        "lugar": "capilla-cementerio",
-        "cat": "templos",
-        "mapa": "cementerio",
-        "historia": "It stands at the center of the cemetery, surrounded by walls of white vaults stacked up to six high.",
-        "dato": "The cemetery cats take shelter inside when it rains or the sun gets too strong.",
-        "visita": "10 min",
-        "momento": "In the afternoon"
-      },
-      {
-        "lugar": "albarrada",
-        "cat": "rio",
-        "foto": "media/images/hero/hero-06-albarrada-rio.webp",
-        "historia": "For centuries this wall has protected the town from the Magdalena's floods, and today it is the riverside promenade.",
-        "dato": "During the 2010 rainy season, the Magdalena swept away part of the walls that had held back the river for four centuries.",
-        "visita": "No rush",
-        "momento": "At sunset"
-      },
-      {
-        "lugar": "cienaga-pijino",
-        "cat": "rio",
-        "ilus": "media/illustrations/garza.webp",
-        "historia": "A wetland downriver explored by boat, among waterbirds, iguanas and howler monkeys.",
-        "dato": "The ride back usually meets the sunset over the Magdalena.",
-        "visita": "About 2 h",
-        "momento": "In the afternoon"
-      },
-      {
-        "lugar": "piedra-bolivar",
-        "cat": "memoria",
-        "historia": "It records the comings and goings of Simón Bolívar. In 1812 he recruited about 400 men here for the Admirable Campaign.",
-        "dato": "The stone keeps the log of the Liberator's eight visits to Mompox.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "estatua-bolivar",
-        "cat": "memoria",
-        "historia": "Statue of the Liberator in Bolívar Park, inscribed “Mompox a Bolívar” (Mompox to Bolívar).",
-        "dato": "Every August 6, the independence parade ends at the Bolívar monument with military honors and a floral offering.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "cruz-libertad",
-        "cat": "memoria",
-        "historia": "In this square the people of Mompox gathered on August 6, 1810 to declare full independence from Spain, under the cry “Be free or die”.",
-        "dato": "The flag of Mompox, red with a white cross in the center, dates from that same year, 1810.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "portales-marquesa",
-        "cat": "memoria",
-        "historia": "Two late-17th-century mansions with inner courtyards: the Marquise of Torre Hoyos lived in one and the Marquis of Santa Coa in the other.",
-        "dato": "On his way through Mompox, Alexander von Humboldt stayed in a house under these arcades.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "cementerio",
-        "cat": "memoria",
-        "historia": "A colonial cemetery of white tombs, mausoleums and Masonic symbols, resting place of the town's historic families.",
-        "dato": "Dozens of cats 'guard' its tombs. They began arriving after the death of a young man the town called 'El Gato' (the Cat).",
-        "visita": "30–45 min",
-        "momento": "In the afternoon"
-      },
-      {
-        "lugar": "casa-cultura",
-        "cat": "memoria",
-        "historia": "A mansion on the Calle Real del Medio with exhibitions on the history of Mompox and its cultural program.",
-        "dato": "The Calle Real del Medio is one of the three streets running parallel to the river on which the town was laid out.",
-        "visita": "30 min"
-      },
-      {
-        "lugar": "tienda-filigrana",
-        "cat": "oficios",
-        "foto": "media/images/filigrana.jpg",
-        "historia": "Filigree arrived with colonial goldsmiths: ultra-fine threads of gold and silver woven by hand into jewelry.",
-        "dato": "It is a craft more than 300 years old, passed down within families from generation to generation.",
-        "visita": "20 min"
+        "id": "fiestas",
+        "title": "Festivals",
+        "text": "Holy Week and the Jazz Festival.",
+        "lugares": [],
+        "detalles": [
+          {
+            "id": "pasos",
+            "thumb": "media/images/de-cerca/pasos.webp",
+            "src": "media/images/semana-santa/hero-pasos-noche.webp",
+            "title": "Processional floats",
+            "place": "Holy Week",
+            "text": "The images go out at night on their floats, among flowers and lanterns, during the processions.",
+            "alt": "Holy Week float with an image of the Virgin",
+            "credit": ""
+          },
+          {
+            "id": "palio",
+            "thumb": "media/images/de-cerca/palio.webp",
+            "src": "media/images/semana-santa/pasos/palio.webp",
+            "title": "Canopy",
+            "place": "Holy Week processions",
+            "text": "A purple velvet canopy embroidered in gold, carried on poles by the nazarenos. In the processions it is a sign of honour and respect.",
+            "alt": "Nazarenos in white and purple carry a gold-embroidered velvet canopy on poles",
+            "credit": ""
+          },
+          {
+            "id": "nazareno",
+            "thumb": "media/images/de-cerca/nazareno.webp",
+            "src": "media/images/semana-santa/pasos/nazareno.webp",
+            "title": "The Pae Jesús",
+            "place": "Our Father Jesus of Nazareth",
+            "text": "Jesus carrying the cross towards Calvary, among flowers and lanterns. It is one of the most revered images in town.",
+            "alt": "Float of Jesus of Nazareth in an embroidered purple robe, surrounded by flowers and lit lanterns",
+            "credit": ""
+          },
+          {
+            "id": "velas",
+            "thumb": "media/images/de-cerca/velas.webp",
+            "src": "media/images/semana-santa.jpg",
+            "title": "Candles",
+            "place": "Night procession",
+            "text": "At night, nazarenos dressed in white follow the floats through the cobbled streets with lit candles.",
+            "alt": "Nazarenos in white holding lit candles behind a flower-covered float, at night",
+            "credit": ""
+          },
+          {
+            "id": "polleras",
+            "thumb": "media/images/de-cerca/polleras.webp",
+            "src": "media/images/jazz/fotos/rio-pollera.webp",
+            "title": "Polleras",
+            "place": "Río de Gente parade",
+            "text": "The red gingham skirts of the comparsas open the Jazz Festival through the town centre.",
+            "alt": "Dancers in red gingham polleras at the parade",
+            "credit": "Photo: Alcaldía de Mompox"
+          },
+          {
+            "id": "bailadoras",
+            "thumb": "media/images/de-cerca/bailadoras.webp",
+            "src": "media/images/jazz/fotos/rio-canasta.webp",
+            "title": "Dancers",
+            "place": "Río de Gente parade",
+            "text": "Red gingham dresses, lace and flowers in their hair: the comparsa dancers fill the town centre during the festival.",
+            "alt": "Two smiling dancers in red and white gingham dresses, with red flowers in their hair and straw on their heads",
+            "credit": "Photo: Alcaldía de Mompox"
+          },
+          {
+            "id": "contrabajo",
+            "thumb": "media/images/de-cerca/contrabajo.webp",
+            "src": "media/images/jazz/fotos/concierto-cantante.webp",
+            "title": "Double bass",
+            "place": "Parque del Jazz",
+            "text": "Every September, Jazz Festival concerts fill the park.",
+            "alt": "Sélène Saint-Aimé with her double bass on stage",
+            "credit": "Photo: Icultur · Alcaldía de Mompox"
+          }
+        ]
       }
     ],
     "fuentesTitle": "Sources",

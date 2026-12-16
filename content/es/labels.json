@@ -133,11 +133,10 @@
     "eventos": "Eventos",
     "semanaSanta": "Semana Santa",
     "festivalJazz": "Festival Jazz",
-    "queVer": "Qué ver",
+    "queVer": "Mompox de cerca",
     "mapa": "Mapa",
     "tours": "Tours",
     "carreras": "Carreras 15K y 10K",
-    "galeria": "Mompox de cerca",
     "comoLlegar": "Cómo llegar",
     "itinerarios": "Itinerarios",
     "descubre": "Descubre",
@@ -204,10 +203,10 @@
         "image": "media/images/rio-magdalena.jpg"
       },
       {
-        "to": "/galeria",
+        "to": "/que-ver",
         "label": "Mompox de cerca",
         "tag": "Detalles",
-        "hint": "Portales, faroles, filigrana y polleras: la ciudad en sus detalles.",
+        "hint": "Iglesias, monumentos, río y fiestas: la ciudad en sus detalles.",
         "image": "media/images/de-cerca/faroles.webp"
       },
       {
@@ -307,7 +306,7 @@
           "alt": "Calle Real del Medio de Mompox: casas encaladas con portadas de color ocre, faroles de hierro y bicicletas al fondo",
           "links": [
             {
-              "to": "/galeria",
+              "to": "/que-ver",
               "label": "Ver Mompox de cerca"
             },
             {
@@ -389,15 +388,10 @@
           "hint": "Clima, efectivo, comida y fechas."
         },
         {
-          "to": "/galeria",
-          "label": "Mompox de cerca",
-          "hint": "Portales, faroles, filigrana y polleras.",
-          "image": "media/images/de-cerca/faroles.webp"
-        },
-        {
           "to": "/que-ver",
-          "label": "Qué ver",
-          "hint": "Templos, cementerio, talleres y río."
+          "label": "Mompox de cerca",
+          "hint": "Iglesias, monumentos, río, oficios y fiestas.",
+          "image": "media/images/de-cerca/faroles.webp"
         }
       ],
       "cierreLead": "Se recorre despacio, a pie, con la tarde cayendo sobre el río."
@@ -1510,204 +1504,6 @@
       }
     ]
   },
-  "galeriaPagina": {
-    "title": "Mompox de cerca",
-    "tagline": "Los detalles que hacen única a la ciudad, según la época del año. Toca uno para ver la foto completa y dónde está.",
-    "abrir": "Ver foto completa de",
-    "visor": {
-      "aria": "Visor de fotos",
-      "anterior": "Detalle anterior",
-      "siguiente": "Detalle siguiente",
-      "cerrar": "Cerrar visor",
-      "contador": "{n} de {total}"
-    },
-    "grupos": [
-      {
-        "id": "anio",
-        "tone": "year",
-        "title": "Todo el año",
-        "text": "Lo que encuentras cualquier día: la ciudad de piedra, el río y sus oficios.",
-        "detalles": [
-          {
-            "id": "portales",
-            "thumb": "media/images/de-cerca/portales.webp",
-            "src": "media/images/calle-real-del-medio.jpg",
-            "title": "Portales",
-            "place": "Calle Real del Medio",
-            "text": "Las casonas coloniales enmarcan sus portones con portadas de cal y ocre.",
-            "alt": "Portada colonial de color ocre en la Calle Real del Medio",
-            "credit": "Foto: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
-          },
-          {
-            "id": "torres",
-            "thumb": "media/images/de-cerca/torres.webp",
-            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
-            "title": "Torres",
-            "place": "Iglesia de Santa Bárbara",
-            "text": "La torre de Santa Bárbara, con su balcón y sus relieves, es la imagen más conocida de Mompox.",
-            "alt": "Torre de la iglesia de Santa Bárbara bajo un cielo de nubes",
-            "credit": ""
-          },
-          {
-            "id": "faroles",
-            "thumb": "media/images/de-cerca/faroles.webp",
-            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
-            "title": "Faroles",
-            "place": "Frente a Santa Bárbara",
-            "text": "Faroles de hierro forjado encienden las calles y la Albarrada cuando cae la tarde.",
-            "alt": "Farol de hierro encendido al atardecer",
-            "credit": ""
-          },
-          {
-            "id": "arcos",
-            "thumb": "media/images/de-cerca/arcos.webp",
-            "src": "media/images/hero/hero-03-mercado-noche.webp",
-            "title": "Arcos",
-            "place": "Antiguo mercado",
-            "text": "El antiguo mercado, junto al río, abre sus arcos sobre la plaza.",
-            "alt": "Arcos iluminados del antiguo mercado al anochecer",
-            "credit": ""
-          },
-          {
-            "id": "filigrana",
-            "thumb": "media/images/de-cerca/filigrana.webp",
-            "src": "media/images/jazz/fotos/feria-filigrana.webp",
-            "title": "Filigrana",
-            "place": "Feria artesanal",
-            "text": "Hilos finísimos de plata y oro trabajados a mano: la joyería que identifica a Mompox.",
-            "alt": "Artesana muestra un collar de filigrana",
-            "credit": "Foto: Icultur · Alcaldía de Mompox"
-          },
-          {
-            "id": "saxofon",
-            "thumb": "media/images/de-cerca/saxofon.webp",
-            "src": "media/images/jazz/fotos/sax-dia.webp",
-            "title": "Hierro y oro",
-            "place": "Plaza de San Francisco",
-            "text": "Un saxofón de filigrana recuerda que Mompox es tierra de jazz todo el año.",
-            "alt": "Monumento al saxofón de filigrana dorada",
-            "credit": "Foto vía Instagram (@mompoxretro, @okitrujillo)"
-          },
-          {
-            "id": "lanchas",
-            "thumb": "media/images/de-cerca/lanchas.webp",
-            "src": "media/images/historia/rio-lancha.jpg",
-            "title": "Lanchas",
-            "place": "Río Magdalena",
-            "text": "Las lanchas siguen siendo el camino natural entre Mompox y los pueblos del río.",
-            "alt": "Lancha con pasajeros en el río Magdalena",
-            "credit": "Foto: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
-          },
-          {
-            "id": "ceibas",
-            "thumb": "media/images/de-cerca/ceibas.webp",
-            "src": "media/images/historia/ceiba-albarrada.jpg",
-            "title": "Ceibas",
-            "place": "La Albarrada",
-            "text": "Ceibas enormes dan sombra al paseo junto al río.",
-            "alt": "Ceiba centenaria junto al río",
-            "credit": "Foto vía Wikimedia Commons · CC BY-SA"
-          }
-        ]
-      },
-      {
-        "id": "semana-santa",
-        "tone": "ss",
-        "title": "En Semana Santa",
-        "text": "Pasos, palios y velas: la ciudad entera se vuelve procesión.",
-        "detalles": [
-          {
-            "id": "pasos",
-            "thumb": "media/images/de-cerca/pasos.webp",
-            "src": "media/images/semana-santa/hero-pasos-noche.webp",
-            "title": "Pasos",
-            "place": "Semana Santa",
-            "text": "Las imágenes salen de noche en andas, entre flores y faroles, durante las procesiones.",
-            "alt": "Paso de Semana Santa con la imagen de una virgen",
-            "credit": ""
-          },
-          {
-            "id": "palio",
-            "thumb": "media/images/de-cerca/palio.webp",
-            "src": "media/images/semana-santa/pasos/palio.webp",
-            "title": "Palio",
-            "place": "Procesiones de Semana Santa",
-            "text": "Dosel de terciopelo morado bordado en oro que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto.",
-            "alt": "Nazarenos de blanco y morado llevan sobre varas un palio de terciopelo bordado en oro",
-            "credit": ""
-          },
-          {
-            "id": "nazareno",
-            "thumb": "media/images/de-cerca/nazareno.webp",
-            "src": "media/images/semana-santa/pasos/nazareno.webp",
-            "title": "El Pae Jesús",
-            "place": "Nuestro Padre Jesús Nazareno",
-            "text": "Jesús cargando la cruz rumbo al Calvario, entre flores y faroles. Es una de las imágenes más veneradas del pueblo.",
-            "alt": "Paso de Jesús Nazareno con túnica morada bordada, rodeado de flores y faroles encendidos",
-            "credit": ""
-          },
-          {
-            "id": "velas",
-            "thumb": "media/images/de-cerca/velas.webp",
-            "src": "media/images/semana-santa.jpg",
-            "title": "Velas",
-            "place": "Procesión nocturna",
-            "text": "De noche, los nazarenos vestidos de blanco acompañan los pasos con velas encendidas por las calles empedradas.",
-            "alt": "Nazarenos de blanco con velas encendidas detrás de un paso adornado con flores, de noche",
-            "credit": ""
-          }
-        ]
-      },
-      {
-        "id": "jazz",
-        "tone": "jazz",
-        "title": "En el Festival de Jazz",
-        "text": "Comparsas, feria artesanal y música en las plazas.",
-        "detalles": [
-          {
-            "id": "polleras",
-            "thumb": "media/images/de-cerca/polleras.webp",
-            "src": "media/images/jazz/fotos/rio-pollera.webp",
-            "title": "Polleras",
-            "place": "Río de Gente",
-            "text": "Los vuelos de cuadros rojos de las comparsas abren el Festival de Jazz por las calles del centro.",
-            "alt": "Bailarinas con polleras de cuadros rojos en el desfile",
-            "credit": "Foto: Alcaldía de Mompox"
-          },
-          {
-            "id": "bailadoras",
-            "thumb": "media/images/de-cerca/bailadoras.webp",
-            "src": "media/images/jazz/fotos/rio-canasta.webp",
-            "title": "Bailadoras",
-            "place": "Río de Gente",
-            "text": "Trajes de cuadros rojos, encajes y flores en el pelo: las bailadoras de las comparsas recorren el centro durante el festival.",
-            "alt": "Dos bailadoras sonrientes con trajes de cuadros rojos y blancos, flores rojas en el pelo y paja sobre la cabeza",
-            "credit": "Foto: Alcaldía de Mompox"
-          },
-          {
-            "id": "contrabajo",
-            "thumb": "media/images/de-cerca/contrabajo.webp",
-            "src": "media/images/jazz/fotos/concierto-cantante.webp",
-            "title": "Contrabajo",
-            "place": "Parque del Jazz",
-            "text": "Cada septiembre, los conciertos del Festival de Jazz llenan el parque.",
-            "alt": "Sélène Saint-Aimé con su contrabajo en el escenario",
-            "credit": "Foto: Icultur · Alcaldía de Mompox"
-          },
-          {
-            "id": "pintura",
-            "thumb": "media/images/de-cerca/pintura.webp",
-            "src": "media/images/jazz/fotos/feria-pintados.webp",
-            "title": "Pintura popular",
-            "place": "Feria artesanal",
-            "text": "Bolsos pintados a mano con vírgenes, peces e iglesias momposinas.",
-            "alt": "Bolso pintado a mano con la imagen de una virgen",
-            "credit": "Foto: Icultur · Alcaldía de Mompox"
-          }
-        ]
-      }
-    ]
-  },
   "comoLlegarPagina": {
     "title": "Cómo llegar a Mompox",
     "tagline": "Mompox queda en una isla del río Magdalena, en Bolívar, y llegar es más fácil de lo que parece: por carretera desde la costa o en vuelo directo desde Medellín.",
@@ -2022,154 +1818,336 @@
     ]
   },
   "queVer": {
-    "title": "Qué ver",
-    "eyebrow": "Álbum de Mompox",
-    "tagline": "Láminas para coleccionar mientras recorres el pueblo. Voltea cada una para conocer su historia y márcala cuando la visites.",
-    "progreso": "{n} de {total} láminas",
-    "completo": "¡Álbum completo! Ya conoces Mompox de verdad.",
-    "reiniciar": "Vaciar el álbum",
-    "guardado": "Tu álbum se guarda en este navegador.",
-    "filtros": {
-      "todos": "Todas",
-      "templos": "Templos",
-      "memoria": "Memoria",
-      "rio": "Río",
-      "oficios": "Oficios"
+    "title": "Mompox de cerca",
+    "tagline": "Iglesias, monumentos, río, oficios y fiestas: qué ver en Mompox y qué mirar con calma. Toca cualquier cuadro para conocer su historia.",
+    "indice": "Secciones",
+    "lugarLabel": "Lugar",
+    "detalleLabel": "Detalle",
+    "abrir": "Conocer más de",
+    "visor": {
+      "aria": "Visor de fotos",
+      "anterior": "Detalle anterior",
+      "siguiente": "Detalle siguiente",
+      "cerrar": "Cerrar visor",
+      "contador": "{n} de {total}"
     },
-    "voltear": "Voltear",
-    "volver": "Volver al frente",
     "historiaLabel": "Historia",
     "datoLabel": "Dato curioso",
     "visitaLabel": "Visita",
     "momentoLabel": "Mejor momento",
     "verMapa": "Ver en el mapa",
-    "marcar": "Ya la visité",
-    "marcada": "Visitada",
-    "laminaLabel": "Lámina",
-    "laminas": [
+    "secciones": [
       {
-        "lugar": "santa-barbara",
-        "cat": "templos",
-        "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
-        "historia": "La primera iglesia, de barro y paja, se terminó en 1613. El templo que ves hoy se completó en 1733.",
-        "dato": "Su torre barroca tiene un balcón, y la fachada está decorada con palmas, flores y leones.",
-        "visita": "20–30 min",
-        "momento": "Al atardecer"
+        "id": "iglesias",
+        "title": "Iglesias",
+        "text": "Siete templos coloniales a pocas cuadras unos de otros.",
+        "lugares": [
+          {
+            "lugar": "santa-barbara",
+            "foto": "media/images/que-ver/santa-barbara-atardecer.webp",
+            "historia": "La primera iglesia, de barro y paja, se terminó en 1613. El templo que ves hoy se completó en 1733.",
+            "dato": "Su torre barroca tiene un balcón, y la fachada está decorada con palmas, flores y leones.",
+            "visita": "20–30 min",
+            "momento": "Al atardecer"
+          },
+          {
+            "lugar": "concepcion",
+            "foto": "media/images/hero/hero-02-inmaculada.webp",
+            "historia": "Está en la antigua Plaza Mayor, donde nació el primer asentamiento español de Mompox. El templo actual se levantó entre 1843 y 1931.",
+            "dato": "Es una de las tres grandes plazas de la ciudad, junto a las de San Francisco y Santa Bárbara.",
+            "visita": "20 min",
+            "momento": "En la mañana"
+          },
+          {
+            "lugar": "san-agustin",
+            "historia": "Construida en 1606 junto al convento de los agustinos, en 2012 fue elevada a basílica menor.",
+            "dato": "Custodia el Santo Sepulcro y un Santo Cristo que, según la tradición, llegó desde Quito.",
+            "visita": "20 min"
+          },
+          {
+            "lugar": "san-francisco",
+            "historia": "Su primera construcción es de 1564, y el convento lo fundó fray Francisco Gonzaga en 1580.",
+            "dato": "Se considera la más antigua de las iglesias de Mompox.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "santo-domingo",
+            "historia": "Templo colonial en el camino hacia el cementerio, con retablos dorados y la imagen de San Luis Beltrán.",
+            "dato": "Junto a la iglesia original funcionó el Tribunal del Santo Oficio de la Inquisición, destruido en la época de la Independencia.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "san-juan-de-dios",
+            "historia": "Fundada en 1550, perteneció al hospital vecino, que desde 1663 administró la orden de los Hermanos Hospitalarios.",
+            "dato": "Su hospital se considera el más antiguo de América que sigue funcionando en su edificio original.",
+            "visita": "15–20 min"
+          },
+          {
+            "lugar": "capilla-cementerio",
+            "mapa": "cementerio",
+            "historia": "Está en el centro del cementerio, rodeada por muros de bóvedas blancas que llegan a apilarse de seis en seis.",
+            "dato": "Los gatos del cementerio se refugian en ella cuando llueve o el sol aprieta.",
+            "visita": "10 min",
+            "momento": "En la tarde"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "torres",
+            "thumb": "media/images/de-cerca/torres.webp",
+            "src": "media/images/hero/hero-05-santa-barbara-cielo.webp",
+            "title": "Torres",
+            "place": "Iglesia de Santa Bárbara",
+            "text": "La torre de Santa Bárbara, con su balcón y sus relieves, es la imagen más conocida de Mompox.",
+            "alt": "Torre de la iglesia de Santa Bárbara bajo un cielo de nubes",
+            "credit": ""
+          }
+        ]
       },
       {
-        "lugar": "concepcion",
-        "cat": "templos",
-        "foto": "media/images/hero/hero-02-inmaculada.webp",
-        "historia": "Está en la antigua Plaza Mayor, donde nació el primer asentamiento español de Mompox. El templo actual se levantó entre 1843 y 1931.",
-        "dato": "Es una de las tres grandes plazas de la ciudad, junto a las de San Francisco y Santa Bárbara.",
-        "visita": "20 min",
-        "momento": "En la mañana"
+        "id": "memoria",
+        "title": "Monumentos y memoria",
+        "text": "Plazas, portales y lugares donde pasó la historia.",
+        "lugares": [
+          {
+            "lugar": "piedra-bolivar",
+            "historia": "Recuerda las llegadas y salidas de Simón Bolívar. En 1812 reclutó aquí cerca de 400 momposinos para la Campaña Admirable.",
+            "dato": "La piedra guarda la bitácora de las ocho visitas del Libertador a Mompox.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "estatua-bolivar",
+            "historia": "Estatua del Libertador en el Parque Bolívar, con la inscripción «Mompox a Bolívar».",
+            "dato": "Cada 6 de agosto, el desfile por la independencia termina frente al monumento a Bolívar con honores militares y una ofrenda floral.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "cruz-libertad",
+            "historia": "En esta plaza los momposinos se reunieron el 6 de agosto de 1810 para declarar la independencia absoluta de España, al grito de «Ser libres o morir».",
+            "dato": "La bandera de Mompox, roja con una cruz blanca en el centro, viene de ese mismo año 1810.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "portales-marquesa",
+            "historia": "Dos casonas de finales del siglo XVII con patios interiores: en una vivió la marquesa de Torre Hoyos y en la otra el marqués de Santa Coa.",
+            "dato": "En su paso por Mompox, Alexander von Humboldt se alojó en una casa de estos portales.",
+            "visita": "10 min"
+          },
+          {
+            "lugar": "cementerio",
+            "historia": "Cementerio colonial de tumbas blancas, mausoleos y símbolos masones, donde reposan familias históricas del pueblo.",
+            "dato": "Decenas de gatos «cuidan» sus tumbas. Empezaron a llegar tras la muerte de un joven al que en el pueblo llamaban «El Gato».",
+            "visita": "30–45 min",
+            "momento": "En la tarde"
+          },
+          {
+            "lugar": "casa-cultura",
+            "historia": "Casona sobre la Calle Real del Medio con exposiciones sobre la historia de Mompox y su agenda cultural.",
+            "dato": "La Calle Real del Medio es una de las tres calles paralelas al río sobre las que se trazó la ciudad.",
+            "visita": "30 min"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "portales",
+            "thumb": "media/images/de-cerca/portales.webp",
+            "src": "media/images/calle-real-del-medio.jpg",
+            "title": "Portales",
+            "place": "Calle Real del Medio",
+            "text": "Las casonas coloniales enmarcan sus portones con portadas de cal y ocre.",
+            "alt": "Portada colonial de color ocre en la Calle Real del Medio",
+            "credit": "Foto: cesar pineda · Wikimedia Commons · CC BY-SA 3.0"
+          },
+          {
+            "id": "arcos",
+            "thumb": "media/images/de-cerca/arcos.webp",
+            "src": "media/images/hero/hero-03-mercado-noche.webp",
+            "title": "Arcos",
+            "place": "Antiguo mercado",
+            "text": "El antiguo mercado, junto al río, abre sus arcos sobre la plaza.",
+            "alt": "Arcos iluminados del antiguo mercado al anochecer",
+            "credit": ""
+          },
+          {
+            "id": "faroles",
+            "thumb": "media/images/de-cerca/faroles.webp",
+            "src": "media/images/hero/hero-01-iglesia-atardecer.webp",
+            "title": "Faroles",
+            "place": "Frente a Santa Bárbara",
+            "text": "Faroles de hierro forjado encienden las calles y la Albarrada cuando cae la tarde.",
+            "alt": "Farol de hierro encendido al atardecer",
+            "credit": ""
+          }
+        ]
       },
       {
-        "lugar": "san-agustin",
-        "cat": "templos",
-        "historia": "Construida en 1606 junto al convento de los agustinos, en 2012 fue elevada a basílica menor.",
-        "dato": "Custodia el Santo Sepulcro y un Santo Cristo que, según la tradición, llegó desde Quito.",
-        "visita": "20 min"
+        "id": "rio",
+        "title": "El río",
+        "text": "La Albarrada, la ciénaga y la vida sobre el Magdalena.",
+        "lugares": [
+          {
+            "lugar": "albarrada",
+            "foto": "media/images/hero/hero-06-albarrada-rio.webp",
+            "historia": "Es el muro que desde hace siglos protege a la ciudad de las crecientes del Magdalena, y hoy es su paseo frente al río.",
+            "dato": "Con la ola invernal de 2010, el Magdalena se llevó parte de los muros que llevaban cuatro siglos conteniendo el río.",
+            "visita": "Sin prisa",
+            "momento": "Al atardecer"
+          },
+          {
+            "lugar": "cienaga-pijino",
+            "ilus": "media/illustrations/garza.webp",
+            "historia": "Humedal río abajo que se recorre en lancha, entre aves acuáticas, iguanas y monos aulladores.",
+            "dato": "El regreso suele coincidir con la puesta de sol sobre el Magdalena.",
+            "visita": "Unas 2 h",
+            "momento": "En la tarde"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "lanchas",
+            "thumb": "media/images/de-cerca/lanchas.webp",
+            "src": "media/images/historia/rio-lancha.jpg",
+            "title": "Lanchas",
+            "place": "Río Magdalena",
+            "text": "Las lanchas siguen siendo el camino natural entre Mompox y los pueblos del río.",
+            "alt": "Lancha con pasajeros en el río Magdalena",
+            "credit": "Foto: Burkhard Mücke · Wikimedia Commons · CC BY-SA 4.0"
+          },
+          {
+            "id": "ceibas",
+            "thumb": "media/images/de-cerca/ceibas.webp",
+            "src": "media/images/historia/ceiba-albarrada.jpg",
+            "title": "Ceibas",
+            "place": "La Albarrada",
+            "text": "Ceibas enormes dan sombra al paseo junto al río.",
+            "alt": "Ceiba centenaria junto al río",
+            "credit": "Foto vía Wikimedia Commons · CC BY-SA"
+          }
+        ]
       },
       {
-        "lugar": "san-francisco",
-        "cat": "templos",
-        "historia": "Su primera construcción es de 1564, y el convento lo fundó fray Francisco Gonzaga en 1580.",
-        "dato": "Se considera la más antigua de las iglesias de Mompox.",
-        "visita": "15–20 min"
+        "id": "oficios",
+        "title": "Oficios",
+        "text": "Filigrana, pintura y metal hechos a mano.",
+        "lugares": [
+          {
+            "lugar": "tienda-filigrana",
+            "foto": "media/images/filigrana.jpg",
+            "historia": "La filigrana llegó con los orfebres de la Colonia: hilos finísimos de oro y plata tejidos a mano hasta formar una joya.",
+            "dato": "Es un oficio de más de 300 años que se hereda en familia, de generación en generación.",
+            "visita": "20 min"
+          }
+        ],
+        "detalles": [
+          {
+            "id": "filigrana",
+            "thumb": "media/images/de-cerca/filigrana.webp",
+            "src": "media/images/jazz/fotos/feria-filigrana.webp",
+            "title": "Filigrana",
+            "place": "Feria artesanal",
+            "text": "Hilos finísimos de plata y oro trabajados a mano: la joyería que identifica a Mompox.",
+            "alt": "Artesana muestra un collar de filigrana",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          },
+          {
+            "id": "saxofon",
+            "thumb": "media/images/de-cerca/saxofon.webp",
+            "src": "media/images/jazz/fotos/sax-dia.webp",
+            "title": "Hierro y oro",
+            "place": "Plaza de San Francisco",
+            "text": "Un saxofón de filigrana recuerda que Mompox es tierra de jazz todo el año.",
+            "alt": "Monumento al saxofón de filigrana dorada",
+            "credit": "Foto vía Instagram (@mompoxretro, @okitrujillo)"
+          },
+          {
+            "id": "pintura",
+            "thumb": "media/images/de-cerca/pintura.webp",
+            "src": "media/images/jazz/fotos/feria-pintados.webp",
+            "title": "Pintura popular",
+            "place": "Feria artesanal",
+            "text": "Bolsos pintados a mano con vírgenes, peces e iglesias momposinas.",
+            "alt": "Bolso pintado a mano con la imagen de una virgen",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          }
+        ]
       },
       {
-        "lugar": "santo-domingo",
-        "cat": "templos",
-        "historia": "Templo colonial en el camino hacia el cementerio, con retablos dorados y la imagen de San Luis Beltrán.",
-        "dato": "Junto a la iglesia original funcionó el Tribunal del Santo Oficio de la Inquisición, destruido en la época de la Independencia.",
-        "visita": "15–20 min"
-      },
-      {
-        "lugar": "san-juan-de-dios",
-        "cat": "templos",
-        "historia": "Fundada en 1550, perteneció al hospital vecino, que desde 1663 administró la orden de los Hermanos Hospitalarios.",
-        "dato": "Su hospital se considera el más antiguo de América que sigue funcionando en su edificio original.",
-        "visita": "15–20 min"
-      },
-      {
-        "lugar": "capilla-cementerio",
-        "cat": "templos",
-        "mapa": "cementerio",
-        "historia": "Está en el centro del cementerio, rodeada por muros de bóvedas blancas que llegan a apilarse de seis en seis.",
-        "dato": "Los gatos del cementerio se refugian en ella cuando llueve o el sol aprieta.",
-        "visita": "10 min",
-        "momento": "En la tarde"
-      },
-      {
-        "lugar": "albarrada",
-        "cat": "rio",
-        "foto": "media/images/hero/hero-06-albarrada-rio.webp",
-        "historia": "Es el muro que desde hace siglos protege a la ciudad de las crecientes del Magdalena, y hoy es su paseo frente al río.",
-        "dato": "Con la ola invernal de 2010, el Magdalena se llevó parte de los muros que llevaban cuatro siglos conteniendo el río.",
-        "visita": "Sin prisa",
-        "momento": "Al atardecer"
-      },
-      {
-        "lugar": "cienaga-pijino",
-        "cat": "rio",
-        "ilus": "media/illustrations/garza.webp",
-        "historia": "Humedal río abajo que se recorre en lancha, entre aves acuáticas, iguanas y monos aulladores.",
-        "dato": "El regreso suele coincidir con la puesta de sol sobre el Magdalena.",
-        "visita": "Unas 2 h",
-        "momento": "En la tarde"
-      },
-      {
-        "lugar": "piedra-bolivar",
-        "cat": "memoria",
-        "historia": "Recuerda las llegadas y salidas de Simón Bolívar. En 1812 reclutó aquí cerca de 400 momposinos para la Campaña Admirable.",
-        "dato": "La piedra guarda la bitácora de las ocho visitas del Libertador a Mompox.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "estatua-bolivar",
-        "cat": "memoria",
-        "historia": "Estatua del Libertador en el Parque Bolívar, con la inscripción «Mompox a Bolívar».",
-        "dato": "Cada 6 de agosto, el desfile por la independencia termina frente al monumento a Bolívar con honores militares y una ofrenda floral.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "cruz-libertad",
-        "cat": "memoria",
-        "historia": "En esta plaza los momposinos se reunieron el 6 de agosto de 1810 para declarar la independencia absoluta de España, al grito de «Ser libres o morir».",
-        "dato": "La bandera de Mompox, roja con una cruz blanca en el centro, viene de ese mismo año 1810.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "portales-marquesa",
-        "cat": "memoria",
-        "historia": "Dos casonas de finales del siglo XVII con patios interiores: en una vivió la marquesa de Torre Hoyos y en la otra el marqués de Santa Coa.",
-        "dato": "En su paso por Mompox, Alexander von Humboldt se alojó en una casa de estos portales.",
-        "visita": "10 min"
-      },
-      {
-        "lugar": "cementerio",
-        "cat": "memoria",
-        "historia": "Cementerio colonial de tumbas blancas, mausoleos y símbolos masones, donde reposan familias históricas del pueblo.",
-        "dato": "Decenas de gatos «cuidan» sus tumbas. Empezaron a llegar tras la muerte de un joven al que en el pueblo llamaban «El Gato».",
-        "visita": "30–45 min",
-        "momento": "En la tarde"
-      },
-      {
-        "lugar": "casa-cultura",
-        "cat": "memoria",
-        "historia": "Casona sobre la Calle Real del Medio con exposiciones sobre la historia de Mompox y su agenda cultural.",
-        "dato": "La Calle Real del Medio es una de las tres calles paralelas al río sobre las que se trazó la ciudad.",
-        "visita": "30 min"
-      },
-      {
-        "lugar": "tienda-filigrana",
-        "cat": "oficios",
-        "foto": "media/images/filigrana.jpg",
-        "historia": "La filigrana llegó con los orfebres de la Colonia: hilos finísimos de oro y plata tejidos a mano hasta formar una joya.",
-        "dato": "Es un oficio de más de 300 años que se hereda en familia, de generación en generación.",
-        "visita": "20 min"
+        "id": "fiestas",
+        "title": "Fiestas",
+        "text": "Semana Santa y Festival de Jazz.",
+        "lugares": [],
+        "detalles": [
+          {
+            "id": "pasos",
+            "thumb": "media/images/de-cerca/pasos.webp",
+            "src": "media/images/semana-santa/hero-pasos-noche.webp",
+            "title": "Pasos",
+            "place": "Semana Santa",
+            "text": "Las imágenes salen de noche en andas, entre flores y faroles, durante las procesiones.",
+            "alt": "Paso de Semana Santa con la imagen de una virgen",
+            "credit": ""
+          },
+          {
+            "id": "palio",
+            "thumb": "media/images/de-cerca/palio.webp",
+            "src": "media/images/semana-santa/pasos/palio.webp",
+            "title": "Palio",
+            "place": "Procesiones de Semana Santa",
+            "text": "Dosel de terciopelo morado bordado en oro que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto.",
+            "alt": "Nazarenos de blanco y morado llevan sobre varas un palio de terciopelo bordado en oro",
+            "credit": ""
+          },
+          {
+            "id": "nazareno",
+            "thumb": "media/images/de-cerca/nazareno.webp",
+            "src": "media/images/semana-santa/pasos/nazareno.webp",
+            "title": "El Pae Jesús",
+            "place": "Nuestro Padre Jesús Nazareno",
+            "text": "Jesús cargando la cruz rumbo al Calvario, entre flores y faroles. Es una de las imágenes más veneradas del pueblo.",
+            "alt": "Paso de Jesús Nazareno con túnica morada bordada, rodeado de flores y faroles encendidos",
+            "credit": ""
+          },
+          {
+            "id": "velas",
+            "thumb": "media/images/de-cerca/velas.webp",
+            "src": "media/images/semana-santa.jpg",
+            "title": "Velas",
+            "place": "Procesión nocturna",
+            "text": "De noche, los nazarenos vestidos de blanco acompañan los pasos con velas encendidas por las calles empedradas.",
+            "alt": "Nazarenos de blanco con velas encendidas detrás de un paso adornado con flores, de noche",
+            "credit": ""
+          },
+          {
+            "id": "polleras",
+            "thumb": "media/images/de-cerca/polleras.webp",
+            "src": "media/images/jazz/fotos/rio-pollera.webp",
+            "title": "Polleras",
+            "place": "Río de Gente",
+            "text": "Los vuelos de cuadros rojos de las comparsas abren el Festival de Jazz por las calles del centro.",
+            "alt": "Bailarinas con polleras de cuadros rojos en el desfile",
+            "credit": "Foto: Alcaldía de Mompox"
+          },
+          {
+            "id": "bailadoras",
+            "thumb": "media/images/de-cerca/bailadoras.webp",
+            "src": "media/images/jazz/fotos/rio-canasta.webp",
+            "title": "Bailadoras",
+            "place": "Río de Gente",
+            "text": "Trajes de cuadros rojos, encajes y flores en el pelo: las bailadoras de las comparsas recorren el centro durante el festival.",
+            "alt": "Dos bailadoras sonrientes con trajes de cuadros rojos y blancos, flores rojas en el pelo y paja sobre la cabeza",
+            "credit": "Foto: Alcaldía de Mompox"
+          },
+          {
+            "id": "contrabajo",
+            "thumb": "media/images/de-cerca/contrabajo.webp",
+            "src": "media/images/jazz/fotos/concierto-cantante.webp",
+            "title": "Contrabajo",
+            "place": "Parque del Jazz",
+            "text": "Cada septiembre, los conciertos del Festival de Jazz llenan el parque.",
+            "alt": "Sélène Saint-Aimé con su contrabajo en el escenario",
+            "credit": "Foto: Icultur · Alcaldía de Mompox"
+          }
+        ]
       }
     ],
     "fuentesTitle": "Fuentes",

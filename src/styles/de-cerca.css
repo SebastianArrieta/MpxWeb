@@ -1,12 +1,13 @@
 /* ===========================================================================
-   Mompox de cerca — square details grouped by time of year, one full-bleed
-   band per group. Each detail opens a viewer with the full photo, its
-   place, a short story and the photo credit.
+   Mompox de cerca — what to see, by section (churches, monuments, river,
+   crafts, festivals). Each section is a mosaic: one large lead tile, photo
+   tiles and text tiles for places that have no photo yet. Every tile opens
+   a viewer with the photo, the story and, for places, visit time and map.
    =========================================================================== */
 
 .de-cerca__head {
-  max-width: 44rem;
-  margin: clamp(1rem, 3vw, 2.5rem) 0 clamp(1.75rem, 4vw, 2.75rem);
+  max-width: 46rem;
+  margin: clamp(1rem, 3vw, 2.5rem) 0 clamp(1.25rem, 3vw, 2rem);
 }
 
 .de-cerca__head h1 {
@@ -22,73 +23,76 @@
   line-height: 1.6;
 }
 
-.detalles__grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(0.5rem, 1.2vw, 0.9rem);
-  margin: 0;
-  padding: 0;
-  list-style: none;
+/* Section index: in-page anchors. */
+.detalles__indice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
 }
 
-/* One full-bleed band per time of year: title column + tiles. */
-.detalles__grupo {
-  --grupo-bg: oklch(94.5% 0.02 84);
-  --grupo-ink: var(--foreground);
-  --grupo-muted: var(--muted-foreground);
-  display: grid;
-  grid-template-columns: minmax(14rem, 17rem) minmax(0, 1fr);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
-  align-items: start;
-  width: 100vw;
-  margin-inline: calc(50% - 50vw);
-  padding: clamp(2.75rem, 6vw, 4.5rem) max(1.25rem, calc((100vw - 1180px) / 2 + 1.25rem));
-  background: var(--grupo-bg);
-  color: var(--grupo-ink);
+.detalles__indice a {
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--foreground);
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease);
 }
 
-.detalles__grupo--ss {
-  --grupo-bg: oklch(24% 0.04 330);
-  --grupo-ink: oklch(93% 0.02 330);
-  --grupo-muted: oklch(78% 0.04 330);
+.detalles__indice a:hover,
+.detalles__indice a:focus-visible {
+  border-color: var(--primary);
+  background: var(--secondary);
 }
 
-.detalles__grupo--jazz {
-  --grupo-bg: oklch(21% 0.025 60);
-  --grupo-ink: oklch(93% 0.03 75);
-  --grupo-muted: oklch(78% 0.05 70);
-}
-
-/* The last band meets the footer with no page-coloured gap. */
-.app-main:has(.de-cerca) {
-  padding-bottom: 0;
-}
-
-.detalles__grupo--ss .detalles__tile,
-.detalles__grupo--jazz .detalles__tile {
-  background: oklch(100% 0 0 / 0.06);
+.detalles__seccion {
+  padding: clamp(2rem, 4.5vw, 3.25rem) 0;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: calc(var(--header-h) + 1rem);
 }
 
 .detalles__intro {
-  position: sticky;
-  top: calc(var(--header-h, 4rem) + 1.5rem);
+  max-width: 40rem;
+  margin-bottom: clamp(1rem, 2.5vw, 1.5rem);
 }
 
 .detalles__intro h2 {
-  margin: 0 0 0.75rem;
-  font: 600 clamp(1.9rem, 3.2vw, 2.6rem)/1.05 var(--font-serif);
+  margin: 0 0 0.4rem;
+  font: 600 clamp(2rem, 3.6vw, 2.8rem)/1.05 var(--font-serif);
   letter-spacing: -0.01em;
 }
 
 .detalles__intro p {
   margin: 0;
-  color: var(--grupo-muted);
+  color: var(--muted-foreground);
   line-height: 1.6;
 }
 
-.detalles__grupo--ss .detalles__tile:focus-visible,
-.detalles__grupo--jazz .detalles__tile:focus-visible {
-  outline-color: var(--grupo-ink);
+/* Mosaic: five columns; the lead tile spans two by two. */
+.detalles__grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: clamp(0.5rem, 1vw, 0.75rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detalles__lead {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.detalles__lead .detalles__tile {
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.detalles__lead .detalles__name {
+  font-size: clamp(1.5rem, 2.8vw, 2.3rem);
 }
 
 .detalles__tile {
@@ -132,13 +136,86 @@
 
 .detalles__name {
   position: absolute;
-  left: 0.9rem;
-  right: 0.9rem;
-  bottom: 0.75rem;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0.7rem;
   z-index: 1;
   color: oklch(98% 0.01 80);
-  font: 600 clamp(1.15rem, 2vw, 1.6rem)/1.1 var(--font-serif);
+  font: 600 clamp(1.05rem, 1.7vw, 1.4rem)/1.1 var(--font-serif);
   text-align: left;
+}
+
+.detalles__name small {
+  display: block;
+  margin-bottom: 0.2rem;
+  font: 700 0.68rem/1 var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+/* Text tiles: places without a photo show their fun fact instead. */
+.detalles__tile--texto {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 0.45rem;
+  padding: clamp(0.8rem, 1.4vw, 1.1rem);
+  color: var(--foreground);
+  text-align: left;
+  transition: filter 0.2s var(--ease);
+}
+
+.detalles__tile--t0 { background: oklch(93.5% 0.03 80); }
+.detalles__tile--t1 { background: oklch(90% 0.04 75); }
+.detalles__tile--t2 { background: oklch(95.5% 0.022 85); }
+
+.detalles__tile--texto::after {
+  display: none;
+}
+
+.detalles__tile--texto:hover {
+  filter: brightness(0.97);
+}
+
+.detalles__tile--texto .detalles__name {
+  position: static;
+  order: -1;
+  margin-top: auto;
+  color: var(--foreground);
+}
+
+.detalles__tile--texto .detalles__name small {
+  color: var(--muted-foreground);
+  opacity: 1;
+}
+
+.detalles__dato {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--muted-foreground);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
+
+.de-cerca__fuentes {
+  padding: clamp(2rem, 4vw, 3rem) 0 0;
+  border-top: 1px solid var(--border);
+}
+
+.de-cerca__fuentes h2 {
+  margin: 0 0 0.75rem;
+  font: 600 1.4rem var(--font-serif);
+}
+
+.de-cerca__fuentes ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted-foreground);
+  font-size: 0.92rem;
+  line-height: 1.7;
 }
 
 /* Viewer ------------------------------------------------------------------ */
@@ -203,6 +280,53 @@
   line-height: 1.65;
 }
 
+.detalles__k {
+  margin: 1.1rem 0 0.3rem;
+  color: oklch(80% 0.1 70);
+  font: 700 0.72rem/1 var(--font-sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.detalles__datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.75rem;
+  margin: 1rem 0;
+}
+
+.detalles__datos dt {
+  color: oklch(75% 0.015 80);
+  font-size: 0.8rem;
+}
+
+.detalles__datos dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.detalles__mapa {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  color: oklch(82% 0.11 70);
+  font-weight: 700;
+}
+
+/* A place without a photo: the viewer shows the text alone. */
+.detalles__frame--texto {
+  grid-template-columns: minmax(0, 1fr);
+  width: min(42rem, 100%);
+  padding: clamp(1.5rem, 4vw, 2.75rem);
+  border: 1px solid oklch(100% 0 0 / 0.1);
+  border-radius: 8px;
+  background: oklch(18% 0.018 55);
+}
+
+.detalles__frame--texto .detalles__close {
+  top: 0.75rem;
+  right: 0.75rem;
+}
+
 .detalles__credit {
   color: oklch(75% 0.015 80);
   font-size: 0.82rem;
@@ -241,13 +365,8 @@
 }
 
 @media (max-width: 860px) {
-  .detalles__grupo {
-    grid-template-columns: 1fr;
-  }
-
-  .detalles__intro {
-    position: static;
-    max-width: 34rem;
+  .detalles__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .detalles__frame {
@@ -272,6 +391,10 @@
   .detalles__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .detalles__dato {
+    -webkit-line-clamp: 3;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -286,5 +409,10 @@
 
   .detalles__visor {
     animation: none;
+  }
+
+  .detalles__indice a,
+  .detalles__tile--texto {
+    transition: none;
   }
 }

@@ -8,7 +8,6 @@ import QueVer from './pages/QueVer'
 import Tours from './pages/Tours'
 import Contacto from './pages/Contacto'
 import Historia from './pages/Historia'
-import Galeria from './pages/Galeria'
 import ComoLlegar from './pages/ComoLlegar'
 import Itinerarios from './pages/Itinerarios'
 import EventoDetalle from './pages/EventoDetalle'
@@ -42,7 +41,7 @@ const pages = (
     />
     <Route path="tours" element={<Tours />} />
     <Route path="cruceros" element={<Cruceros />} />
-    <Route path="galeria" element={<Galeria />} />
+    <Route path="galeria" element={<QueVer />} />
     <Route path="como-llegar" element={<ComoLlegar />} />
     <Route path="itinerarios" element={<Itinerarios />} />
     <Route path="guia-practica" element={<GuiaPractica />} />
