@@ -8,8 +8,8 @@
   "nazareno": "media/images/semana-santa/pasos/nazareno.webp",
   "jesus-cautivo": "media/images/semana-santa/pasos/jesus-cautivo.webp",
   "alumbrado-cementerio": "media/images/semana-santa/pasos/alumbrado-cementerio.webp",
-  "ecce-homo": "",
-  "angustias": "",
+  "ecce-homo": "media/images/semana-santa/pasos/ecce-homo.webp",
+  "angustias": "media/images/semana-santa/pasos/angustias.webp",
   "cena": "",
   "cruz-de-mompox": "",
   "huerto": "",
@@ -24,7 +24,8 @@
   "san-juan": "",
   "veronica-magdalena": "",
   "dolorosa": "",
-  "santo-sepulcro": "",
-  "soledad": "",
-  "resucitado": ""
+  "santo-sepulcro": "media/images/semana-santa/pasos/santo-sepulcro.webp",
+  "soledad": "media/images/semana-santa/pasos/soledad.webp",
+  "resucitado": "",
+  "nazareno-pascua": "media/images/semana-santa/pasos/nazareno-pascua.webp"
 }
