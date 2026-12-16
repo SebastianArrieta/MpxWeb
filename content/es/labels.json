@@ -521,8 +521,10 @@
     "eyebrow": "Planea tu viaje · Río Magdalena",
     "title": "Cruceros fluviales a Mompox",
     "tagline": "Nuevos cruceros de turismo navegan el río Magdalena y Mompox aparece como escala en sus itinerarios. Esta página reúne solo lo esencial para ubicarte; el detalle lo da el operador.",
-    "heroAlt": "El río Magdalena a la altura de Mompox",
-    "heroCaption": "Imagen de contexto: el río Magdalena. No es una fotografía de los cruceros.",
+    "heroAlt": "El crucero fluvial AmaMagdalena junto a la ribera del Magdalena, observado por visitantes",
+    "heroCaption": "Fotografía del AmaMagdalena junto a la ribera del río.",
+    "fotoSello": "Río Magdalena · Colombia",
+    "fotoTitulo": "El río, de cerca",
     "datosTitle": "El crucero en breve",
     "datos": [
       { "k": "Operador", "v": "AmaWaterways" },
@@ -535,6 +537,14 @@
       { "etiqueta": "Día 4", "texto": "Mompox figura como escala del itinerario." },
       { "etiqueta": "Día 5", "texto": "Jornada de navegación panorámica en Mompox." }
     ],
+    "ilustracionesTitulo": "Ilustraciones del crucero y Mompox",
+    "ilustraciones": [
+      { "id": "barco", "alt": "Ilustración de un barco fluvial navegando", "texto": "Una travesía por el río" },
+      { "id": "cubierta", "alt": "Ilustración de la cubierta abierta del crucero", "texto": "La vida a bordo" },
+      { "id": "mompox", "alt": "Ilustración del crucero frente al centro histórico de Mompox", "texto": "Mompox desde el agua" }
+    ],
+    "vistaAlt": "Viñeta ilustrada del crucero navegando frente al centro histórico de Mompox",
+    "vistaCaption": "La llegada al pueblo es parte del recorrido.",
     "tierra": "¿Buscas actividades en tierra? Están en",
     "toursLink": "Tours",
     "confirmaTitle": "Confirma itinerario y condiciones",

@@ -34,29 +34,42 @@ export default function Cruceros() {
           </dl>
         </div>
 
-        <figure className="rc-hero__figure">
-          <img src={mediaUrl('media/images/rio-magdalena.jpg')} alt={l.heroAlt} width="2560" height="1440" />
-          <figcaption>{l.heroCaption}</figcaption>
+        <figure className="rc-hero__figure cr-photo">
+          <img src={mediaUrl('media/images/amamagdalena-mompox.png')} alt={l.heroAlt} width="2000" height="1125" />
+          <span className="cr-photo__stamp">{l.fotoSello}</span>
+          <figcaption><strong>{l.fotoTitulo}</strong><span>{l.heroCaption}</span></figcaption>
         </figure>
       </header>
 
       {/* 2 · Mompox como escala */}
       <Reveal>
-        <section className="rc-section" aria-labelledby="cr-stop-title">
-          <h2 id="cr-stop-title" className="rc-section__title">{l.escalaTitle}</h2>
-          <p className="rc-section__lead">{l.escalaLead}</p>
-          <ol className="cr-stops">
-            {l.escala.map((s) => (
-              <li key={s.etiqueta} className="cr-stop">
-                <span className="cr-stop__day">{s.etiqueta}</span>
-                <span className="cr-stop__text">{s.texto}</span>
-              </li>
+        <section className="rc-section cr-route" aria-labelledby="cr-stop-title">
+          <div className="cr-route__copy">
+            <h2 id="cr-stop-title" className="rc-section__title">{l.escalaTitle}</h2>
+            <p className="rc-section__lead">{l.escalaLead}</p>
+            <ol className="cr-stops">
+              {l.escala.map((s) => (
+                <li key={s.etiqueta} className="cr-stop">
+                  <span className="cr-stop__day">{s.etiqueta}</span>
+                  <span className="cr-stop__text">{s.texto}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="cr-land">
+              {l.tierra}{' '}
+              <Link to="/tours" className="cr-land__link">{l.toursLink}</Link>.
+            </p>
+          </div>
+          <div className="cr-vignettes" aria-label={l.ilustracionesTitulo}>
+            {l.ilustraciones.map((item) => (
+              <figure className={`cr-vignette cr-vignette--${item.id}`} key={item.id}>
+                <div className="cr-vignette__crop">
+                  <img src={mediaUrl('media/illustrations/crucero-magdalena.jpg')} alt={item.alt} loading="lazy" />
+                </div>
+                <figcaption>{item.texto}</figcaption>
+              </figure>
             ))}
-          </ol>
-          <p className="cr-land">
-            {l.tierra}{' '}
-            <Link to="/tours" className="cr-land__link">{l.toursLink}</Link>.
-          </p>
+          </div>
         </section>
       </Reveal>
 
@@ -65,13 +78,21 @@ export default function Cruceros() {
         <h2 id="cr-confirm-title" className="rc-section__title">{l.confirmaTitle}</h2>
         <p className="rc-section__lead">{l.confirma}</p>
 
-        <aside className="rc-notice cr-notice">
-          <h3 className="rc-notice__title">{l.avisoTitle}</h3>
-          <p>{l.aviso}</p>
-          <p className="cr-notice__report">
-            <strong className="cr-notice__tag">{l.reporteEtiqueta}</strong> {l.reporte}
-          </p>
-        </aside>
+        <div className="cr-confirm__grid">
+          <aside className="rc-notice cr-notice">
+            <h3 className="rc-notice__title">{l.avisoTitle}</h3>
+            <p>{l.aviso}</p>
+            <p className="cr-notice__report">
+              <strong className="cr-notice__tag">{l.reporteEtiqueta}</strong> {l.reporte}
+            </p>
+          </aside>
+          <figure className="cr-mompox-sketch">
+            <div className="cr-vignette__crop cr-vignette__crop--town">
+              <img src={mediaUrl('media/illustrations/crucero-magdalena.jpg')} alt={l.vistaAlt} loading="lazy" />
+            </div>
+            <figcaption>{l.vistaCaption}</figcaption>
+          </figure>
+        </div>
 
       </section>
 

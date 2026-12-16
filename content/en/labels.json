@@ -521,8 +521,10 @@
     "eyebrow": "Plan your trip · Magdalena River",
     "title": "River cruises to Mompox",
     "tagline": "New tourist cruises sail the Magdalena River and Mompox appears as a stop on their itineraries. This page only gathers the essentials; the operator has the details.",
-    "heroAlt": "The Magdalena River near Mompox",
-    "heroCaption": "Context image: the Magdalena River. Not a photograph of the cruises.",
+    "heroAlt": "The AmaMagdalena river cruise beside the Magdalena riverbank, watched by visitors",
+    "heroCaption": "The AmaMagdalena beside the riverbank.",
+    "fotoSello": "Magdalena River · Colombia",
+    "fotoTitulo": "The river, up close",
     "datosTitle": "The cruise at a glance",
     "datos": [
       { "k": "Operator", "v": "AmaWaterways" },
@@ -535,6 +537,14 @@
       { "etiqueta": "Day 4", "texto": "Mompox is listed as a stop on the itinerary." },
       { "etiqueta": "Day 5", "texto": "A day of scenic sailing at Mompox." }
     ],
+    "ilustracionesTitulo": "Illustrations of the cruise and Mompox",
+    "ilustraciones": [
+      { "id": "barco", "alt": "Illustration of a river ship sailing", "texto": "A journey along the river" },
+      { "id": "cubierta", "alt": "Illustration of the cruise ship's open deck", "texto": "Life on board" },
+      { "id": "mompox", "alt": "Illustration of the cruise ship beside Mompox's historic center", "texto": "Mompox from the water" }
+    ],
+    "vistaAlt": "Illustrated vignette of the cruise ship sailing past Mompox's historic center",
+    "vistaCaption": "Arriving in town is part of the journey.",
     "tierra": "Looking for activities on land? They are in",
     "toursLink": "Tours",
     "confirmaTitle": "Confirm itinerary and conditions",
