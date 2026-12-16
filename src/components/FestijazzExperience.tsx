@@ -287,6 +287,7 @@ function playMotifWithContext(ctx: AudioContext, id: string) {
 export default function FestijazzExperience() {
   const { labels } = useApp()
   const event = labels.festivalJazz
+  const posters = event.afiches
   const ensemble =
     'ensemble' in event
       ? (event as typeof event & { ensemble?: EnsembleData }).ensemble
@@ -296,6 +297,7 @@ export default function FestijazzExperience() {
   const [finePointer, setFinePointer] = useState(hasFinePointer)
   const [notes, setNotes] = useState<CursorNote[]>([])
   const [playingId, setPlayingId] = useState<string | null>(null)
+  const postersRef = useRef<HTMLDivElement | null>(null)
 
   const noteIdRef = useRef(0)
   const glyphIdxRef = useRef(0)
@@ -723,19 +725,54 @@ export default function FestijazzExperience() {
 
           <div className="jazz-program__grid">
             {event.escenarios.map((stage, i) => (
-              <Reveal key={stage} delay={i * 0.08}>
+              <Reveal key={stage.title} delay={i * 0.08}>
                 <article className="jazz-stage-card">
-                  <span className="jazz-stage-card__roman" aria-hidden="true">
-                    {ROMAN[i] ?? String(i + 1)}
-                  </span>
-                  <h3>{stage}</h3>
-                  <p>{event.escenariosStub}</p>
+                  <span className="jazz-stage-card__roman" aria-hidden="true">{ROMAN[i] ?? String(i + 1)}</span>
+                  <h3>{stage.title}</h3>
+                  <p>{stage.text}</p>
                 </article>
               </Reveal>
             ))}
           </div>
+          <p className="jazz-program__note">{event.notaPrograma}</p>
+          <nav className="jazz-program__sources" aria-label={event.fuentesProgramaLabel}>
+            {event.fuentesPrograma.map((source) => (
+              <a key={source.url} href={source.url} target="_blank" rel="noreferrer">{source.label}</a>
+            ))}
+          </nav>
         </div>
       </section>
+
+      {posters.items.length > 0 && (
+        <section className="jazz-posters" aria-labelledby="jazz-posters-title">
+          <div className="jazz-posters__head">
+            <div>
+              <p className="page-header__eyebrow">{posters.eyebrow}</p>
+              <h2 id="jazz-posters-title">{posters.title}</h2>
+              <p>{posters.intro}</p>
+            </div>
+            <div className="jazz-posters__controls">
+              <span>{posters.hint}</span>
+              <button type="button" onClick={() => postersRef.current?.scrollBy({ left: -300, behavior: reduced ? 'auto' : 'smooth' })} aria-label={posters.prev}>←</button>
+              <button type="button" onClick={() => postersRef.current?.scrollBy({ left: 300, behavior: reduced ? 'auto' : 'smooth' })} aria-label={posters.next}>→</button>
+            </div>
+          </div>
+          <div className="jazz-posters__viewport" ref={postersRef} tabIndex={0} role="region" aria-roledescription="carousel" aria-labelledby="jazz-posters-title">
+            <div className="jazz-posters__track">
+              {posters.items.map((poster) => (
+                <figure className="jazz-poster" key={poster.year}>
+                  <a className="jazz-poster__image" href={mediaUrl(poster.src)} target="_blank" rel="noreferrer" aria-label={`${poster.label} — ${event.afiches.openLabel}`}>
+                    <img src={mediaUrl(poster.src)} alt={poster.label} loading="lazy" decoding="async" />
+                    <span aria-hidden="true">↗</span>
+                  </a>
+                  <figcaption><strong>{poster.label}</strong><span>{poster.credit}</span><a href={poster.url} target="_blank" rel="noreferrer">{posters.sourceLabel}</a></figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+          <p className="jazz-posters__sources">{posters.fuentes}</p>
+        </section>
+      )}
 
       <div className="jazz-pass-band">
         <img
