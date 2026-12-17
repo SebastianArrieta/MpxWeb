@@ -1304,11 +1304,16 @@
     "programaIntro": "In Mompox, Holy Week starts earlier than in the rest of the country: it begins on Jueves de Dolores and ends on Easter Monday. These are the days and the pasos (processional floats) that go out in each procession:",
     "programaPasosLabel": "Floats (pasos)",
     "programaDiasLabel": "Days of Holy Week",
+    "programaUnPaso": "1 float",
+    "programaVariosPasos": "{n} floats",
+    "programaDiaAnterior": "Previous day",
+    "programaDiaSiguiente": "Next day",
     "programa": [
       {
         "dia": "Jueves de Dolores",
         "texto": "Mompox Holy Week opens with the Paso Robao procession (also called the Despedimento), which recalls an event from colonial times. It is marched all night long.",
         "recorrido": "Leaves San Francisco at midnight and returns at dawn.",
+        "pascua": -10,
         "pasos": [
           {
             "id": "paso-robado",
@@ -1326,6 +1331,7 @@
         "dia": "Viernes de Dolores",
         "texto": "Stations of the Cross and the Procession of the Encounter.",
         "recorrido": "Atrium of the Immaculate Conception, at nightfall.",
+        "pascua": -9,
         "pasos": [
           {
             "id": "el-encuentro",
@@ -1338,6 +1344,7 @@
         "dia": "Sábado de Dolores",
         "texto": "Procession of Our Lady of Tears and the Fallen Jesus.",
         "recorrido": "",
+        "pascua": -8,
         "pasos": [
           {
             "id": "lagrimas",
@@ -1355,6 +1362,7 @@
         "dia": "Palm Sunday",
         "texto": "Blessing of the palms and the Procession of the Donkey (Burrito), recalling Jesus’ entry into Jerusalem.",
         "recorrido": "From Santa Bárbara to the Immaculate Conception, in the morning.",
+        "pascua": -7,
         "pasos": [
           {
             "id": "burrito",
@@ -1367,6 +1375,7 @@
         "dia": "Holy Monday",
         "texto": "Procession of Our Father Jesus of Nazareth, the “Pae Jesús”, one of the town’s most beloved images.",
         "recorrido": "At nightfall.",
+        "pascua": -6,
         "pasos": [
           {
             "id": "nazareno",
@@ -1379,6 +1388,7 @@
         "dia": "Holy Tuesday",
         "texto": "Procession of the Holy Ecce Homo and Our Lady of Sorrows (Las Angustias), under the Holy Canopy.",
         "recorrido": "From the Immaculate Conception to Santo Domingo, at nightfall.",
+        "pascua": -5,
         "pasos": [
           {
             "id": "ecce-homo",
@@ -1396,6 +1406,7 @@
         "dia": "Holy Wednesday",
         "texto": "In the morning the procession of Jesús Cautivo goes out. At dusk, the people of Mompox go to the cemetery in their best clothes, with flowers, candles and music for the lighting of the graves and the serenade to the dead. At night there is a nazareno bugler contest, and the Holy Thursday pasos are displayed at San Francisco.",
         "recorrido": "Jesús Cautivo in the morning; cemetery lighting at dusk.",
+        "pascua": -4,
         "pasos": [
           {"id": "jesus-cautivo", "nombre": "Jesús Cautivo", "descripcion": "Jesus as a prisoner, with bound hands and a white tunic. His procession goes out on the morning of Holy Wednesday; in the photo, in front of the cemetery chapel."},
           {"id": "alumbrado-cementerio", "nombre": "Cemetery lighting", "descripcion": "At dusk, families fill the cemetery with candles, flowers and music to keep their dead company. It is one of the most unusual nights of Mompox's Holy Week."}
@@ -1405,6 +1416,7 @@
         "dia": "Maundy Thursday",
         "texto": "The Passion procession: fourteen floats marched all night, on a route that lasts eight to nine hours. The Last Supper, the heaviest float, is not marched: the bearers carry it at a trot.",
         "recorrido": "From San Francisco to Santa Bárbara: it leaves at nightfall and enters in the early hours.",
+        "pascua": -3,
         "pasos": [
           {
             "id": "cena",
@@ -1482,6 +1494,7 @@
         "dia": "Good Friday",
         "texto": "Sermon of the Seven Last Words in San Agustín and, as evening falls, the Holy Sepulchre procession, the most solemn of the year. Carrying the Sepulchre takes about sixty Nazarenes.",
         "recorrido": "From San Agustín to San Francisco, stopping first at San Juan de Dios.",
+        "pascua": -2,
         "pasos": [
           {
             "id": "santo-sepulcro",
@@ -1499,6 +1512,7 @@
         "dia": "Holy Saturday",
         "texto": "Before dawn, the silent procession of Our Lady of Solitude. At night, a serenade to the Holy Sepulchre.",
         "recorrido": "From San Francisco to San Agustín, before dawn.",
+        "pascua": -1,
         "pasos": [
           {
             "id": "soledad",
@@ -1511,6 +1525,7 @@
         "dia": "Easter Sunday",
         "texto": "Procession of the Risen Lord and, in the morning, the Minerva procession (“de Cuadra”), with the Blessed Sacrament.",
         "recorrido": "The Minerva leaves from Santa Bárbara.",
+        "pascua": 0,
         "pasos": [
           {
             "id": "resucitado",
@@ -1523,6 +1538,7 @@
         "dia": "Easter Monday",
         "texto": "Jesus of Nazareth goes out once more and returns to his altar: the last procession of the week.",
         "recorrido": "From San Francisco to the Immaculate Conception, at nightfall.",
+        "pascua": 1,
         "pasos": [
           {
             "id": "nazareno-pascua",
