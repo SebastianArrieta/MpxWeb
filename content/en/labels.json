@@ -1432,14 +1432,14 @@
             "descripcion": "Peter denies knowing Jesus three times before the rooster crows, just as Jesus had foretold."
           },
           {
-            "id": "herodes",
-            "nombre": "Jesus before Herod",
-            "descripcion": "Jesus is brought before King Herod, who mocks him and sends him back to Pilate dressed in a robe."
-          },
-          {
             "id": "caifas",
             "nombre": "Jesus before Caiaphas",
             "descripcion": "Jesus before the high priest Caiaphas and the Sanhedrin, who accuse him of blasphemy."
+          },
+          {
+            "id": "herodes",
+            "nombre": "Jesus before Herod",
+            "descripcion": "Jesus is brought before King Herod, who mocks him and sends him back to Pilate dressed in a robe."
           },
           {
             "id": "columna",
