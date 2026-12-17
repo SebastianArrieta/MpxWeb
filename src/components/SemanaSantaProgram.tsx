@@ -1,8 +1,10 @@
-import { useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
+import { useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type ReactNode } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
 import pasosFotos from '../../content/pasos-fotos.json'
+import Flecha from './Flecha'
+import { dayNumber, easter, shift, today, type Dia } from '../helpers/calendario'
 
 type Paso = {
   id: string
@@ -14,6 +16,8 @@ type ProgramaDia = {
   dia: string
   texto: string
   recorrido: string
+  /** Days from Easter Sunday, so each card can show this year's date. */
+  pascua: number
   pasos: readonly Paso[]
 }
 
@@ -22,18 +26,43 @@ const PASO_FOTOS: Record<string, string> = pasosFotos
 
 const EASE = [0.22, 1, 0.36, 1] as const
 
+/** Cover for days whose pasos have no photo yet. */
+const PORTADA = 'media/images/semana-santa/hero-pasos-noche.webp'
+
+/** The coming Holy Week: this year's, or next year's once Easter Monday has passed. */
+function proximaPascua(hoy: Dia): Dia {
+  const pascua = easter(hoy.y)
+  return dayNumber(hoy) > dayNumber(shift(pascua, 1)) ? easter(hoy.y + 1) : pascua
+}
+
 type Props = {
   colophon: string
   rule: ReactNode
 }
 
 export default function SemanaSantaProgram({ colophon, rule }: Props) {
-  const { labels } = useApp()
+  const { labels, lang } = useApp()
   const event = labels.semanaSanta
   const dias = event.programa as readonly ProgramaDia[]
   const reduce = useReducedMotion()
 
-  const [active, setActive] = useState(0)
+  const hoy = useMemo(today, [])
+  const pascua = useMemo(() => proximaPascua(hoy), [hoy])
+  const fechas = useMemo(() => {
+    const locale = lang === 'en' ? 'en-US' : 'es-CO'
+    const part = (opts: Intl.DateTimeFormatOptions, date: Date) =>
+      new Intl.DateTimeFormat(locale, { ...opts, timeZone: 'UTC' }).format(date).replace('.', '')
+    return dias.map((d) => {
+      const f = shift(pascua, d.pascua)
+      const date = new Date(Date.UTC(f.y, f.m, f.d))
+      const dia = part({ weekday: 'short' }, date)
+      const mes = part({ month: 'short' }, date)
+      return { dn: dayNumber(f), texto: lang === 'en' ? `${dia} ${mes} ${f.d}` : `${dia} ${f.d} ${mes}` }
+    })
+  }, [dias, pascua, lang])
+
+  // During Holy Week, open on today's procession.
+  const [active, setActive] = useState(() => Math.max(0, fechas.findIndex((f) => f.dn === dayNumber(hoy))))
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
 
   const total = dias.length
@@ -117,25 +146,59 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
       <div className="sse-stage">
         <div className="sse-days">
           <div className="sse-days__strip" role="tablist" aria-label={event.programaDiasLabel}>
-            {dias.map((d, i) => (
-              <button
-                key={d.dia}
-                ref={(el) => {
-                  tabRefs.current[i] = el
-                }}
-                type="button"
-                role="tab"
-                id={`sse-tab-${i}`}
-                aria-selected={i === active}
-                aria-controls="sse-panel"
-                tabIndex={i === active ? 0 : -1}
-                className={`sse-day${i === active ? ' is-active' : ''}`}
-                onClick={() => select(i)}
-                onKeyDown={onTabKeyDown}
-              >
-                {d.dia}
-              </button>
-            ))}
+            {dias.map((d, i) => {
+              const portada = d.pasos.map((p) => PASO_FOTOS[p.id]).find(Boolean) || PORTADA
+              const n = d.pasos.length
+              return (
+                <button
+                  key={d.dia}
+                  ref={(el) => {
+                    tabRefs.current[i] = el
+                  }}
+                  type="button"
+                  role="tab"
+                  id={`sse-tab-${i}`}
+                  aria-selected={i === active}
+                  aria-controls="sse-panel"
+                  tabIndex={i === active ? 0 : -1}
+                  className={`sse-dcard${i === active ? ' is-active' : ''}`}
+                  onClick={() => select(i)}
+                  onKeyDown={onTabKeyDown}
+                >
+                  <img src={mediaUrl(portada)} alt="" loading="lazy" decoding="async" />
+                  <span className="sse-dcard__body">
+                    <small>{fechas[i].texto}</small>
+                    <b>{d.dia}</b>
+                    {n > 0 && (
+                      <i>{n === 1 ? event.programaUnPaso : event.programaVariosPasos.replace('{n}', String(n))}</i>
+                    )}
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+          <div className="sse-days__bar">
+            <button
+              type="button"
+              aria-label={event.programaDiaAnterior}
+              onClick={() => select(active - 1)}
+              disabled={active === 0}
+            >
+              <Flecha dir="izq" plano />
+            </button>
+            <span className="sse-days__dots" aria-hidden="true">
+              {dias.map((d, i) => (
+                <span key={d.dia} className={i === active ? 'is-on' : undefined} />
+              ))}
+            </span>
+            <button
+              type="button"
+              aria-label={event.programaDiaSiguiente}
+              onClick={() => select(active + 1)}
+              disabled={active === total - 1}
+            >
+              <Flecha plano />
+            </button>
           </div>
         </div>
 

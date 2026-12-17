@@ -39,7 +39,7 @@ export function today(): Dia {
   return { y: now.getFullYear(), m: now.getMonth(), d: now.getDate() }
 }
 
-const shift = (base: Dia, days: number): Dia => {
+export const shift = (base: Dia, days: number): Dia => {
   const t = new Date(Date.UTC(base.y, base.m, base.d + days))
   return { y: t.getUTCFullYear(), m: t.getUTCMonth(), d: t.getUTCDate() }
 }

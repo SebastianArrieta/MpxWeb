@@ -1304,11 +1304,16 @@
     "programaIntro": "En Mompox la Semana Santa empieza antes que en el resto del país: arranca el Jueves de Dolores y se despide el Lunes de Pascua. Estos son los días y los pasos que salen en cada procesión:",
     "programaPasosLabel": "Pasos que salen",
     "programaDiasLabel": "Días de la Semana Santa",
+    "programaUnPaso": "1 paso",
+    "programaVariosPasos": "{n} pasos",
+    "programaDiaAnterior": "Día anterior",
+    "programaDiaSiguiente": "Día siguiente",
     "programa": [
       {
         "dia": "Jueves de Dolores",
         "texto": "Arranca la Semana Santa momposina con la procesión del Paso Robao (o del Despedimento), que recuerda un hecho de la época colonial. Se marcha toda la noche.",
         "recorrido": "Sale de San Francisco a la medianoche y regresa al amanecer.",
+        "pascua": -10,
         "pasos": [
           {
             "id": "paso-robado",
@@ -1326,6 +1331,7 @@
         "dia": "Viernes de Dolores",
         "texto": "Santo Viacrucis y procesión del Encuentro.",
         "recorrido": "Atrio de la Inmaculada Concepción, al anochecer.",
+        "pascua": -9,
         "pasos": [
           {
             "id": "el-encuentro",
@@ -1338,6 +1344,7 @@
         "dia": "Sábado de Dolores",
         "texto": "Procesión de Nuestra Señora de las Lágrimas y Jesús Caído.",
         "recorrido": "",
+        "pascua": -8,
         "pasos": [
           {
             "id": "lagrimas",
@@ -1355,6 +1362,7 @@
         "dia": "Domingo de Ramos",
         "texto": "Bendición de los ramos y procesión del Burrito, que recuerda la entrada de Jesús a Jerusalén.",
         "recorrido": "De Santa Bárbara a la Inmaculada Concepción, en la mañana.",
+        "pascua": -7,
         "pasos": [
           {
             "id": "burrito",
@@ -1367,6 +1375,7 @@
         "dia": "Lunes Santo",
         "texto": "Procesión de Nuestro Padre Jesús Nazareno, el «Pae Jesús», una de las imágenes más queridas del pueblo.",
         "recorrido": "Al anochecer.",
+        "pascua": -6,
         "pasos": [
           {
             "id": "nazareno",
@@ -1379,6 +1388,7 @@
         "dia": "Martes Santo",
         "texto": "Procesión del Santo Ecce Homo y Nuestra Señora de las Angustias, bajo el Santo Palio.",
         "recorrido": "De la Inmaculada Concepción a Santo Domingo, al anochecer.",
+        "pascua": -5,
         "pasos": [
           {
             "id": "ecce-homo",
@@ -1396,6 +1406,7 @@
         "dia": "Miércoles Santo",
         "texto": "En la mañana sale la procesión de Jesús Cautivo. Al atardecer, los momposinos van al cementerio con sus mejores galas, flores, velas y música para el alumbrado y la serenata a los difuntos. En la noche, concurso de nazarenos corneteros, y en San Francisco se exhiben los pasos del Jueves Santo.",
         "recorrido": "Jesús Cautivo, en la mañana; alumbrado en el Cementerio, al atardecer.",
+        "pascua": -4,
         "pasos": [
           {"id": "jesus-cautivo", "nombre": "Jesús Cautivo", "descripcion": "Jesús prisionero, con las manos atadas y túnica blanca. Su procesión sale en la mañana del Miércoles Santo; en la foto, frente a la capilla del Cementerio."},
           {"id": "alumbrado-cementerio", "nombre": "Alumbrado del Cementerio", "descripcion": "Al caer la tarde, las familias llenan el Cementerio de velas, flores y música para acompañar a sus difuntos. Es una de las noches más particulares de la Semana Santa momposina."}
@@ -1405,6 +1416,7 @@
         "dia": "Jueves Santo",
         "texto": "La procesión de la Pasión: catorce pasos que se marchan toda la noche, en un recorrido de ocho a nueve horas. La Cena, el paso más pesado, no se marcha: los cargueros lo llevan al trote.",
         "recorrido": "De San Francisco a Santa Bárbara: sale al anochecer y entra de madrugada.",
+        "pascua": -3,
         "pasos": [
           {
             "id": "cena",
@@ -1482,6 +1494,7 @@
         "dia": "Viernes Santo",
         "texto": "Sermón de las Siete Palabras en San Agustín y, al caer la tarde, la procesión del Santo Sepulcro, la más solemne del año. Para cargar el Sepulcro hacen falta unos sesenta nazarenos.",
         "recorrido": "De San Agustín a San Francisco, entrando antes a San Juan de Dios.",
+        "pascua": -2,
         "pasos": [
           {
             "id": "santo-sepulcro",
@@ -1499,6 +1512,7 @@
         "dia": "Sábado Santo",
         "texto": "En la madrugada, la silenciosa procesión de la Soledad de María. En la noche, serenata al Santo Sepulcro.",
         "recorrido": "De San Francisco a San Agustín, de madrugada.",
+        "pascua": -1,
         "pasos": [
           {
             "id": "soledad",
@@ -1511,6 +1525,7 @@
         "dia": "Domingo de Resurrección",
         "texto": "Procesión del Señor Resucitado y, en la mañana, la Procesión de la Minerva o «de Cuadra», con el Santísimo Sacramento.",
         "recorrido": "La Minerva sale de Santa Bárbara.",
+        "pascua": 0,
         "pasos": [
           {
             "id": "resucitado",
@@ -1523,6 +1538,7 @@
         "dia": "Lunes de Pascua",
         "texto": "Jesús Nazareno vuelve a salir y regresa a su altar: es la última procesión de la semana.",
         "recorrido": "De San Francisco a la Inmaculada Concepción, al anochecer.",
+        "pascua": 1,
         "pasos": [
           {
             "id": "nazareno-pascua",
