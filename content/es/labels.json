@@ -1432,14 +1432,14 @@
             "descripcion": "Pedro niega tres veces conocer a Jesús antes de que cante el gallo, tal como Él se lo había anunciado."
           },
           {
-            "id": "herodes",
-            "nombre": "Jesús ante Herodes",
-            "descripcion": "Jesús es llevado ante el rey Herodes, que se burla de Él y lo devuelve a Pilato vestido con un manto."
-          },
-          {
             "id": "caifas",
             "nombre": "Jesús ante Caifás",
             "descripcion": "Jesús ante el sumo sacerdote Caifás y el Sanedrín, que lo acusan de blasfemia."
+          },
+          {
+            "id": "herodes",
+            "nombre": "Jesús ante Herodes",
+            "descripcion": "Jesús es llevado ante el rey Herodes, que se burla de Él y lo devuelve a Pilato vestido con un manto."
           },
           {
             "id": "columna",
