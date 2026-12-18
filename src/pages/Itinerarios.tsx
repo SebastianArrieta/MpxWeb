@@ -4,6 +4,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import placesData from '../../content/places/places.json'
 import Flecha from '../components/Flecha'
+import '../styles/itinerarios.css'
 
 /* Itinerarios — "Plano del caminante"
    Un plano dibujado del centro histórico donde la ruta se traza sobre la

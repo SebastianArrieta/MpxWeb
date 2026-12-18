@@ -1,0 +1,8 @@
+/*
+ * MapLibre overrides. Imported by pages/Mapa.tsx right after maplibre-gl.css:
+ * several rules share MapLibre's specificity, so they must load after it.
+ */
+.maplibregl-map { font: inherit; }
+.maplibregl-ctrl-group { border: 1px solid rgba(42, 33, 28, 0.15); box-shadow: var(--shadow); }
+.maplibregl-ctrl button { width: 34px; height: 34px; }
+.maplibregl-map { background: var(--muted-surface); color: var(--card-foreground); font-family: var(--font-sans); }

@@ -3,6 +3,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Flecha from '../components/Flecha'
+import '../styles/tours.css'
 
 /* Tours — "El tablón del pueblo"
    Como la entrada de una oficina de guías: una pizarra de tiza con las

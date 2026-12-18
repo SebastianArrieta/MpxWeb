@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import * as maplibregl from 'maplibre-gl'
+import 'maplibre-gl/dist/maplibre-gl.css'
+import '../styles/mapa.css'
 // MapLibre calcula la URL de su worker en tiempo de ejecución, así que Vite no
 // lo empaqueta solo: lo importamos como recurso y le damos la URL final.
 import maplibreWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url'

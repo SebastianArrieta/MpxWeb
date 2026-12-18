@@ -1807,3 +1807,16 @@ textarea:focus-visible {
   .hero--cinematic .hero__actions .btn { flex: 1 1 auto; }
   .home__historia .historia-teaser { padding: 1.25rem; }
 }
+
+/* Visually hidden text, shared by Guía práctica and Cómo llegar. */
+.guia-sr {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Placeholder while a lazy page chunk loads (Layout's Suspense). */
+.route-loading { min-height: 100vh; }

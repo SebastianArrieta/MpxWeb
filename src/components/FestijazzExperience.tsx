@@ -11,6 +11,7 @@ import { useApp } from '../context/AppContext'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Flecha from './Flecha'
+import '../styles/festijazz.css'
 
 type CursorNote = {
   id: number

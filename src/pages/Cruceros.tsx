@@ -3,6 +3,8 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Flecha from '../components/Flecha'
+import '../styles/carreras.css'
+import '../styles/cruceros.css'
 
 /* Cruceros fluviales — "Cartel de travesía".
    Un cartel de época en acuarela: el crucero llegando a Mompox como encabezado,

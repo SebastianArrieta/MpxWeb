@@ -1,6 +1,8 @@
 import { useApp } from '../context/AppContext'
 import Reveal from './Reveal'
 import Flecha from './Flecha'
+import '../styles/carreras.css'
+import '../styles/semana-santa-tradiciones.css'
 
 /* Semana Santa — tradiciones (contenido ampliado).
    Secciones editoriales en el mismo lenguaje del "programa impreso" (.ss-*):

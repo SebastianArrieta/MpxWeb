@@ -3,6 +3,7 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import Flecha from '../components/Flecha'
+import '../styles/como-llegar.css'
 
 /* Cómo llegar — "Rumbo a Mompox"
    Ambientada en el camino: poste con letreros verdes de destino, un mapa

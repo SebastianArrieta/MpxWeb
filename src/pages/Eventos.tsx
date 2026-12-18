@@ -3,6 +3,7 @@ import Reveal from '../components/Reveal'
 import DeCerca, { type Fiesta, type Seccion } from '../components/DeCerca'
 import Flecha from '../components/Flecha'
 import CalendarioEventos from '../components/CalendarioEventos'
+import '../styles/carreras.css'
 
 /* Eventos: arriba el calendario mensual con las fechas; debajo un mosaico
    (mismo diseño de Mompox de cerca) con las fiestas, carreras y ferias del

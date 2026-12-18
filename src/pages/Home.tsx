@@ -7,6 +7,8 @@ import Reveal from '../components/Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Filigrana from '../components/Filigrana'
 import Flecha from '../components/Flecha'
+import '../styles/home-editorial.css'
+import '../styles/portada.css'
 
 type HeroSlide = {
   src: string

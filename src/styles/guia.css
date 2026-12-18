@@ -20,14 +20,6 @@
 }
 .guia-page > * { position: relative; }
 
-.guia-sr {
-  position: absolute !important;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-}
 .guia-eyebrow {
   margin: 0 0 0.7rem;
   color: var(--accent-text);

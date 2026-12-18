@@ -1,22 +1,25 @@
-import { lazy, Suspense } from 'react'
+import { lazy } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import ScrollToTop from './components/ScrollToTop'
 import Home from './pages/Home'
-import Eventos from './pages/Eventos'
-import QueVer from './pages/QueVer'
-import Tours from './pages/Tours'
-import Contacto from './pages/Contacto'
-import Historia from './pages/Historia'
-import ComoLlegar from './pages/ComoLlegar'
-import Itinerarios from './pages/Itinerarios'
 import EventoDetalle from './pages/EventoDetalle'
-import Carreras from './pages/Carreras'
-import Midnight from './pages/Midnight'
-import Cruceros from './pages/Cruceros'
 import NotFound from './pages/NotFound'
-import GuiaPractica from './pages/GuiaPractica'
 
+// Home (the usual landing page) and NotFound stay in the main bundle; every
+// other page is its own chunk, with its styles, loaded on first visit. The
+// Suspense boundary that covers them lives in Layout.
+const Eventos = lazy(() => import('./pages/Eventos'))
+const QueVer = lazy(() => import('./pages/QueVer'))
+const Tours = lazy(() => import('./pages/Tours'))
+const Contacto = lazy(() => import('./pages/Contacto'))
+const Historia = lazy(() => import('./pages/Historia'))
+const ComoLlegar = lazy(() => import('./pages/ComoLlegar'))
+const Itinerarios = lazy(() => import('./pages/Itinerarios'))
+const Carreras = lazy(() => import('./pages/Carreras'))
+const Midnight = lazy(() => import('./pages/Midnight'))
+const Cruceros = lazy(() => import('./pages/Cruceros'))
+const GuiaPractica = lazy(() => import('./pages/GuiaPractica'))
 const Mapa = lazy(() => import('./pages/Mapa'))
 
 /**
@@ -33,14 +36,7 @@ const pages = (
     <Route path="carreras" element={<Carreras />} />
     <Route path="mompox-midnight" element={<Midnight />} />
     <Route path="que-ver" element={<QueVer />} />
-    <Route
-      path="mapa"
-      element={
-        <Suspense fallback={<p className="map-loading" role="status">Cargando mapa…</p>}>
-          <Mapa />
-        </Suspense>
-      }
-    />
+    <Route path="mapa" element={<Mapa />} />
     <Route path="tours" element={<Tours />} />
     <Route path="cruceros" element={<Cruceros />} />
     <Route path="galeria" element={<QueVer />} />

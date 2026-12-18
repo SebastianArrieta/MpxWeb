@@ -5,6 +5,7 @@ import { mediaUrl } from '../helpers/mediaUrl'
 import { useApp } from '../context/AppContext'
 import placesData from '../../content/places/places.json'
 import Flecha from './Flecha'
+import '../styles/de-cerca.css'
 
 export type Lugar = {
   lugar: string
