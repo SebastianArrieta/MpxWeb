@@ -5,6 +5,7 @@ import Reveal from '../components/Reveal'
 import SelloViaje from '../components/SelloViaje'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Flecha from '../components/Flecha'
+import '../styles/guia.css'
 
 /* Guía práctica — "Libreta de viaje"
    Ambientada en la preparación del viaje: la cabecera es una postal con

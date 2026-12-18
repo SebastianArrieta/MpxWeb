@@ -1,3 +1,4 @@
+import '../styles/semana-santa.css'
 import {
   useCallback,
   useEffect,

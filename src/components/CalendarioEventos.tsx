@@ -13,6 +13,7 @@ import {
   type Ocurrencia,
   type Proximo,
 } from '../helpers/calendario'
+import '../styles/eventos-calendario.css'
 
 type Vista = { y: number; m: number }
 

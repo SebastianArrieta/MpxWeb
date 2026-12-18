@@ -4,13 +4,13 @@ import {
   useContext,
   useEffect,
   useMemo,
+  useRef,
   useState,
   type ReactNode,
 } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { langFromPath, localizePath, stripLocale } from '../i18n/locale'
 import esLabels from '../../content/es/labels.json'
-import enLabels from '../../content/en/labels.json'
 
 export type Audience = 'visitante' | 'momposino'
 export type Lang = 'es' | 'en'
@@ -18,7 +18,11 @@ export type ContentLabels = typeof esLabels
 
 const AUDIENCE_KEY = 'mpx-audience'
 
-const LABELS_BY_LANG: Record<Lang, ContentLabels> = { es: esLabels, en: enLabels }
+// Spanish ships in the main bundle; English (~145 KB) is its own chunk, loaded
+// only when someone visits /en. Typing the result as ContentLabels keeps the
+// compile-time check that the English file has the same shape as the Spanish.
+const loadEnLabels = (): Promise<ContentLabels> =>
+  import('../../content/en/labels.json').then((m) => m.default)
 
 interface AppContextValue {
   audience: Audience | null
@@ -43,6 +47,28 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const navigate = useNavigate()
   // El idioma lo decide la URL (/en/... = inglés).
   const lang = langFromPath(pathname)
+  const [enLabels, setEnLabels] = useState<ContentLabels | null>(null)
+  const initialLang = useRef(lang)
+
+  useEffect(() => {
+    if (lang !== 'en' || enLabels) return
+    let cancelled = false
+    loadEnLabels()
+      // If the chunk fails (offline, stale deploy), Spanish beats a blank page.
+      .catch(() => esLabels)
+      .then((loaded) => {
+        if (!cancelled) setEnLabels(loaded)
+      })
+    return () => {
+      cancelled = true
+    }
+  }, [lang, enLabels])
+
+  // While English loads: a first visit to /en renders nothing (no Spanish
+  // flash); switching from Spanish keeps the Spanish labels for that moment, so
+  // the app (and any march playing in MiniPlayer) never unmounts.
+  const labels: ContentLabels | null =
+    lang === 'es' ? esLabels : (enLabels ?? (initialLang.current === 'en' ? null : esLabels))
 
   useEffect(() => {
     document.documentElement.setAttribute('data-lang', lang)
@@ -81,10 +107,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
       toggleLang,
       hasChosenAudience: audience !== null,
       visitCount: 0,
-      labels: LABELS_BY_LANG[lang],
+      labels: labels ?? esLabels,
     }),
-    [audience, setAudience, resetAudience, lang, toggleLang],
+    [audience, setAudience, resetAudience, lang, toggleLang, labels],
   )
+
+  if (!labels) return null
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>
 }

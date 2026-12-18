@@ -4,6 +4,7 @@ import { useReducedMotion } from 'motion/react'
 import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
 import Flecha from './Flecha'
+import '../styles/historia-relato.css'
 
 type Line = { kicker: string; text: string; big: boolean }
 type Scene = {

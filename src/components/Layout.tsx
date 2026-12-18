@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import { motion, MotionConfig } from 'motion/react'
 import Header from './Header'
@@ -33,7 +34,10 @@ export default function Layout() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
           >
-            <Outlet />
+            {/* Pages are lazy chunks (App.tsx): hold their space while one loads. */}
+            <Suspense fallback={<div className="route-loading" aria-busy="true" />}>
+              <Outlet />
+            </Suspense>
           </motion.div>
         </main>
         <Footer />

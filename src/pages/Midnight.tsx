@@ -2,6 +2,8 @@ import { Link } from '../components/LocaleLink'
 import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import Flecha from '../components/Flecha'
+import '../styles/carreras.css'
+import '../styles/midnight.css'
 
 /* Mompox Midnight — "Verbena de medianoche".
    Feria nocturna en la Calle del Medio (Corporación Todos por Mompox, 2025) y

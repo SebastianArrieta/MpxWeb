@@ -3,6 +3,8 @@ import { useApp } from '../context/AppContext'
 import Reveal from '../components/Reveal'
 import placesData from '../../content/places/places.json'
 import Flecha from '../components/Flecha'
+import '../styles/carreras.css'
+import '../styles/carreras-noche.css'
 
 /* Carreras — "Mompox corre de noche".
    Mompox 10K (2021, 2022) y Mompox 15K (2024, 2026). Página de archivo: todo
