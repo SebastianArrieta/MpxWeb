@@ -8,24 +8,37 @@ export default function Footer() {
   const profile = isLocal ? labels.audiencia.chipMomposino : labels.audiencia.chipVisitante
   const other = isLocal ? labels.audiencia.chipVisitante : labels.audiencia.chipMomposino
 
-  const discoverLinks = [
-    { to: '/eventos', label: labels.nav.eventos },
-    { to: '/semana-santa', label: labels.nav.semanaSanta },
-    { to: '/festival-jazz', label: labels.nav.festivalJazz },
-    { to: '/carreras', label: labels.nav.carreras },
-    { to: '/mompox-midnight', label: labels.nav.midnight },
-    { to: '/que-ver', label: labels.nav.queVer },
-    { to: '/historia', label: labels.nav.historia },
-  ]
-
-  const planLinks = [
-    { to: '/mapa', label: labels.nav.mapa },
-    { to: '/itinerarios', label: labels.nav.itinerarios },
-    { to: '/como-llegar', label: labels.nav.comoLlegar },
-    { to: '/guia-practica', label: labels.nav.guiaPractica },
-    { to: '/tours', label: labels.nav.tours },
-    { to: '/cruceros', label: labels.nav.cruceros },
-    { to: '/contacto', label: labels.nav.contacto },
+  // Same groups as the header menu, plus the map and contact under planning.
+  const columns = [
+    {
+      title: labels.nav.descubre,
+      links: [
+        { to: '/que-ver', label: labels.nav.queVer },
+        { to: '/historia', label: labels.nav.historia },
+        { to: '/tours', label: labels.nav.tours },
+        { to: '/cruceros', label: labels.nav.cruceros },
+      ],
+    },
+    {
+      title: labels.nav.eventos,
+      links: [
+        { to: '/eventos', label: labels.nav.calendario },
+        { to: '/semana-santa', label: labels.nav.semanaSanta },
+        { to: '/festival-jazz', label: labels.nav.festivalJazz },
+        { to: '/carreras', label: labels.nav.carreras },
+        { to: '/mompox-midnight', label: labels.nav.midnight },
+      ],
+    },
+    {
+      title: labels.nav.planea,
+      links: [
+        { to: '/mapa', label: labels.nav.mapa },
+        { to: '/como-llegar', label: labels.nav.comoLlegar },
+        { to: '/guia-practica', label: labels.nav.guiaPractica },
+        { to: '/itinerarios', label: labels.nav.itinerarios },
+        { to: '/contacto', label: labels.nav.contacto },
+      ],
+    },
   ]
 
   return (
@@ -37,27 +50,18 @@ export default function Footer() {
           <VisitCounter />
         </div>
 
-        <nav className="site-footer__col" aria-label={labels.nav.descubre}>
-          <p className="site-footer__col-title">{labels.nav.descubre}</p>
-          <ul className="site-footer__list">
-            {discoverLinks.map((item) => (
-              <li key={item.to}>
-                <NavLink to={item.to}>{item.label}</NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
-
-        <nav className="site-footer__col" aria-label={labels.nav.planea}>
-          <p className="site-footer__col-title">{labels.nav.planea}</p>
-          <ul className="site-footer__list">
-            {planLinks.map((item) => (
-              <li key={item.to}>
-                <NavLink to={item.to}>{item.label}</NavLink>
-              </li>
-            ))}
-          </ul>
-        </nav>
+        {columns.map((column) => (
+          <nav key={column.title} className="site-footer__col" aria-label={column.title}>
+            <p className="site-footer__col-title">{column.title}</p>
+            <ul className="site-footer__list">
+              {column.links.map((item) => (
+                <li key={item.to}>
+                  <NavLink to={item.to}>{item.label}</NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
 
         <div className="site-footer__connect site-footer__col">
           <p className="site-footer__connect-title site-footer__col-title">{labels.shell.conecta}</p>
