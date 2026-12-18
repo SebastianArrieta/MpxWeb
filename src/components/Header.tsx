@@ -81,20 +81,36 @@ export default function Header() {
     })
   }
 
-  const discover = [
-    { to: '/semana-santa', label: labels.nav.semanaSanta },
-    { to: '/festival-jazz', label: labels.nav.festivalJazz },
-    { to: '/carreras', label: labels.nav.carreras },
-    { to: '/mompox-midnight', label: labels.nav.midnight },
-    { to: '/que-ver', label: labels.nav.queVer },
-    { to: '/historia', label: labels.nav.historia },
-  ]
-  const planning = [
-    { to: '/guia-practica', label: labels.nav.guiaPractica },
-    { to: '/como-llegar', label: labels.nav.comoLlegar },
-    { to: '/itinerarios', label: labels.nav.itinerarios },
-    { to: '/tours', label: labels.nav.tours },
-    { to: '/cruceros', label: labels.nav.cruceros },
+  // One group per visitor question: what is there (all year), when to come
+  // (dated events), and how to organize the trip.
+  const groups = [
+    {
+      label: labels.nav.descubre,
+      items: [
+        { to: '/que-ver', label: labels.nav.queVer },
+        { to: '/historia', label: labels.nav.historia },
+        { to: '/tours', label: labels.nav.tours },
+        { to: '/cruceros', label: labels.nav.cruceros },
+      ],
+    },
+    {
+      label: labels.nav.eventos,
+      items: [
+        { to: '/eventos', label: labels.nav.calendario },
+        { to: '/semana-santa', label: labels.nav.semanaSanta },
+        { to: '/festival-jazz', label: labels.nav.festivalJazz },
+        { to: '/carreras', label: labels.nav.carreras },
+        { to: '/mompox-midnight', label: labels.nav.midnight },
+      ],
+    },
+    {
+      label: labels.nav.planea,
+      items: [
+        { to: '/como-llegar', label: labels.nav.comoLlegar },
+        { to: '/guia-practica', label: labels.nav.guiaPractica },
+        { to: '/itinerarios', label: labels.nav.itinerarios },
+      ],
+    },
   ]
 
   return (
@@ -121,29 +137,18 @@ export default function Header() {
           className={`site-nav${navOpen ? ' is-open' : ''}`}
           aria-label={labels.nav.principal}
         >
-          <details className="site-nav-group" onToggle={handleGroupToggle}>
-            <summary>{labels.nav.descubre}</summary>
-            <div className="site-nav-group__menu">
-              {discover.map((item) => (
-                <NavLink key={item.to} to={item.to} onClick={closeNav}>
-                  {item.label}
-                </NavLink>
-              ))}
-            </div>
-          </details>
-          <details className="site-nav-group" onToggle={handleGroupToggle}>
-            <summary>{labels.nav.planea}</summary>
-            <div className="site-nav-group__menu">
-              {planning.map((item) => (
-                <NavLink key={item.to} to={item.to} onClick={closeNav}>
-                  {item.label}
-                </NavLink>
-              ))}
-            </div>
-          </details>
-          <NavLink to="/eventos" onClick={closeNav} className="site-nav__link">
-            {labels.nav.eventos}
-          </NavLink>
+          {groups.map((group) => (
+            <details key={group.label} className="site-nav-group" onToggle={handleGroupToggle}>
+              <summary>{group.label}</summary>
+              <div className="site-nav-group__menu">
+                {group.items.map((item) => (
+                  <NavLink key={item.to} to={item.to} onClick={closeNav}>
+                    {item.label}
+                  </NavLink>
+                ))}
+              </div>
+            </details>
+          ))}
           <NavLink to="/mapa" onClick={closeNav} className="site-nav__map-link">
             {labels.nav.mapa}
           </NavLink>
