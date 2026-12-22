@@ -1568,11 +1568,17 @@
         "title": "What a nazareno wears",
         "intro": "You can spot a Mompox nazareno from afar by the blue. Every garment has a meaning.",
         "colorNombre": "Turquí blue",
+        "visor": {
+          "aria": "3D model of the nazareno. Turn it with the left and right arrow keys.",
+          "ayuda": "Drag to turn. Tap a garment to take it off.",
+          "completo": "See it whole",
+          "cargando": "Loading the 3D model…"
+        },
         "piezas": [
-          {"nombre": "Tunic", "texto": "Long and turquí blue, the same for every nazareno."},
-          {"nombre": "Capirote", "texto": "Covers the head and face, with only two small openings to see through."},
-          {"nombre": "Cord", "texto": "White, wound from the waist to the chest. Its ends reach the ankles and finish in five tassels, for the five wounds of Jesus. It hangs from the arm on the inner side of the procession."},
-          {"nombre": "Mantle", "texto": "White, over the back and shoulder, with a small cross made from the same blue cloth as the tunic."}
+          {"id": "tunica", "nombre": "Tunic", "texto": "Long and turquí blue, the same for every nazareno."},
+          {"id": "capirote", "nombre": "Capirote", "texto": "Covers the head and face, with only two small openings to see through."},
+          {"id": "cordon", "nombre": "Cord", "texto": "White, wound from the waist to the chest. Its ends reach the ankles and finish in five tassels, for the five wounds of Jesus. It hangs from the arm on the inner side of the procession."},
+          {"id": "manto", "nombre": "Mantle", "texto": "White, over the back and shoulder, with a small cross made from the same blue cloth as the tunic."}
         ]
       },
       "roles": {

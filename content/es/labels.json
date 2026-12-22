@@ -1568,11 +1568,17 @@
         "title": "La vestimenta del nazareno",
         "intro": "Al nazareno momposino se le reconoce de lejos por su azul. Cada prenda tiene un sentido.",
         "colorNombre": "Azul turquí",
+        "visor": {
+          "aria": "Modelo 3D del nazareno. Gíralo con las flechas izquierda y derecha.",
+          "ayuda": "Arrastra para girar. Toca una prenda para separarla.",
+          "completo": "Ver completo",
+          "cargando": "Cargando el modelo 3D…"
+        },
         "piezas": [
-          {"nombre": "Túnica", "texto": "Larga y de color azul turquí, el mismo para todos los nazarenos."},
-          {"nombre": "Capirote", "texto": "Cubre la cabeza y el rostro; solo deja dos pequeñas aberturas para ver."},
-          {"nombre": "Cordón", "texto": "Blanco, se enrolla de la cintura al pecho. Sus puntas bajan hasta los tobillos y terminan en cinco borlas, por las cinco heridas de Jesús. Se lleva colgado del brazo que da hacia dentro de la procesión."},
-          {"nombre": "Manto", "texto": "Blanco, sobre la espalda y el hombro, con una pequeña cruz hecha con la misma tela azul de la túnica."}
+          {"id": "tunica", "nombre": "Túnica", "texto": "Larga y de color azul turquí, el mismo para todos los nazarenos."},
+          {"id": "capirote", "nombre": "Capirote", "texto": "Cubre la cabeza y el rostro; solo deja dos pequeñas aberturas para ver."},
+          {"id": "cordon", "nombre": "Cordón", "texto": "Blanco, se enrolla de la cintura al pecho. Sus puntas bajan hasta los tobillos y terminan en cinco borlas, por las cinco heridas de Jesús. Se lleva colgado del brazo que da hacia dentro de la procesión."},
+          {"id": "manto", "nombre": "Manto", "texto": "Blanco, sobre la espalda y el hombro, con una pequeña cruz hecha con la misma tela azul de la túnica."}
         ]
       },
       "roles": {

@@ -1,6 +1,7 @@
 import { useApp } from '../context/AppContext'
 import Reveal from './Reveal'
 import Flecha from './Flecha'
+import NazarenoVestimenta from './NazarenoVestimenta'
 import '../styles/carreras.css'
 import '../styles/semana-santa-tradiciones.css'
 
@@ -58,30 +59,10 @@ export default function SemanaSantaTradiciones({ parte }: { parte: Parte }) {
   }
 
   if (parte === 'procesion') {
-    const v = t.vestimenta
     const r = t.roles
     return (
       <section className="ss-tr ss-tr-procesion" aria-labelledby="ss-tr-vestimenta-title">
-        <Reveal className="ss-tr-vestimenta">
-          <div className="ss-tr-vestimenta__head">
-            <p className="ss-intro__eyebrow">{v.eyebrow}</p>
-            <h2 id="ss-tr-vestimenta-title" className="ss-tr__title">{v.title}</h2>
-            <p className="ss-tr__p">{v.intro}</p>
-            <p className="ss-tr-muestra">
-              <span className="ss-tr-muestra__color" aria-hidden="true" />
-              {v.colorNombre}
-            </p>
-          </div>
-          <ol className="ss-tr-piezas">
-            {v.piezas.map((p, i) => (
-              <li key={p.nombre}>
-                <span className="ss-chapter__num">{String(i + 1).padStart(2, '0')}</span>
-                <h3>{p.nombre}</h3>
-                <p>{p.texto}</p>
-              </li>
-            ))}
-          </ol>
-        </Reveal>
+        <NazarenoVestimenta />
 
         <div className="ss-tr-roles" aria-labelledby="ss-tr-roles-title">
           <Reveal className="ss-tr-roles__head">
