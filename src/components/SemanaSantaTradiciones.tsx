@@ -61,7 +61,7 @@ export default function SemanaSantaTradiciones({ parte }: { parte: Parte }) {
   if (parte === 'procesion') {
     const r = t.roles
     return (
-      <section className="ss-tr ss-tr-procesion" aria-labelledby="ss-tr-vestimenta-title">
+      <section id="nazareno" className="ss-tr ss-tr-procesion" aria-labelledby="ss-tr-vestimenta-title">
         <NazarenoVestimenta />
 
         <div className="ss-tr-roles" aria-labelledby="ss-tr-roles-title">
@@ -95,7 +95,7 @@ export default function SemanaSantaTradiciones({ parte }: { parte: Parte }) {
   if (parte === 'santica') {
     const s = t.santica
     return (
-      <section className="ss-tr ss-tr-santica" aria-labelledby="ss-tr-santica-title">
+      <section id="santica" className="ss-tr ss-tr-santica" aria-labelledby="ss-tr-santica-title">
         <Reveal className="ss-tr-santica__head">
           <p className="ss-intro__eyebrow">{s.eyebrow}</p>
           <h2 id="ss-tr-santica-title" className="ss-tr__title ss-tr__title--grande">{s.title}</h2>

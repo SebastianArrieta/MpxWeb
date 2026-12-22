@@ -273,8 +273,8 @@
         {
           "nombre": "Semana Santa",
           "inicio": "2027-03-18",
-          "fin": "2027-03-28",
-          "fechas": "18 – 28 de marzo de 2027",
+          "fin": "2027-03-29",
+          "fechas": "18 – 29 de marzo de 2027",
           "to": "/semana-santa"
         }
       ],
@@ -1277,7 +1277,7 @@
       "Llega con varios días de anticipación: el alojamiento se agota.",
       "Usa ropa fresca y zapatos cómodos.",
       "Respeta el paso de las hermandades y pregunta antes de fotografiar de cerca.",
-      "Las fechas cambian cada año según el calendario litúrgico. En 2027 será del 18 al 28 de marzo; consulta la programación antes de viajar."
+      "Las fechas cambian cada año según el calendario litúrgico. En 2027 será del 18 al 29 de marzo; consulta la programación antes de viajar."
     ],
     "historiaTitle": "Historia",
     "historiaText": "La Semana Santa de Mompox conserva una tradición de origen colonial: procesiones que recorren el centro histórico, hermandades con siglos de historia y un ambiente de recogimiento que contrasta con la vida cotidiana del río. Es uno de los momentos en que el pueblo se reúne más.",
@@ -1301,6 +1301,19 @@
         "caption": "Semana Santa — procesión 4"
       }
     ],
+    "fechasTitle": "Próximas fechas",
+    "verPrograma": "Ver el programa",
+    "indice": {
+      "aria": "Secciones de la Semana Santa",
+      "items": [
+        {"id": "programa", "label": "Programa"},
+        {"id": "nazareno", "label": "El nazareno"},
+        {"id": "marchas", "label": "Marchas"},
+        {"id": "tradicion", "label": "Tradición"},
+        {"id": "santica", "label": "Semana Santica"},
+        {"id": "consejos", "label": "Consejos"}
+      ]
+    },
     "programaTitle": "Día por día, paso por paso",
     "programaIntro": "En Mompox la Semana Santa empieza antes que en el resto del país: arranca el Jueves de Dolores y se despide el Lunes de Pascua. Estos son los días y los pasos que salen en cada procesión:",
     "programaPasosLabel": "Pasos que salen",
@@ -1646,50 +1659,12 @@
       "hint": "Desliza el cursor para rodar",
       "prev": "Afiche anterior",
       "next": "Afiche siguiente",
-      "placeholderTag": "Archivo por completar",
-      "placeholderNote": "Espacio reservado para el afiche oficial de cada edición.",
       "items": [
         {
           "id": "portada",
           "label": "Procesión nocturna",
           "sublabel": "Semana Santa en Mompox",
-          "src": "media/images/semana-santa.jpg",
-          "tone": "ink"
-        },
-        {
-          "id": "archivo-01",
-          "label": "Afiche oficial · 01",
-          "sublabel": "Espacio de archivo",
-          "src": "",
-          "tone": "parchment"
-        },
-        {
-          "id": "archivo-02",
-          "label": "Afiche oficial · 02",
-          "sublabel": "Espacio de archivo",
-          "src": "",
-          "tone": "terracotta"
-        },
-        {
-          "id": "archivo-03",
-          "label": "Afiche oficial · 03",
-          "sublabel": "Espacio de archivo",
-          "src": "",
-          "tone": "river"
-        },
-        {
-          "id": "archivo-04",
-          "label": "Afiche oficial · 04",
-          "sublabel": "Espacio de archivo",
-          "src": "",
-          "tone": "ochre"
-        },
-        {
-          "id": "archivo-05",
-          "label": "Afiche oficial · 05",
-          "sublabel": "Espacio de archivo",
-          "src": "",
-          "tone": "parchment"
+          "src": "media/images/semana-santa.jpg"
         }
       ]
     }
@@ -2819,7 +2794,7 @@
         "id": "fechas",
         "title": "Fechas clave",
         "items": [
-          "Semana Santa 2027: del jueves 18 de marzo (Jueves de Dolores) al domingo 28 de marzo. En Mompox dura 11 días, con procesiones cada día.",
+          "Semana Santa 2027: del jueves 18 de marzo (Jueves de Dolores) al lunes 29 de marzo (Lunes de Pascua). En Mompox dura 12 días, con procesiones cada día.",
           "Miércoles Santo (24 de marzo de 2027): serenata a los difuntos en el cementerio, al atardecer.",
           "Festival de Jazz: suele celebrarse en septiembre. La edición 2026 fue del 3 al 5 de septiembre, con entrada libre en el Parque del Jazz. Las fechas de 2027 las anuncia la Gobernación de Bolívar (Icultur).",
           "En ambas fechas el alojamiento se agota: reserva con meses de anticipación."
@@ -3014,7 +2989,7 @@
         "nombre": "Marzo",
         "lluvia": "baja",
         "gente": "baja",
-        "nota": "Semana Santa 2027: del 18 al 28 de marzo, con el pueblo lleno. Fuera de esas fechas, marzo es tranquilo.",
+        "nota": "Semana Santa 2027: del 18 al 29 de marzo, con el pueblo lleno. Fuera de esas fechas, marzo es tranquilo.",
         "evento": "Semana Santa",
         "to": "/semana-santa"
       },
@@ -3171,6 +3146,8 @@
     "error": "No se pudo reproducir esta pista. Prueba otra o escúchala en SoundCloud.",
     "credito": "Grabaciones publicadas en SoundCloud por {cuentas}. Los derechos pertenecen a sus autores e intérpretes.",
     "privacidad": "El audio se carga desde SoundCloud solo cuando presionas reproducir.",
+    "verTodas": "Ver las {n}",
+    "verMenos": "Ver menos",
     "repertorio": "Repertorio",
     "pistas": "pistas"
   }

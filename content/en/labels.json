@@ -273,8 +273,8 @@
         {
           "nombre": "Holy Week",
           "inicio": "2027-03-18",
-          "fin": "2027-03-28",
-          "fechas": "March 18 – 28, 2027",
+          "fin": "2027-03-29",
+          "fechas": "March 18 – 29, 2027",
           "to": "/semana-santa"
         }
       ],
@@ -1277,7 +1277,7 @@
       "Arrive several days early: accommodation fills up.",
       "Wear light clothing and comfortable shoes.",
       "Respect the brotherhoods' procession and ask before taking close-up photos.",
-      "Dates change every year with the liturgical calendar. In 2027 it runs from 18 to 28 March; check the programme before you travel."
+      "Dates change every year with the liturgical calendar. In 2027 it runs from 18 to 29 March; check the programme before you travel."
     ],
     "historiaTitle": "History",
     "historiaText": "Mompox's Holy Week keeps a colonial tradition alive: processions through the historic center, brotherhoods with centuries of history and a mood of reflection that contrasts with daily life on the river. It is one of the moments when the whole town comes together.",
@@ -1301,6 +1301,19 @@
         "caption": "Holy Week — procession 4"
       }
     ],
+    "fechasTitle": "Next dates",
+    "verPrograma": "See the programme",
+    "indice": {
+      "aria": "Holy Week sections",
+      "items": [
+        {"id": "programa", "label": "Programme"},
+        {"id": "nazareno", "label": "The nazareno"},
+        {"id": "marchas", "label": "Marches"},
+        {"id": "tradicion", "label": "Tradition"},
+        {"id": "santica", "label": "Semana Santica"},
+        {"id": "consejos", "label": "Tips"}
+      ]
+    },
     "programaTitle": "Day by day, float by float",
     "programaIntro": "In Mompox, Holy Week starts earlier than in the rest of the country: it begins on Jueves de Dolores and ends on Easter Monday. These are the days and the pasos (processional floats) that go out in each procession:",
     "programaPasosLabel": "Floats (pasos)",
@@ -1646,50 +1659,12 @@
       "hint": "Move cursor sideways to glide",
       "prev": "Previous poster",
       "next": "Next poster",
-      "placeholderTag": "Archive slot",
-      "placeholderNote": "Reserved space for each edition’s official printed poster.",
       "items": [
         {
           "id": "portada",
           "label": "Night procession",
           "sublabel": "Holy Week in Mompox",
-          "src": "media/images/semana-santa.jpg",
-          "tone": "ink"
-        },
-        {
-          "id": "archivo-01",
-          "label": "Official poster · 01",
-          "sublabel": "Archive slot",
-          "src": "",
-          "tone": "parchment"
-        },
-        {
-          "id": "archivo-02",
-          "label": "Official poster · 02",
-          "sublabel": "Archive slot",
-          "src": "",
-          "tone": "terracotta"
-        },
-        {
-          "id": "archivo-03",
-          "label": "Official poster · 03",
-          "sublabel": "Archive slot",
-          "src": "",
-          "tone": "river"
-        },
-        {
-          "id": "archivo-04",
-          "label": "Official poster · 04",
-          "sublabel": "Archive slot",
-          "src": "",
-          "tone": "ochre"
-        },
-        {
-          "id": "archivo-05",
-          "label": "Official poster · 05",
-          "sublabel": "Archive slot",
-          "src": "",
-          "tone": "parchment"
+          "src": "media/images/semana-santa.jpg"
         }
       ]
     }
@@ -2819,7 +2794,7 @@
         "id": "fechas",
         "title": "Key dates",
         "items": [
-          "Holy Week 2027: from Thursday 18 March (Jueves de Dolores) to Sunday 28 March. In Mompox it lasts 11 days, with processions every day.",
+          "Holy Week 2027: from Thursday 18 March (Jueves de Dolores) to Monday 29 March (Easter Monday). In Mompox it lasts 12 days, with processions every day.",
           "Holy Wednesday (24 March 2027): serenade to the dead at the cemetery, at sunset.",
           "Jazz Festival: usually held in September. The 2026 edition ran from 3 to 5 September, with free entry at the Parque del Jazz. The 2027 dates are announced by the Bolívar government (Icultur).",
           "Accommodation sells out for both: book months in advance."
@@ -3014,7 +2989,7 @@
         "nombre": "March",
         "lluvia": "baja",
         "gente": "baja",
-        "nota": "Holy Week 2027: March 18 to 28, with the town full. Outside those dates, March is quiet.",
+        "nota": "Holy Week 2027: March 18 to 29, with the town full. Outside those dates, March is quiet.",
         "evento": "Holy Week",
         "to": "/semana-santa"
       },
@@ -3171,6 +3146,8 @@
     "error": "This track couldn't be played. Try another or listen on SoundCloud.",
     "credito": "Recordings published on SoundCloud by {cuentas}. Rights belong to their authors and performers.",
     "privacidad": "Audio loads from SoundCloud only when you press play.",
+    "verTodas": "Show all {n}",
+    "verMenos": "Show fewer",
     "repertorio": "Repertoire",
     "pistas": "tracks"
   }

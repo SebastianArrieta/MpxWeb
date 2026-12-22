@@ -2,6 +2,7 @@ import '../styles/semana-santa.css'
 import {
   useCallback,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type KeyboardEvent as ReactKeyboardEvent,
@@ -13,8 +14,10 @@ import { useApp } from '../context/AppContext'
 import MarchasPlayer from './MarchasPlayer'
 import SemanaSantaTradiciones from './SemanaSantaTradiciones'
 import SemanaSantaProgram from './SemanaSantaProgram'
+import SemanaSantaIndice from './SemanaSantaIndice'
 import Reveal from './Reveal'
 import { mediaUrl } from '../helpers/mediaUrl'
+import { proximaPascua, rangoFechas, shift, today } from '../helpers/calendario'
 import Flecha from './Flecha'
 
 type FotosDocumentales = {
@@ -28,7 +31,6 @@ type AficheItem = {
   label: string
   sublabel: string
   src: string
-  tone: string
 }
 
 type AfichesData = {
@@ -38,8 +40,6 @@ type AfichesData = {
   hint: string
   prev: string
   next: string
-  placeholderTag: string
-  placeholderNote: string
   items: readonly AficheItem[]
 }
 
@@ -98,7 +98,7 @@ function FiligreeRule() {
 }
 
 export default function SemanaSantaExperience() {
-  const { labels } = useApp()
+  const { labels, lang } = useApp()
   const event = labels.semanaSanta
 
   const ext = event as typeof event & {
@@ -116,6 +116,13 @@ export default function SemanaSantaExperience() {
     filigrana: posterTitle,
   }
   const afiches = ext.afiches
+
+  // From the first day of the programme (Jueves de Dolores) to the last (Lunes de Pascua)
+  const fechas = useMemo(() => {
+    const pascua = proximaPascua(today())
+    const dias = event.programa.map((d) => d.pascua)
+    return rangoFechas(shift(pascua, Math.min(...dias)), shift(pascua, Math.max(...dias)), lang)
+  }, [event, lang])
 
   const [reduced, setReduced] = useState(prefersReducedMotion)
   const [finePointer, setFinePointer] = useState(hasFinePointer)
@@ -364,6 +371,13 @@ export default function SemanaSantaExperience() {
         <div className="ss-poster-hero__header">
           <h1 className="ss-poster-hero__title">{posterTitle}</h1>
           <p className="ss-poster-hero__tagline">{event.tagline}</p>
+          <p className="ss-poster-hero__fechas">
+            <span>{event.fechasTitle}</span>
+            <strong>{fechas}</strong>
+          </p>
+          <a href="#programa" className="btn btn--primary">
+            {event.verPrograma} <Flecha dir="abajo" />
+          </a>
         </div>
 
         <div className="ss-poster-hero__plate">
@@ -378,6 +392,8 @@ export default function SemanaSantaExperience() {
 
         <FiligreeRule />
       </header>
+
+      <SemanaSantaIndice />
 
       <section className="ss-story">
         <Reveal className="ss-intro">
@@ -395,53 +411,7 @@ export default function SemanaSantaExperience() {
             <figcaption>{fotos.iglesia}</figcaption>
           </figure>
         </Reveal>
-
-        <Reveal delay={0.05} className="ss-chapters-top">
-          {event.sections.slice(0, 2).map((section, idx) => (
-            <article
-              key={section.title}
-              className={`ss-chapter${idx === 1 ? ' ss-chapter--heritage' : ''}`}
-            >
-              <span className="ss-chapter__num">{String(idx + 1).padStart(2, '0')}</span>
-              <h2>{section.title}</h2>
-              <p>{section.text}</p>
-            </article>
-          ))}
-        </Reveal>
-
-        <Reveal delay={0.05} className="ss-diptych">
-          <figure className="ss-diptych__fig ss-diptych__fig--wide">
-            <img
-              src={mediaUrl('media/images/mompox-calles.jpg')}
-              alt={fotos.calles}
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>{fotos.calles}</figcaption>
-          </figure>
-          <figure className="ss-diptych__fig ss-diptych__fig--detail">
-            <img
-              src={mediaUrl('media/images/filigrana.jpg')}
-              alt={fotos.filigrana}
-              loading="lazy"
-              decoding="async"
-            />
-            <figcaption>{fotos.filigrana}</figcaption>
-          </figure>
-        </Reveal>
-
-        <Reveal delay={0.05} className="ss-chapters-bottom">
-          {event.sections.slice(2).map((section, idx) => (
-            <article key={section.title} className="ss-chapter">
-              <span className="ss-chapter__num">{String(idx + 3).padStart(2, '0')}</span>
-              <h2>{section.title}</h2>
-              <p>{section.text}</p>
-            </article>
-          ))}
-        </Reveal>
       </section>
-
-      <SemanaSantaTradiciones parte="cristos" />
 
       <SemanaSantaProgram colophon={colophon} rule={<FiligreeRule />} />
 
@@ -449,9 +419,60 @@ export default function SemanaSantaExperience() {
 
       <MarchasPlayer />
 
+      <div id="tradicion">
+        <section className="ss-story">
+          <Reveal delay={0.05} className="ss-chapters-top">
+            {event.sections.slice(0, 2).map((section, idx) => (
+              <article
+                key={section.title}
+                className={`ss-chapter${idx === 1 ? ' ss-chapter--heritage' : ''}`}
+              >
+                <span className="ss-chapter__num">{String(idx + 1).padStart(2, '0')}</span>
+                <h2>{section.title}</h2>
+                <p>{section.text}</p>
+              </article>
+            ))}
+          </Reveal>
+
+          <Reveal delay={0.05} className="ss-diptych">
+            <figure className="ss-diptych__fig ss-diptych__fig--wide">
+              <img
+                src={mediaUrl('media/images/mompox-calles.jpg')}
+                alt={fotos.calles}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{fotos.calles}</figcaption>
+            </figure>
+            <figure className="ss-diptych__fig ss-diptych__fig--detail">
+              <img
+                src={mediaUrl('media/images/filigrana.jpg')}
+                alt={fotos.filigrana}
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>{fotos.filigrana}</figcaption>
+            </figure>
+          </Reveal>
+
+          <Reveal delay={0.05} className="ss-chapters-bottom">
+            {event.sections.slice(2).map((section, idx) => (
+              <article key={section.title} className="ss-chapter">
+                <span className="ss-chapter__num">{String(idx + 3).padStart(2, '0')}</span>
+                <h2>{section.title}</h2>
+                <p>{section.text}</p>
+              </article>
+            ))}
+          </Reveal>
+        </section>
+
+        <SemanaSantaTradiciones parte="cristos" />
+      </div>
+
       <SemanaSantaTradiciones parte="santica" />
 
-      {afiches && afiches.items.length > 0 && (
+      {/* A lone image is not a gallery: the section returns when real posters are added */}
+      {afiches && afiches.items.length > 1 && (
         <section className="ss-afiches" aria-labelledby="ss-afiches-title">
           <Reveal className="ss-afiches__head">
             <div className="ss-afiches__copy">
@@ -503,38 +524,19 @@ export default function SemanaSantaExperience() {
           >
             <div className="ss-afiches__track">
               {afiches.items.map((item) => {
-                const hasImage = item.src.trim().length > 0
-
                 return (
                   <figure
                     key={item.id}
-                    className={`ss-afiche ${hasImage ? 'ss-afiche--image' : 'ss-afiche--placeholder'} ss-afiche--tone-${item.tone}`}
+                    className="ss-afiche"
                   >
                     <div className="ss-afiche__frame">
-                      {hasImage ? (
-                        <img
-                          src={mediaUrl(item.src)}
-                          alt={item.label}
-                          loading="lazy"
-                          decoding="async"
-                          draggable={false}
-                        />
-                      ) : (
-                        <div className="ss-afiche__sheet">
-                          <span className="ss-afiche__tag">{afiches.placeholderTag}</span>
-                          <img
-                            className="ss-afiche__crest"
-                            src={mediaUrl('media/escudo-mompox.webp')}
-                            alt=""
-                            aria-hidden="true"
-                            loading="lazy"
-                            decoding="async"
-                            draggable={false}
-                          />
-                          <p className="ss-afiche__sheet-title">{posterTitle}</p>
-                          <p className="ss-afiche__sheet-note">{afiches.placeholderNote}</p>
-                        </div>
-                      )}
+                      <img
+                        src={mediaUrl(item.src)}
+                        alt={item.label}
+                        loading="lazy"
+                        decoding="async"
+                        draggable={false}
+                      />
                     </div>
                     <figcaption className="ss-afiche__meta">
                       <strong>{item.label}</strong>
@@ -555,41 +557,44 @@ export default function SemanaSantaExperience() {
         </section>
       )}
 
-      <Reveal>
-        <aside className="ss-note" aria-labelledby="ss-note-title">
-          <div className="ss-note__aside">
-            <p className="page-header__eyebrow">{colophon}</p>
-            <h2 id="ss-note-title">{event.consejosTitle}</h2>
-            <img
-              className="ss-note__crest"
-              src={mediaUrl('media/escudo-mompox.webp')}
-              alt=""
-              aria-hidden="true"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-
-          <div className="ss-note__body">
-            <ul className="ss-note__list">
-              {event.consejos.map((tip) => (
-                <li key={tip} className="ss-note__item">
-                  <span className="ss-note__marker" aria-hidden="true">
-                    ✦
-                  </span>
-                  <span>{tip}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className="ss-note__cta">
-              <Link to="/guia-practica#fechas" className="btn btn--primary">
-                {event.consulta} <Flecha />
-              </Link>
+      {/* The anchor sits outside Reveal: its entrance shift would throw off the jump */}
+      <div id="consejos">
+        <Reveal>
+          <aside className="ss-note" aria-labelledby="ss-note-title">
+            <div className="ss-note__aside">
+              <p className="page-header__eyebrow">{colophon}</p>
+              <h2 id="ss-note-title">{event.consejosTitle}</h2>
+              <img
+                className="ss-note__crest"
+                src={mediaUrl('media/escudo-mompox.webp')}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
-          </div>
-        </aside>
-      </Reveal>
+
+            <div className="ss-note__body">
+              <ul className="ss-note__list">
+                {event.consejos.map((tip) => (
+                  <li key={tip} className="ss-note__item">
+                    <span className="ss-note__marker" aria-hidden="true">
+                      ✦
+                    </span>
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="ss-note__cta">
+                <Link to="/guia-practica#fechas" className="btn btn--primary">
+                  {event.consulta} <Flecha />
+                </Link>
+              </div>
+            </div>
+          </aside>
+        </Reveal>
+      </div>
 
       <SemanaSantaTradiciones parte="fuentes" />
     </div>
