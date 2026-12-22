@@ -68,6 +68,21 @@ export function easter(y: number): Dia {
   return { y, m: month - 1, d: day }
 }
 
+/** Easter of the coming Holy Week: this year's, or next year's once Easter Monday has passed. */
+export function proximaPascua(hoy: Dia): Dia {
+  const pascua = easter(hoy.y)
+  return dayNumber(hoy) > dayNumber(shift(pascua, 1)) ? easter(hoy.y + 1) : pascua
+}
+
+/** "18 al 29 de marzo de 2027" / "March 18 – 29, 2027"; both months when they differ. */
+export function rangoFechas(desde: Dia, hasta: Dia, lang: 'es' | 'en'): string {
+  const mes = (f: Dia) =>
+    new Intl.DateTimeFormat(lang === 'en' ? 'en-US' : 'es-CO', { month: 'long', timeZone: 'UTC' }).format(Date.UTC(f.y, f.m, f.d))
+  const mismoMes = desde.m === hasta.m
+  if (lang === 'en') return `${mes(desde)} ${desde.d} – ${mismoMes ? '' : `${mes(hasta)} `}${hasta.d}, ${hasta.y}`
+  return `${desde.d}${mismoMes ? '' : ` de ${mes(desde)}`} al ${hasta.d} de ${mes(hasta)} de ${hasta.y}`
+}
+
 /** Every dated occurrence of an event that touches the given year. */
 export function occurrencesInYear(ev: EventoCalendario, y: number): Ocurrencia[] {
   const out: Ocurrencia[] = []

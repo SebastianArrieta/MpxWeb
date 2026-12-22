@@ -4,7 +4,7 @@ import { useApp } from '../context/AppContext'
 import { mediaUrl } from '../helpers/mediaUrl'
 import pasosFotos from '../../content/pasos-fotos.json'
 import Flecha from './Flecha'
-import { dayNumber, easter, shift, today, type Dia } from '../helpers/calendario'
+import { dayNumber, proximaPascua, shift, today } from '../helpers/calendario'
 
 type Paso = {
   id: string
@@ -28,12 +28,6 @@ const EASE = [0.22, 1, 0.36, 1] as const
 
 /** Cover for days whose pasos have no photo yet. */
 const PORTADA = 'media/images/semana-santa/hero-pasos-noche.webp'
-
-/** The coming Holy Week: this year's, or next year's once Easter Monday has passed. */
-function proximaPascua(hoy: Dia): Dia {
-  const pascua = easter(hoy.y)
-  return dayNumber(hoy) > dayNumber(shift(pascua, 1)) ? easter(hoy.y + 1) : pascua
-}
 
 type Props = {
   colophon: string
@@ -135,7 +129,7 @@ export default function SemanaSantaProgram({ colophon, rule }: Props) {
   }
 
   return (
-    <section className="ss-program sse" aria-labelledby="ss-programa-title">
+    <section id="programa" className="ss-program sse" aria-labelledby="ss-programa-title">
       <div className="ss-program__head">
         <p className="page-header__eyebrow">{colophon}</p>
         <h2 id="ss-programa-title">{event.programaTitle}</h2>
