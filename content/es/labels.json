@@ -1337,7 +1337,7 @@
           {
             "id": "palio",
             "nombre": "El Palio",
-            "descripcion": "Dosel de terciopelo morado bordado en oro, con la cruz de Jerusalén, que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto."
+            "descripcion": "Dosel de terciopelo morado bordado en oro, con la cruz de Mompox, que los nazarenos llevan sobre varas. En las procesiones es señal de honor y respeto."
           }
         ]
       },
@@ -1582,16 +1582,119 @@
         "intro": "Al nazareno momposino se le reconoce de lejos por su azul. Cada prenda tiene un sentido.",
         "colorNombre": "Azul turquí",
         "visor": {
-          "aria": "Modelo 3D del nazareno. Gíralo con las flechas izquierda y derecha.",
+          "aria": "Modelo 3D del nazareno {figura}. Gíralo con las flechas izquierda y derecha.",
           "ayuda": "Arrastra para girar. Toca una prenda para separarla.",
           "completo": "Ver completo",
           "cargando": "Cargando el modelo 3D…"
         },
+        "figurasAria": "Elige un nazareno",
+        "figuras": [
+          {
+            "id": "carguero",
+            "nombre": "Carguero",
+            "piezas": [
+              "tunica",
+              "capirote",
+              "cordon",
+              "panoleta"
+            ]
+          },
+          {
+            "id": "trompetero",
+            "nombre": "Trompetero",
+            "piezas": [
+              "trompeta",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-trompeta",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          },
+          {
+            "id": "campanero",
+            "nombre": "Campanero",
+            "piezas": [
+              "campana",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-campana",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          },
+          {
+            "id": "matraquero",
+            "nombre": "Matraquero",
+            "piezas": [
+              "matraca",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-campana",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          }
+        ],
         "piezas": [
-          {"id": "tunica", "nombre": "Túnica", "texto": "Larga y de color azul turquí, el mismo para todos los nazarenos."},
-          {"id": "capirote", "nombre": "Capirote", "texto": "Cubre la cabeza y el rostro; solo deja dos pequeñas aberturas para ver."},
-          {"id": "cordon", "nombre": "Cordón", "texto": "Blanco, se enrolla de la cintura al pecho. Sus puntas bajan hasta los tobillos y terminan en cinco borlas, por las cinco heridas de Jesús. Se lleva colgado del brazo que da hacia dentro de la procesión."},
-          {"id": "manto", "nombre": "Manto", "texto": "Blanco, sobre la espalda y el hombro, con una pequeña cruz hecha con la misma tela azul de la túnica."}
+          {"id": "tunica", "pieza": "tunica", "nombre": "Túnica", "texto": "Larga y de color azul turquí, el mismo para todos los nazarenos."},
+          {"id": "capirote", "pieza": "capirote", "nombre": "Capirote", "texto": "Cubre la cabeza y el rostro; solo deja dos pequeñas aberturas para ver."},
+          {"id": "cordon", "pieza": "cordon", "nombre": "Cordón", "texto": "Blanco, se enrolla de la cintura al pecho. Sus puntas bajan hasta los tobillos y terminan en cinco borlas, por las cinco heridas de Jesús. Se lleva colgado del brazo que da hacia dentro de la procesión."},
+          {"id": "panoleta", "pieza": "panoleta", "nombre": "Pañoleta", "texto": "Blanca, sobre la espalda y el hombro, con una pequeña cruz hecha con la misma tela azul de la túnica."},
+          {
+            "id": "capirote-recogido",
+            "pieza": "capirote",
+            "nombre": "Capirote",
+            "texto": "La misma tela azul que cubre el rostro, levantada sobre la cabeza como un gorro, con la cola hacia atrás."
+          },
+          {
+            "id": "cinta",
+            "pieza": "cinta",
+            "nombre": "Cinta",
+            "texto": "Morada, en V sobre la pañoleta, de hombro a hombro. Lleva ribete dorado, laureles y cruces de Mompox bordados, y borlas doradas en los hombros y en la punta."
+          },
+          {
+            "id": "bandas-trompeta",
+            "pieza": "bandas",
+            "nombre": "Kiaras",
+            "texto": "Dos tiras de tela blanca que bajan de la cintura, una a cada lado de las borlas, con una trompeta y la cruz de Mompox bordadas en dorado."
+          },
+          {
+            "id": "bandas-campana",
+            "pieza": "bandas",
+            "nombre": "Kiaras",
+            "texto": "Dos tiras de tela blanca que bajan de la cintura, una a cada lado de las borlas, con una campana y la cruz de Mompox bordadas en dorado."
+          },
+          {
+            "id": "guantes",
+            "pieza": "guantes",
+            "nombre": "Guantes",
+            "texto": "Blancos, en las dos manos."
+          },
+          {
+            "id": "trompeta",
+            "pieza": "trompeta",
+            "nombre": "Trompeta",
+            "texto": "Con ella da los tres toques que anuncian «Ya murió Jesús». Del tubo cuelga un estandarte morado con fleco dorado."
+          },
+          {
+            "id": "campana",
+            "pieza": "campana",
+            "nombre": "Campana",
+            "texto": "De mano, con mango de madera. Suena cuando el trompetero termina sus toques."
+          },
+          {
+            "id": "matraca",
+            "pieza": "matraca",
+            "nombre": "Matraca",
+            "texto": "De madera, con aldabas de metal que golpean al agitarla. Su sonido es seco y fuerte."
+          }
         ]
       },
       "roles": {
@@ -1599,7 +1702,7 @@
         "title": "Trompeteros, campaneros y matraqueros",
         "intro": "Entre los nazarenos hay algunos que no cargan ni marchan en fila: anuncian. Visten distinto y su sonido marca los momentos más solemnes del Jueves Santo.",
         "items": [
-          {"id": "trompetero", "nombre": "Nazareno trompetero", "viste": "Túnica azul turquí, peto de plata en el pecho, cintas moradas que cuelgan de los hombros y guantes blancos.", "texto": "Al mediodía del Jueves Santo da sus tres toques en San Francisco, donde se reúnen los pasos, y luego recorre las demás iglesias repitiéndolos mientras reza en voz baja. Los tres toques anuncian «Ya murió Jesús». En la procesión los repite delante de cada paso.", "dato": "El Miércoles Santo, a las 8 p.m., hay concurso de nazarenos trompeteros en la Plaza de Santa Bárbara."},
+          {"id": "trompetero", "nombre": "Nazareno trompetero", "viste": "Túnica azul turquí, cintas moradas que cuelgan de los hombros y guantes blancos.", "texto": "Al mediodía del Jueves Santo da sus tres toques en San Francisco, donde se reúnen los pasos, y luego recorre las demás iglesias repitiéndolos mientras reza en voz baja. Los tres toques anuncian «Ya murió Jesús». En la procesión los repite delante de cada paso.", "dato": "El Miércoles Santo, a las 8 p.m., hay concurso de nazarenos trompeteros en la Plaza de Santa Bárbara."},
           {"id": "campanero", "nombre": "Nazareno campanero", "viste": "Viste igual que el trompetero.", "texto": "Cuando el trompetero termina sus toques, hace sonar su campana. En la procesión del Jueves Santo, el número de campanadas cambia según el paso.", "dato": ""},
           {"id": "matraquero", "nombre": "Matraquero", "viste": "Porta la matraca.", "texto": "La matraca es un instrumento de madera con una caja de resonancia sobre la que van dos o más eslabones de hierro; al sonar produce un golpeteo seco y fuerte. Es señal de recogimiento y acompaña los toques del trompetero y el campanero.", "dato": ""},
           {"id": "carguero", "nombre": "Nazareno carguero", "viste": "Túnica, capirote y el cordón hacia afuera.", "texto": "Lleva los pasos a hombros, al ritmo de la banda, con un vaivén lento de izquierda a derecha. Cada paso del Jueves Santo necesita al menos 30 cargueros; el Paso Grande del Pae Jesús, unos 80; y el Santo Sepulcro, unos 60, de los que solo 12 se ven.", "dato": ""}

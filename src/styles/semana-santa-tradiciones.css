@@ -114,6 +114,25 @@
   background: var(--ss-turqui);
   box-shadow: 0 0 0 1px var(--border);
 }
+/* Selector de figura: carguero, trompetero, campanero o matraquero */
+.ss-tr-figuras { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; max-width: 24rem; margin-top: 1.25rem; }
+.ss-tr-figuras button {
+  min-height: 2.75rem;
+  padding: 0 1.05rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ss-turqui);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.ss-tr-figuras button:hover { border-color: var(--ss-turqui); }
+.ss-tr-figuras button[aria-pressed='true'] { border-color: var(--ss-turqui); background: var(--ss-turqui); color: var(--card); }
+.ss-tr-figuras button:focus-visible { outline: 2px solid var(--ss-turqui); outline-offset: 2px; }
+
 /* Con el visor 3D las prendas son botones: la elegida se separa en el modelo */
 .ss-tr-piezas {
   display: grid;
@@ -197,10 +216,13 @@
 .ss-tr-visor__nombre {
   position: absolute;
   top: 0.75rem;
-  left: 1rem;
+  left: 0.75rem;
   margin: 0;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  background: var(--card); /* the figure passes behind the name */
   font-family: var(--font-serif);
-  font-size: 1.4rem;
+  font-size: 1.05rem;
   line-height: 2.75rem;
   color: var(--ss-turqui);
   pointer-events: none;
@@ -387,9 +409,23 @@
     transition: grid-template-rows 0.35s ease, visibility 0.35s;
   }
   .ss-tr-vestimenta--3d li.is-on .ss-tr-pieza__texto { grid-template-rows: 1fr; visibility: visible; }
-  .ss-tr-pieza__texto > p { overflow: hidden; min-height: 0; }
+  .ss-tr-vestimenta--3d .ss-tr-pieza__texto > p { overflow: hidden; min-height: 0; }
   .ss-tr-vestimenta--3d li.is-on .ss-tr-pieza__texto > p { padding-bottom: 1rem; }
-  .ss-tr-pieza__boton { padding-bottom: 0.8rem; }
+  .ss-tr-vestimenta--3d .ss-tr-pieza__boton { padding-bottom: 0.8rem; }
+}
+/* Las figuras con muchas prendas hacen lo mismo en cualquier ancho */
+@media (min-width: 860px) {
+  .ss-tr-vestimenta--3d .ss-tr-piezas--larga .ss-tr-pieza__texto {
+    display: grid;
+    grid-template-rows: 0fr;
+    padding: 0;
+    visibility: hidden;
+    transition: grid-template-rows 0.35s ease, visibility 0.35s;
+  }
+  .ss-tr-vestimenta--3d .ss-tr-piezas--larga li.is-on .ss-tr-pieza__texto { grid-template-rows: 1fr; visibility: visible; }
+  .ss-tr-vestimenta--3d .ss-tr-piezas--larga .ss-tr-pieza__texto > p { overflow: hidden; min-height: 0; }
+  .ss-tr-vestimenta--3d .ss-tr-piezas--larga li.is-on .ss-tr-pieza__texto > p { padding-bottom: 0.8rem; }
+  .ss-tr-vestimenta--3d .ss-tr-piezas--larga .ss-tr-pieza__boton { min-height: 2.75rem; padding: 0.55rem 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .ss-tr-visor__lienzo,

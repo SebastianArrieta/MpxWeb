@@ -1,6 +1,7 @@
 """Builds the 3D nazareno shown in "La vestimenta del nazareno" (/semana-santa).
 
-Every garment is modelled on its own: tunic, cord and tassels, mantle and hood.
+Every garment is modelled on its own: tunic, cord and tassels, mantle ("pañoleta")
+and hood. scripts/nazarenos-anunciadores-3d.py builds the other figures on top of it.
 The tunic and the mantle are draped with Blender's cloth simulation over a
 mannequin. Units are metres, Z is up and the figure faces -Y.
 
@@ -193,6 +194,27 @@ def relax(ob, iterations, factor=0.5):
 
 # ---------- body ----------
 SHOULDER, ELBOW, WRIST = (0.176, 0.012, 1.402), (0.262, 0.03, 1.13), (0.285, -0.055, 0.885)
+# Pose of each arm (-1 is the figure's right). Other figures replace these.
+ARMS = {s: [(p[0] * s, p[1], p[2]) for p in (SHOULDER, ELBOW, WRIST)] for s in (-1, 1)}
+HANDS = {}                           # side -> builder of the hand; relaxed by default
+
+
+def relaxed_hand(s, grow=0.0):
+    """Palm and relaxed fingers of a hanging arm."""
+    wr = ARMS[s][2]
+    parts = [limb(wr, (0.289 * s, -0.078, 0.815), 0.024 + grow, 0.026 + grow),
+             limb((0.287 * s, -0.055, 0.815), (0.289 * s, -0.098, 0.805), 0.018 + grow, 0.017 + grow)]
+    for dy, ln in [(-0.103, 0.062), (-0.086, 0.074), (-0.069, 0.07), (-0.053, 0.056)]:
+        parts.append(limb((0.290 * s, dy, 0.80), (0.283 * s, dy - 0.004, 0.80 - ln), 0.0088 + grow, 0.0072 + grow, 12))
+    parts.append(limb((0.284 * s, -0.10, 0.845), (0.272 * s, -0.126, 0.79), 0.0105 + grow, 0.0085 + grow, 12))
+    return parts
+
+
+def along(p, a, b):
+    """Position of p along the segment a-b (0 to 1, unclamped) and its distance to the segment."""
+    d = b - a
+    t = (p - a).dot(d) / d.length_squared
+    return t, (p - (a + d * min(1, max(0, t)))).length
 
 
 def build_body():
@@ -223,16 +245,11 @@ def build_body():
     fs += [tuple(reversed(range(n))), tuple(range((len(zs) - 1) * n, len(zs) * n))]
     parts.append(mesh_object('head', vs, fs))
     for s in (-1, 1):
-        sh, el, wr = [(p[0] * s, p[1], p[2]) for p in (SHOULDER, ELBOW, WRIST)]
+        sh, el, wr = ARMS[s]
         parts.append(limb((0.03 * s, 0.012, 1.428), sh, 0.040, 0.050))
         parts.append(limb(sh, el, 0.052, 0.039))
         parts.append(limb(el, wr, 0.039, 0.027))
-        # Hand: palm and relaxed fingers
-        parts.append(limb((wr[0], wr[1], wr[2]), (0.289 * s, -0.078, 0.815), 0.024, 0.026))
-        parts.append(limb((0.287 * s, -0.055, 0.815), (0.289 * s, -0.098, 0.805), 0.018, 0.017))
-        for k, (dy, ln) in enumerate([(-0.103, 0.062), (-0.086, 0.074), (-0.069, 0.07), (-0.053, 0.056)]):
-            parts.append(limb((0.290 * s, dy, 0.80), (0.283 * s, dy - 0.004, 0.80 - ln), 0.0088, 0.0072, 12))
-        parts.append(limb((0.284 * s, -0.10, 0.845), (0.272 * s, -0.126, 0.79), 0.0105, 0.0085, 12))
+        parts += HANDS.get(s, relaxed_hand)(s)
         parts.append(limb((0.085 * s, 0, 0.86), (0.088 * s, 0.01, 0.47), 0.085, 0.055))
         parts.append(limb((0.088 * s, 0.01, 0.47), (0.09 * s, 0.02, 0.09), 0.052, 0.036))
     body = join('maniqui', parts)
@@ -324,7 +341,7 @@ def build_blouse():
     fs += [tuple(reversed(range(n))), tuple(range((len(zs) - 1) * n, len(zs) * n))]
     parts = [mesh_object('b', vs, fs)]
     for s in (-1, 1):
-        sh, el, wr = [Vector((p[0] * s, p[1], p[2])) for p in (SHOULDER, ELBOW, WRIST)]
+        sh, el, wr = [Vector(p) for p in ARMS[s]]
         d = (wr - el).normalized()
         parts += [limb((0.02 * s, 0.012, 1.424), sh, 0.060, 0.060), limb(sh, el, 0.064, 0.064), limb(el, wr + d * 0.10, 0.062, 0.050)]
     ob = join('blusa', parts)
@@ -337,11 +354,16 @@ def build_blouse():
     import bmesh
     bm = bmesh.new()
     bm.from_mesh(ob.data)
-    cuts = [((0, 0, 1.490), (0, 0, 1), None), ((0, 0, WAIST_Z - 0.035), (0, 0, -1), lambda c: abs(c.x) < 0.205)]
+    def near_forearm(c, s, reach):
+        el, wr = [Vector(p) for p in ARMS[s][1:]]
+        return along(c, el, wr + (wr - el).normalized() * 0.16)[1] < reach
+
+    cuts = [((0, 0, 1.490), (0, 0, 1), lambda c: math.hypot(c.x, c.y) < 0.11),
+            ((0, 0, WAIST_Z - 0.035), (0, 0, -1), lambda c: abs(c.x) < 0.205 and not any(near_forearm(c, s, 0.072) for s in (-1, 1)))]
     for s in (-1, 1):
-        el, wr = [Vector((p[0] * s, p[1], p[2])) for p in (ELBOW, WRIST)]
+        el, wr = [Vector(p) for p in ARMS[s][1:]]
         d = (wr - el).normalized()
-        cuts.append((wr + d * 0.034, d, lambda c, s=s: c.x * s > 0.205))
+        cuts.append((wr + d * 0.034, d, lambda c, s=s: near_forearm(c, s, 0.085)))
     for co, no, inside in cuts:
         co, no = Vector(co), Vector(no)
         near = [f for f in bm.faces if inside is None or inside(f.calc_center_median())]
@@ -356,7 +378,7 @@ def build_blouse():
     P = coords(ob)
     pins = {}
     for i, (x, y, z) in enumerate(P):
-        if z > 1.474 and abs(x) < 0.1:
+        if z > 1.474 and math.hypot(x, y) < 0.1:
             pins[i] = 1.0
         elif z < WAIST_Z + 0.004 and abs(x) < 0.2:
             pins[i] = 1.0
@@ -428,8 +450,8 @@ def taut_loop(bvh, z, n=180):
     return R
 
 
-def build_cord():
-    bvh = surface('falda', 'blusa')
+def build_cord(cloth=('falda', 'blusa')):
+    bvh = surface(*cloth)
     turns, n = 7, 90
     z0 = WAIST_Z - 0.046
     pitch = CORD_R * 2.02
@@ -694,6 +716,7 @@ class Mantle:
     trims (cross, zip) are laid out flat and mapped onto the draped result."""
     N = 116
     SIDE, LONG = 0.60, 0.69
+    FRAMES = 95
     NECK, NECK_Y, NECK_Z = 0.079, 0.012, 1.492
 
     def flat(self, u, v):
@@ -728,7 +751,7 @@ class Mantle:
         # The back point is starched, so the cross sewn on it hangs flat
         panel = {k: smoothstep(0.17, 0.09, abs(x)) * smoothstep(0.24, 0.34, y - self.NECK_Y) for k, (x, y) in enumerate(uv)}
         panel = {k: w for k, w in panel.items() if w > 0}
-        simulate(ob, pins, 95, mass=0.24, bend=45.0, tension=30, quality=8, dist=0.006, damping=1.5, starch=(panel, 900.0))
+        simulate(ob, pins, self.FRAMES, mass=0.24, bend=45.0, tension=30, quality=8, dist=0.006, damping=1.5, starch=(panel, 900.0))
         relax(ob, 5)
         set_uv(ob, uv)
         self.ob = ob
@@ -901,7 +924,7 @@ PIECES = {
     'tunica': ['falda', 'blusa', 'tirilla', 'pretina'],
     'capirote': ['capirote', 'cruz_capirote'],
     'cordon': ['cordon', 'cordon_linea', 'borla_1', 'borla_2', 'borla_3', 'borla_4', 'borla_5'],
-    'manto': ['manto', 'cierre', 'cuello', 'cruz_manto'],
+    'panoleta': ['manto', 'cierre', 'cuello', 'cruz_manto'],
     'maniqui': ['maniqui', 'zapatos'],
 }
 MATERIAL = {'falda': 'turqui', 'blusa': 'turqui', 'tirilla': 'turqui', 'pretina': 'turqui', 'capirote': 'turqui', 'cruz_manto': 'turqui',
@@ -932,7 +955,7 @@ def orient(ob):
     bm = bmesh.new()
     bm.from_mesh(ob.data)
     bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
-    if ob.name.startswith(('cordon', 'borla')):
+    if ob.name.startswith(('cordon', 'borla')) or ob.get('threads'):
         # Each rope or thread is its own island: outward from the island's own centre line
         seen = set()
         for seed in bm.faces:
@@ -982,11 +1005,17 @@ def bake_occlusion(ob, bvh, strength=1.0, rays=56, reach=0.22):
     ob.data.color_attributes.active_color = col
 
 
-def stage5():
-    drop_colliders()
-    build_waistband()
+def shared(ob):
+    """Tassels are instances: one mesh, several objects."""
+    return ob.data.users > 1
+
+
+def export(filename, pieces, material, keep):
+    """Clean the garments, bake their occlusion and write one node per piece."""
     import bmesh
-    for ob in [o for o in SCENE.objects if o.type == 'MESH' and not o.name.startswith('borla_')]:
+    for ob in [SCENE.objects[k] for names in pieces.values() for k in names]:
+        if shared(ob):
+            continue
         bm = bmesh.new()
         bm.from_mesh(ob.data)
         bmesh.ops.delete(bm, geom=[v for v in bm.verts if not v.link_faces], context='VERTS')
@@ -994,22 +1023,24 @@ def stage5():
         bm.free()
         for a in [a.name for a in ob.data.attributes if a.name == 'flat']:
             ob.data.attributes.remove(ob.data.attributes[a])
-        for layer in ob.data.uv_layers:       # metres -> [0, 1], so the UVs can be quantized
+        for layer in [] if ob.get('fitted_uv') else ob.data.uv_layers:       # metres -> [0, 1], so the UVs can be quantized
             for d in layer.uv:
                 d.vector = d.vector / 20 + Vector((0.5, 0.5))
-        if ob.name in KEEP:
+        if ob.name in keep:
             d = ob.modifiers.new('d', 'DECIMATE')
-            d.ratio = KEEP[ob.name]
+            d.ratio = keep[ob.name]
             bake_modifiers(ob)
-    for piece, names in PIECES.items():
+    for piece, names in pieces.items():
         bvh = surface(*names)
+        baked = set()
         for k in names:
             ob = SCENE.objects[k]
-            if k.startswith('borla_') and k != 'borla_1':
-                continue                      # the tassels share one mesh
+            if ob.data.name in baked:
+                continue
+            baked.add(ob.data.name)
             orient(ob)
             bake_occlusion(ob, bvh, 0.55 if piece == 'cordon' else 1.0)
-            mat = bpy.data.materials.get(MATERIAL.get(k, 'cuerda')) or bpy.data.materials.new(MATERIAL.get(k, 'cuerda'))
+            mat = bpy.data.materials.get(material.get(k, 'cuerda')) or bpy.data.materials.new(material.get(k, 'cuerda'))
             mat.use_backface_culling = False
             ob.data.materials.clear()
             ob.data.materials.append(mat)
@@ -1019,14 +1050,21 @@ def stage5():
         SCENE.collection.objects.link(root)
         groups = {}
         for k in names:
-            if not k.startswith('borla_'):
-                groups.setdefault(MATERIAL.get(k, 'cuerda'), []).append(SCENE.objects[k])
-        obs = [join(f'{piece}_{m}', g) for m, g in groups.items()] + [SCENE.objects[k] for k in names if k.startswith('borla_')]
+            if not shared(SCENE.objects[k]):
+                groups.setdefault(material.get(k, 'cuerda'), []).append(SCENE.objects[k])
+        instances = [SCENE.objects[k] for k in names if shared(SCENE.objects[k])]
+        obs = [join(f'{piece}_{m}', g) for m, g in groups.items()] + instances
         for ob in obs:
             ob.parent = root
-        print(piece, sum(len(o.data.vertices) for o in obs if not o.name.startswith('borla_') or o.name == 'borla_1'), flush=True)
-    bpy.ops.export_scene.gltf(filepath=f'{WORK}/nazareno.glb', export_format='GLB', export_yup=True, export_apply=False,
+        print(piece, sum(len(m.vertices) for m in {o.data for o in obs}), flush=True)
+    bpy.ops.export_scene.gltf(filepath=f'{WORK}/{filename}', export_format='GLB', export_yup=True, export_apply=False,
                               export_vertex_color='ACTIVE', export_all_vertex_colors=False, export_animations=False, export_extras=False)
+
+
+def stage5():
+    drop_colliders()
+    build_waistband()
+    export('nazareno.glb', PIECES, MATERIAL, KEEP)
 
 
 STAGES = {'1': stage1, '2': stage2, '3': stage3, '4': stage4, '5': stage5}
