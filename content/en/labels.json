@@ -3171,6 +3171,8 @@
     "error": "This track couldn't be played. Try another or listen on SoundCloud.",
     "credito": "Recordings published on SoundCloud by {cuentas}. Rights belong to their authors and performers.",
     "privacidad": "Audio loads from SoundCloud only when you press play.",
+    "verTodas": "Show all {n}",
+    "verMenos": "Show fewer",
     "repertorio": "Repertoire",
     "pistas": "tracks"
   }

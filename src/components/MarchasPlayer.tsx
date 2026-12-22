@@ -1,4 +1,4 @@
-import { useMemo, useState, type CSSProperties } from 'react'
+import { useMemo, useRef, useState, type CSSProperties } from 'react'
 import { useApp } from '../context/AppContext'
 import { CUENTAS, TRACKS, formatTime, useMarchas, type Track } from '../context/MarchasContext'
 import Vela from './Vela'
@@ -8,12 +8,17 @@ const ROMANOS = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'X
 
 type Tab = 'marcha' | 'musica'
 
+/** Tracks shown before the visitor asks for the whole list. */
+const VISIBLES = 6
+
 /** Sección "Escucha las marchas" de la página de Semana Santa. */
 export default function MarchasPlayer() {
   const { labels, lang } = useApp()
   const l = labels.marchas
   const { track, status, position, duration, playTrack, toggle, next, prev, seek } = useMarchas()
   const [tab, setTab] = useState<Tab>('marcha')
+  const [todas, setTodas] = useState(false)
+  const listRef = useRef<HTMLOListElement>(null)
 
   const lists = useMemo(
     () => ({
@@ -23,6 +28,7 @@ export default function MarchasPlayer() {
     [],
   )
   const list = lists[tab]
+  const visibles = todas ? list : list.slice(0, VISIBLES)
   const playing = status === 'playing'
   const busy = status === 'loading'
   const progress = track && duration ? position / duration : 0
@@ -121,15 +127,18 @@ export default function MarchasPlayer() {
                 aria-selected={tab === key}
                 aria-controls="marchas-panel"
                 className={tab === key ? 'is-active' : ''}
-                onClick={() => setTab(key)}
+                onClick={() => {
+                  setTab(key)
+                  setTodas(false)
+                }}
               >
                 {l.tabs[key]} <span>{lists[key].length}</span>
               </button>
             ))}
           </div>
 
-          <ol className="marchas__list" id="marchas-panel" role="tabpanel" aria-labelledby={`marchas-tab-${tab}`}>
-            {list.map((t: Track, i) => {
+          <ol ref={listRef} className="marchas__list" id="marchas-panel" role="tabpanel" aria-labelledby={`marchas-tab-${tab}`}>
+            {visibles.map((t: Track, i) => {
               const current = track?.id === t.id
               return (
                 <li key={t.id} className={`marchas__item${current ? ' is-current' : ''}${t.embebible ? '' : ' is-external'}`}>
@@ -165,6 +174,22 @@ export default function MarchasPlayer() {
               )
             })}
           </ol>
+
+          {list.length > VISIBLES && (
+            <button
+              type="button"
+              className="marchas__more"
+              aria-expanded={todas}
+              aria-controls="marchas-panel"
+              onClick={() => {
+                // Collapsing removes rows above the button: bring the list back into view.
+                if (todas) listRef.current?.scrollIntoView({ block: 'center' })
+                setTodas(!todas)
+              }}
+            >
+              {todas ? l.verMenos : l.verTodas.replace('{n}', String(list.length))}
+            </button>
+          )}
 
           <p className="marchas__credit">
             {l.credito.split('{cuentas}')[0]}

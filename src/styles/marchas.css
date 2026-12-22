@@ -208,6 +208,22 @@
 .marchas__tabs button.is-active { background: var(--m-gold); border-color: var(--m-gold); color: oklch(21% 0.03 55); font-weight: 600; }
 .marchas__tabs button:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 3px; }
 
+.marchas__more {
+  display: block;
+  min-height: 44px;
+  margin: 1.4rem auto 0;
+  padding: 0.5rem 1.4rem;
+  border: 1px solid var(--m-gold-soft);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--m-cream);
+  font: inherit;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+.marchas__more:hover { border-color: var(--m-gold); }
+.marchas__more:focus-visible { outline: 2px solid var(--m-gold); outline-offset: 3px; }
+
 .marchas__list {
   list-style: none;
   margin: 0;

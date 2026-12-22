@@ -3171,6 +3171,8 @@
     "error": "No se pudo reproducir esta pista. Prueba otra o escúchala en SoundCloud.",
     "credito": "Grabaciones publicadas en SoundCloud por {cuentas}. Los derechos pertenecen a sus autores e intérpretes.",
     "privacidad": "El audio se carga desde SoundCloud solo cuando presionas reproducir.",
+    "verTodas": "Ver las {n}",
+    "verMenos": "Ver menos",
     "repertorio": "Repertorio",
     "pistas": "pistas"
   }
