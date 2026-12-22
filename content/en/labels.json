@@ -1582,16 +1582,119 @@
         "intro": "You can spot a Mompox nazareno from afar by the blue. Every garment has a meaning.",
         "colorNombre": "Turquí blue",
         "visor": {
-          "aria": "3D model of the nazareno. Turn it with the left and right arrow keys.",
+          "aria": "3D model of the nazareno {figura}. Turn it with the left and right arrow keys.",
           "ayuda": "Drag to turn. Tap a garment to take it off.",
           "completo": "See it whole",
           "cargando": "Loading the 3D model…"
         },
+        "figurasAria": "Choose a nazareno",
+        "figuras": [
+          {
+            "id": "carguero",
+            "nombre": "Bearer",
+            "piezas": [
+              "tunica",
+              "capirote",
+              "cordon",
+              "panoleta"
+            ]
+          },
+          {
+            "id": "trompetero",
+            "nombre": "Trumpeter",
+            "piezas": [
+              "trompeta",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-trompeta",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          },
+          {
+            "id": "campanero",
+            "nombre": "Bell ringer",
+            "piezas": [
+              "campana",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-campana",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          },
+          {
+            "id": "matraquero",
+            "nombre": "Matraca player",
+            "piezas": [
+              "matraca",
+              "capirote-recogido",
+              "cinta",
+              "panoleta",
+              "bandas-campana",
+              "cordon",
+              "tunica",
+              "guantes"
+            ]
+          }
+        ],
         "piezas": [
-          {"id": "tunica", "nombre": "Tunic", "texto": "Long and turquí blue, the same for every nazareno."},
-          {"id": "capirote", "nombre": "Capirote", "texto": "Covers the head and face, with only two small openings to see through."},
-          {"id": "cordon", "nombre": "Cord", "texto": "White, wound from the waist to the chest. Its ends reach the ankles and finish in five tassels, for the five wounds of Jesus. It hangs from the arm on the inner side of the procession."},
-          {"id": "manto", "nombre": "Mantle", "texto": "White, over the back and shoulder, with a small cross made from the same blue cloth as the tunic."}
+          {"id": "tunica", "pieza": "tunica", "nombre": "Tunic", "texto": "Long and turquí blue, the same for every nazareno."},
+          {"id": "capirote", "pieza": "capirote", "nombre": "Capirote", "texto": "Covers the head and face, with only two small openings to see through."},
+          {"id": "cordon", "pieza": "cordon", "nombre": "Cord", "texto": "White, wound from the waist to the chest. Its ends reach the ankles and finish in five tassels, for the five wounds of Jesus. It hangs from the arm on the inner side of the procession."},
+          {"id": "panoleta", "pieza": "panoleta", "nombre": "Pañoleta", "texto": "White, over the back and shoulder, with a small cross made from the same blue cloth as the tunic."},
+          {
+            "id": "capirote-recogido",
+            "pieza": "capirote",
+            "nombre": "Capirote",
+            "texto": "The same blue cloth that covers the face, lifted onto the head like a cap, with its tail at the back."
+          },
+          {
+            "id": "cinta",
+            "pieza": "cinta",
+            "nombre": "Cinta",
+            "texto": "A purple sash worn in a V over the pañoleta, from shoulder to shoulder. It has gold trim, embroidered laurels and Mompox crosses, and gold tassels at the shoulders and the tip."
+          },
+          {
+            "id": "bandas-trompeta",
+            "pieza": "bandas",
+            "nombre": "Kiaras",
+            "texto": "Two strips of white cloth hanging from the waist, one on each side of the tassels, with a trumpet and the Mompox cross embroidered in gold."
+          },
+          {
+            "id": "bandas-campana",
+            "pieza": "bandas",
+            "nombre": "Kiaras",
+            "texto": "Two strips of white cloth hanging from the waist, one on each side of the tassels, with a bell and the Mompox cross embroidered in gold."
+          },
+          {
+            "id": "guantes",
+            "pieza": "guantes",
+            "nombre": "Gloves",
+            "texto": "White, on both hands."
+          },
+          {
+            "id": "trompeta",
+            "pieza": "trompeta",
+            "nombre": "Trumpet",
+            "texto": "It plays the three calls that announce “Jesus has died”. A purple banner with gold fringe hangs from the tube."
+          },
+          {
+            "id": "campana",
+            "pieza": "campana",
+            "nombre": "Bell",
+            "texto": "A handbell with a wooden handle. It rings when the trumpeter finishes."
+          },
+          {
+            "id": "matraca",
+            "pieza": "matraca",
+            "nombre": "Matraca",
+            "texto": "Made of wood, with metal knockers that strike it when shaken. Its sound is dry and loud."
+          }
         ]
       },
       "roles": {
@@ -1599,7 +1702,7 @@
         "title": "Trumpeters, bell ringers and matraca players",
         "intro": "Some nazarenos neither carry nor walk in line: they announce. They dress differently, and their sound marks the most solemn moments of Holy Thursday.",
         "items": [
-          {"id": "trompetero", "nombre": "Nazareno trumpeter", "viste": "Turquí blue tunic, a silver breastplate, purple ribbons hanging from the shoulders and white gloves.", "texto": "At noon on Holy Thursday he plays his three calls at San Francisco, where the pasos gather, then visits the other churches repeating them while praying quietly. The three calls announce “Jesus has died”. In the procession he repeats them in front of each paso.", "dato": "On Holy Wednesday at 8 p.m. there is a nazareno trumpeter contest in Plaza de Santa Bárbara."},
+          {"id": "trompetero", "nombre": "Nazareno trumpeter", "viste": "Turquí blue tunic, purple ribbons hanging from the shoulders and white gloves.", "texto": "At noon on Holy Thursday he plays his three calls at San Francisco, where the pasos gather, then visits the other churches repeating them while praying quietly. The three calls announce “Jesus has died”. In the procession he repeats them in front of each paso.", "dato": "On Holy Wednesday at 8 p.m. there is a nazareno trumpeter contest in Plaza de Santa Bárbara."},
           {"id": "campanero", "nombre": "Nazareno bell ringer", "viste": "Dressed just like the trumpeter.", "texto": "When the trumpeter finishes, he rings his bell. In the Holy Thursday procession, the number of rings changes with each paso.", "dato": ""},
           {"id": "matraquero", "nombre": "Matraca player", "viste": "Carries the matraca.", "texto": "The matraca is a wooden instrument with a sound box holding two or more iron links; it makes a dry, loud rattle. It is a call to contemplation and goes along with the trumpeter's and bell ringer's calls.", "dato": ""},
           {"id": "carguero", "nombre": "Nazareno bearer", "viste": "Tunic, capirote and the cord worn outward.", "texto": "Carries the pasos on his shoulders to the beat of the band, swaying slowly from left to right. Each Holy Thursday paso needs at least 30 bearers; the Paso Grande of Pae Jesús about 80; and the Holy Sepulchre about 60, only 12 of whom can be seen.", "dato": ""}
