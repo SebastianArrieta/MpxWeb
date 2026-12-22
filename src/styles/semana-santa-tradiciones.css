@@ -114,6 +114,7 @@
   background: var(--ss-turqui);
   box-shadow: 0 0 0 1px var(--border);
 }
+/* Con el visor 3D las prendas son botones: la elegida se separa en el modelo */
 .ss-tr-piezas {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -132,6 +133,95 @@
   color: var(--foreground);
 }
 .ss-tr-piezas p { margin: 0; font-size: 0.95rem; line-height: 1.65; color: var(--muted-foreground); }
+
+.ss-tr-vestimenta--3d .ss-tr-piezas { grid-template-columns: 1fr; gap: 0; border-bottom: 1px solid var(--border); }
+.ss-tr-vestimenta--3d .ss-tr-piezas li {
+  position: relative;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+.ss-tr-vestimenta--3d .ss-tr-piezas li::before {
+  content: '';
+  position: absolute;
+  inset: -1px 0 auto;
+  height: 2px;
+  background: var(--ss-turqui);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.ss-tr-vestimenta--3d .ss-tr-piezas li.is-on::before { transform: scaleX(1); }
+.ss-tr-vestimenta--3d .ss-tr-piezas h3 { margin: 0; }
+.ss-tr-pieza__boton {
+  display: flex;
+  gap: 0.9rem;
+  align-items: baseline;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.8rem 0 0.45rem;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+}
+.ss-tr-pieza__boton .ss-chapter__num { margin: 0; }
+.ss-tr-pieza__boton:hover,
+.ss-tr-piezas li.is-on .ss-tr-pieza__boton { color: var(--ss-turqui); }
+.ss-tr-pieza__boton:focus-visible,
+.ss-tr-visor__lienzo:focus-visible { outline: 2px solid var(--ss-turqui); outline-offset: 2px; }
+.ss-tr-pieza__texto { padding-bottom: 1rem; }
+
+.ss-tr-visor {
+  position: relative;
+  height: min(125vw, 31rem);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: radial-gradient(circle at 50% 42%, var(--card) 0 28%, var(--muted-surface) 100%);
+}
+.ss-tr-visor__lienzo { position: absolute; inset: 0; opacity: 0; transition: opacity 0.6s ease; }
+.ss-tr-visor.is-ready .ss-tr-visor__lienzo { opacity: 1; }
+/* pan-y: el dedo sigue desplazando la página en vertical y gira en horizontal */
+.ss-tr-visor canvas { display: block; width: 100%; height: 100%; touch-action: pan-y; user-select: none; }
+.ss-tr-visor__ayuda {
+  position: absolute;
+  inset: auto 0 0;
+  margin: 0;
+  padding: 0.75rem 1rem;
+  font-size: 0.82rem;
+  text-align: center;
+  color: var(--muted-foreground);
+  pointer-events: none;
+}
+.ss-tr-visor__nombre {
+  position: absolute;
+  top: 0.75rem;
+  left: 1rem;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  line-height: 2.75rem;
+  color: var(--ss-turqui);
+  pointer-events: none;
+}
+.ss-tr-visor__completo {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ss-turqui);
+  cursor: pointer;
+}
+.ss-tr-visor__completo:hover { border-color: var(--ss-turqui); }
+.ss-tr-visor__completo:focus-visible { outline: 2px solid var(--ss-turqui); outline-offset: 2px; }
 
 /* ---------- Los que anuncian el paso ---------- */
 .ss-tr-roles { padding-top: clamp(2.25rem, 4.5vw, 3.25rem); }
@@ -266,6 +356,14 @@
 @media (min-width: 860px) {
   .ss-tr-cristos__grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); }
   .ss-tr-vestimenta { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); }
+  .ss-tr-vestimenta--3d {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    grid-template-rows: auto 1fr;
+  }
+  .ss-tr-vestimenta--3d .ss-tr-visor {
+    grid-area: 1 / 2 / span 2 / 3;
+    height: clamp(34rem, 82vh, 46rem);
+  }
   .ss-tr-santica__grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); }
   .ss-tr-historia__lista { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
   .ss-tr-historia__lista { align-items: start; }
@@ -276,4 +374,25 @@
   .ss-tr-piezas { grid-template-columns: 1fr; }
   .ss-tr-cajas { grid-template-columns: 1fr; }
   .ss-tr-datos > div { grid-template-columns: 1fr; gap: 0.25rem; }
+}
+
+/* En pantallas angostas la lista queda bajo el visor: solo la prenda elegida
+   muestra su texto, para que quepa junto al modelo. */
+@media (max-width: 859px) {
+  .ss-tr-vestimenta--3d .ss-tr-pieza__texto {
+    display: grid;
+    grid-template-rows: 0fr;
+    padding: 0;
+    visibility: hidden;
+    transition: grid-template-rows 0.35s ease, visibility 0.35s;
+  }
+  .ss-tr-vestimenta--3d li.is-on .ss-tr-pieza__texto { grid-template-rows: 1fr; visibility: visible; }
+  .ss-tr-pieza__texto > p { overflow: hidden; min-height: 0; }
+  .ss-tr-vestimenta--3d li.is-on .ss-tr-pieza__texto > p { padding-bottom: 1rem; }
+  .ss-tr-pieza__boton { padding-bottom: 0.8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ss-tr-visor__lienzo,
+  .ss-tr-pieza__texto,
+  .ss-tr-vestimenta--3d .ss-tr-piezas li::before { transition: none !important; }
 }

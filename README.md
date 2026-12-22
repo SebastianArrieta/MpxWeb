@@ -72,6 +72,7 @@ VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/xxxxxxx
 ## Scripts útiles
 
 - `npm run media:localize` — descarga a `public/media/images/` las imágenes que todavía se cargan desde Lovable y reescribe las rutas en `content/`, `Home.tsx` e `index.html`. Usa `-- --dry` para ver qué haría sin tocar nada. Se ejecuta una vez y se comitean las imágenes.
+- `scripts/nazareno-3d.py` — genera con Blender (sin instalarlo, vía `uv`) el modelo 3D de la vestimenta del nazareno, `public/media/models/nazareno.glb`. Los comandos están al inicio del archivo; solo hace falta para retocar el modelo.
 - `npm run places:report` — lista qué datos le faltan a cada lugar del mapa (coordenadas, horario, teléfono, foto).
 
 ## Cómo subir imágenes y audios (sin base de datos)
