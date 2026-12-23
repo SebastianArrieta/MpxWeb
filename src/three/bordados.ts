@@ -126,20 +126,21 @@ function trompeta(ctx: Ctx, x: number, y: number, size: number, tinta: Tinta) {
   })
 }
 
-/** Half of the sash: x runs from the shoulder to the tip of the V. */
+const LARGO_CINTA = 2752
+/** Half of the sash: x runs from the middle of the back, over the shoulder, to the tip of the V. */
 const CINTA: Diseno = {
-  ancho: 1536, alto: 240,
+  ancho: LARGO_CINTA, alto: 240,
   color: { fondo: '#5b1a86', hilo: '#dca53c', sombra: '#4a136f' },
   dibujar(ctx, tinta) {
     ctx.fillStyle = tinta.hilo
-    for (const y of [0, 222]) ctx.fillRect(0, y, 1536, 18)
-    ctx.fillRect(0, 0, 16, 240)
+    for (const y of [0, 222]) ctx.fillRect(0, y, LARGO_CINTA, 18)
     ctx.fillStyle = tinta.sombra
-    for (const y of [22, 215]) ctx.fillRect(0, y, 1536, 3)
-    laurel(ctx, 190, 122, 168, tinta.hilo, -Math.PI / 2)
-    cruzMompox(ctx, 470, 120, 150, tinta.hilo)
-    laurel(ctx, 750, 122, 168, tinta.hilo, -Math.PI / 2)
-    cruzMompox(ctx, 1030, 120, 150, tinta.hilo)
+    for (const y of [22, 215]) ctx.fillRect(0, y, LARGO_CINTA, 3)
+    for (let i = 0; i < 8; i++) {
+      const x = 286 + i * 280
+      if (i % 2) cruzMompox(ctx, x, 120, 150, tinta.hilo)
+      else laurel(ctx, x, 122, 168, tinta.hilo, -Math.PI / 2)
+    }
   },
 }
 

@@ -182,10 +182,10 @@ def fitted(ob, uv):
     return ob
 
 
-def sheet(name, P, uv, thickness=0.0016):
-    """Mesh from a grid of points (rows, columns, 3)."""
+def sheet(name, P, uv, thickness=0.0016, closed=False):
+    """Mesh from a grid of points (rows, columns, 3); `closed` joins the last row to the first."""
     rows, cols = P.shape[:2]
-    fs = [(i * cols + k, i * cols + k + 1, (i + 1) * cols + k + 1, (i + 1) * cols + k) for i in range(rows - 1) for k in range(cols - 1)]
+    fs = [(i * cols + k, i * cols + k + 1, (i + 1) % rows * cols + k + 1, (i + 1) % rows * cols + k) for i in range(rows - (not closed)) for k in range(cols - 1)]
     ob = fitted(B.mesh_object(name, P.reshape(-1, 3), fs), uv.reshape(-1, 2))
     if thickness:
         m = ob.modifiers.new('s', 'SOLIDIFY')
@@ -194,8 +194,10 @@ def sheet(name, P, uv, thickness=0.0016):
     return ob
 
 
-def rest_on(P, bvh, lift, centre, rounds=60, reach=0.35):
+def rest_on(P, bvh, lift, centre, rounds=60, reach=0.35, closed=False):
     """Pushes a grid out until it rests on the cloth, bridging the folds under it."""
+    def pad(a):
+        return np.pad(np.pad(a, ((1, 1), (0, 0)), mode='wrap' if closed else 'edge'), ((0, 0), (1, 1)), mode='edge')
     C = np.array([tuple(centre(V(p))) for p in P.reshape(-1, 3)]).reshape(P.shape)
     D = P - C
     D /= np.linalg.norm(D, axis=2, keepdims=True)
@@ -207,13 +209,13 @@ def rest_on(P, bvh, lift, centre, rounds=60, reach=0.35):
             ground[i, j] = (hit[0] - V(C[i, j])).length if hit[0] else np.nan
     ok = ~np.isnan(ground)
     ground[~ok] = np.interp(np.flatnonzero(~ok.ravel()), np.flatnonzero(ok.ravel()), ground[ok])
-    e = np.pad(ground, 1, mode='edge')                     # folds may rise between two samples
+    e = pad(ground)                     # folds may rise between two samples
     ground = np.max([e[1 + a:e.shape[0] - 1 + a, 1 + b:e.shape[1] - 1 + b] for a in (-1, 0, 1) for b in (-1, 0, 1)], 0) + lift
     r = ground.copy()
     for _ in range(rounds):
-        e = np.pad(r, 1, mode='edge')
+        e = pad(r)
         r = np.maximum((e[:-2, 1:-1] + e[2:, 1:-1] + e[1:-1, :-2] + e[1:-1, 2:]) / 4, ground)
-    e = np.pad(r, 1, mode='edge')
+    e = pad(r)
     r = (e[:-2, 1:-1] + e[2:, 1:-1] + e[1:-1, :-2] + e[1:-1, 2:]) / 4 * 0.5 + r * 0.5
     return C + D * r[..., None]
 
@@ -325,7 +327,9 @@ def build_cap():
 
 # ---------- sash ----------
 SASH_W = 0.074
-SASH_PATH = [(0.170, 0.085, 1.455), (0.186, 0.045, 1.466), (0.190, -0.010, 1.455), (0.172, -0.075, 1.405), (0.135, -0.135, 1.330), (0.070, -0.175, 1.222), (-0.020, -0.195, 1.080), (-0.150, -0.200, 0.875)]
+# Half of the ribbon, from the middle of the back, over the shoulder, to the tip on the chest
+SASH_PATH = [(-0.130, 0.215, 1.170), (-0.020, 0.205, 1.262), (0.070, 0.180, 1.335), (0.135, 0.135, 1.405), (0.172, 0.085, 1.450), (0.186, 0.045, 1.466),
+             (0.190, -0.010, 1.455), (0.172, -0.075, 1.405), (0.135, -0.135, 1.330), (0.070, -0.175, 1.222), (-0.020, -0.195, 1.080), (-0.150, -0.200, 0.875)]
 
 
 def chest_centre(p):
@@ -346,15 +350,15 @@ def roll_down(cloth, start, lean, length, lift=0.005, steps=8):
 
 
 def build_sash(tassels):
-    """Purple ribbon in a V over the mantle, from shoulder to shoulder."""
+    """Purple ribbon that goes all the way round over the mantle, in a V on the chest and on the back."""
     cloth = B.surface('manto', 'cierre')
     keys = np.array(SASH_PATH)
     t = np.linspace(0, 1, len(keys))
-    fine = np.linspace(0, 1, 160)
+    fine = np.linspace(0, 1, 250)
     C = np.stack([np.interp(fine, t, keys[:, c]) for c in range(3)], 1)
     for _ in range(60):
         C[1:-1] = (C[:-2] + 2 * C[1:-1] + C[2:]) / 4
-    rows, cols = 74, 13
+    rows, cols = 122, 13
     halves = []
     for s in (-1, 1):
         lines = []
@@ -366,30 +370,35 @@ def build_sash(tassels):
                 normal = (V(C[i]) - chest_centre(V(C[i]))).normalized()
                 line.append(np.array(V(C[i]) + normal.cross(d).normalized() * w))
             line = np.array(line)
-            stop = int(np.argmax(line[:, 0] < 0))              # both halves meet at the middle
-            a, b = line[stop - 1], line[stop]
-            line = np.vstack([line[:stop], a + (b - a) * a[0] / (a[0] - b[0])])
+            inside = np.flatnonzero(line[:, 0] > 0)            # both halves meet at the middle
+            first, last = inside[0], inside[-1]
+            ends = [a + (b - a) * a[0] / (a[0] - b[0]) for a, b in ((line[first], line[first - 1]), (line[last], line[last + 1]))]
+            line = np.vstack([ends[0], line[first:last + 1], ends[1]])
             arc = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(line, axis=0), axis=1))])
             g = np.linspace(0, arc[-1], rows)
             lines.append(np.stack([np.interp(g, arc, line[:, c]) for c in range(3)], 1))
         P = np.stack(lines, 1)
         P[..., 0] *= s
         halves.append(P)
-    # One grid across the tip, so the ribbon is smoothed as a whole
-    whole = np.concatenate([halves[0], halves[1][::-1][1:]], 0)
-    whole = rest_on(whole, cloth, 0.0045, chest_centre, 70)
+    # One closed grid, so the ribbon is smoothed as a whole
+    whole = np.concatenate([halves[0], halves[1][::-1][1:-1]], 0)
+    whole = rest_on(whole, cloth, 0.0045, chest_centre, 70, closed=True)
+    # Emblems are spread by the real length of each half, so lifted arms do not stretch some of them
+    middle = whole[:, cols // 2]
+    halfway = [np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(line, axis=0), axis=1))]) for line in (middle[:rows], np.concatenate([middle[:1], middle[rows - 1:][::-1]]))]
+    along = np.concatenate([halfway[0] / halfway[0][-1], (halfway[1] / halfway[1][-1])[::-1][1:-1]])
     uv = np.zeros((*whole.shape[:2], 2))
-    along = np.concatenate([np.linspace(0, 1, rows), np.linspace(1, 0, rows)[1:]])
     uv[..., 0] = along[:, None]
     uv[..., 1] = np.linspace(0, 1, cols)[None]
-    sheet('cinta', whole, uv, 0.0022)
+    sheet('cinta', whole, uv, 0.0022, closed=True)
     names = []
     # The lowest corner of the V
     tip = min((whole[rows - 1, 0], whole[rows - 1, -1]), key=lambda p: p[2])
     names.append(tassels.hang(tip + np.array((0, -0.002, 0.001)), (0, -0.06, -1), 0.055, 1.1))
     # A bow with two tassels on each shoulder
     knots = []
-    for s, row in ((-1, 9), (1, len(whole) - 10)):
+    top = int(np.argmin(np.abs(middle[:rows, 1] - 0.04)))
+    for s, row in ((-1, top), (1, len(whole) - top)):
         edge = max((whole[row, 0], whole[row, -1]), key=lambda p: abs(p[0]))
         k = V(whole[row, cols // 2]).lerp(V(edge), 0.45)
         out = (k - chest_centre(k)).normalized()
