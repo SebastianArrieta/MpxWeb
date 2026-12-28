@@ -1,0 +1,81 @@
+[
+  {
+    "id": "semana-santa",
+    "pascua": [-10, 1],
+    "enlace": "/semana-santa",
+    "portada": { "src": "media/images/semana-santa/pasos/cruz-de-mompox.webp" },
+    "fotos": [
+      { "src": "media/images/semana-santa/pasos/nazareno.webp", "w": 1600, "h": 1068 },
+      { "src": "media/images/eventos/ramos.webp", "w": 800, "h": 534 },
+      { "src": "media/images/eventos/paso-grande.webp", "w": 800, "h": 534 }
+    ]
+  },
+  {
+    "id": "corpus",
+    "pascua": [63],
+    "portada": { "src": "media/images/hero/hero-02-inmaculada.webp" }
+  },
+  {
+    "id": "patrias",
+    "anual": ["08-03", "08-08"],
+    "portada": { "src": "media/images/eventos/fiestas-patrias.webp" },
+    "fotos": [
+      {
+        "src": "media/images/eventos/fiestas-patrias.webp",
+        "w": 1200,
+        "h": 798,
+        "credito": "NatalyG2, Wikimedia Commons, CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": "carreras",
+    "ediciones": ["2024-08-18", "2026-08-16"],
+    "mesHabitual": 8,
+    "enlace": "/carreras",
+    "portada": { "src": "media/images/jazz/fotos/sax-atardecer.webp" }
+  },
+  {
+    "id": "jazz",
+    "ediciones": [["2026-09-03", "2026-09-05"]],
+    "mesHabitual": 9,
+    "enlace": "/festival-jazz",
+    "portada": { "src": "media/images/jazz/fotos/concierto-cantante.webp" },
+    "fotos": [
+      { "src": "media/images/eventos/afiche-jazz-2026.webp", "w": 340, "h": 606 },
+      { "src": "media/images/eventos/rio-de-gente.webp", "w": 800, "h": 1000 }
+    ]
+  },
+  {
+    "id": "cristo",
+    "anual": "09-14",
+    "enlace": "/semana-santa",
+    "portada": { "src": "media/images/eventos/santisimo-cristo.webp" },
+    "fotos": [{ "src": "media/images/eventos/santisimo-cristo.webp", "w": 900, "h": 1350 }]
+  },
+  {
+    "id": "difuntos",
+    "anual": ["11-01", "11-02"],
+    "portada": { "src": "media/images/semana-santa/pasos/alumbrado-cementerio.webp" },
+    "fotos": [{ "src": "media/images/semana-santa/pasos/alumbrado-cementerio.webp", "w": 1600, "h": 1068 }]
+  },
+  {
+    "id": "inmaculada",
+    "anual": "12-08",
+    "portada": { "src": "media/images/hero/hero-02-inmaculada.webp" },
+    "fotos": [{ "src": "media/images/hero/hero-02-inmaculada.webp", "w": 1920, "h": 1440 }]
+  },
+  {
+    "id": "midnight",
+    "enlace": "/mompox-midnight",
+    "portada": { "src": "media/images/eventos/calle-del-medio.webp" },
+    "fotos": [
+      {
+        "src": "media/images/eventos/calle-del-medio.webp",
+        "w": 1200,
+        "h": 800,
+        "credito": "cesar pineda, Wikimedia Commons, CC BY-SA 3.0"
+      }
+    ]
+  }
+]

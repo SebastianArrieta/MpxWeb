@@ -378,7 +378,7 @@ h1, h2, h3, .site-logo__name { font-family: var(--font-serif); font-weight: 500;
 h4 { font-family: var(--font-serif); }
 .site-header { background: rgba(250, 246, 237, 0.72); border-bottom-color: var(--sand); box-shadow: none; }
 .site-header__inner {
-  width: min(72rem, 100%);
+  width: min(calc(var(--page-w) - 1.75rem), 100%);
   grid-template-columns: auto minmax(0, 1fr) auto;
   min-height: 62px;
   padding: 0.7rem 1rem;
@@ -481,7 +481,7 @@ h4 { font-family: var(--font-serif); }
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 1rem;
-  width: min(72rem, 100%);
+  width: min(calc(var(--page-w) - 1.75rem), 100%);
   margin: 0 auto;
   padding: 1.5rem 1rem;
   list-style: none;
@@ -489,7 +489,7 @@ h4 { font-family: var(--font-serif); }
 .trust-strip > ul > li { min-width: 0; color: var(--muted); font-size: 0.9rem; }
 .trust-strip__item { display: flex; align-items: flex-start; gap: 0.55rem; line-height: 1.4; }
 .trust-strip__seal { flex: 0 0 auto; margin-top: 0.05rem; color: var(--mpx-ocre); }
-.home__start { width: min(72rem, 100%); padding-top: 4rem; padding-bottom: 1rem; }
+.home__start { width: min(calc(var(--page-w) - 1.75rem), 100%); padding-top: 4rem; padding-bottom: 1rem; }
 .home__start .section__title { margin: 0; font-size: clamp(2rem, 4vw, 2.5rem); }
 .home__start-grid { grid-template-columns: 1fr; gap: 1.5rem; margin-top: 2rem; }
 .start-card { border-radius: calc(var(--radius) + 4px); background: var(--card); box-shadow: 0 0 0 1px var(--sand); }
@@ -509,7 +509,7 @@ h4 { font-family: var(--font-serif); }
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
-  width: min(72rem, 100%);
+  width: min(calc(var(--page-w) - 1.75rem), 100%);
   margin: 0 auto;
   padding: 3rem 1rem;
 }
@@ -605,7 +605,7 @@ h4 { font-family: var(--font-serif); }
   align-items: center;
   justify-content: space-between;
   gap: 1rem 2rem;
-  width: min(1120px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 3.75rem), calc(100% - 2rem));
   margin: clamp(1.5rem, 4vw, 2.5rem) auto 0;
   padding: 1.25rem 3.5rem 1.25rem 1.5rem;
   border: 1px solid var(--border);

@@ -6,15 +6,9 @@
    SKILLS/DESIGN.MD (nunca --primary ni --accent crudos en texto pequeño).
    =========================================================================== */
 
-.app-shell:has(.ss-page) {
-  /* Las secciones a todo el ancho usan 100vw, que incluye la barra de scroll;
-     clip, a diferencia de hidden, no rompe el índice fijo. */
-  overflow-x: clip;
-}
-
 .ss-page {
   width: 100%;
-  max-width: 1060px;
+  max-width: calc(var(--page-w) - 7.5rem);
   margin-inline: auto;
   padding-bottom: clamp(2rem, 4.5vw, 3.75rem);
   color: var(--foreground);
@@ -839,7 +833,7 @@
 }
 
 .ss-afiches__head {
-  width: min(1060px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 7.5rem), calc(100% - 2rem));
   margin: 0 auto clamp(1.5rem, 3vw, 2.25rem);
   display: flex;
   flex-wrap: wrap;
@@ -976,7 +970,7 @@
   align-items: stretch;
   gap: clamp(1.15rem, 2.4vw, 1.85rem);
   width: max-content;
-  padding-inline: max(1rem, calc((100vw - 1060px) / 2));
+  padding-inline: max(1rem, calc((100vw - var(--page-w) + 7.5rem) / 2));
 }
 
 .ss-afiche {
@@ -1037,7 +1031,7 @@
 }
 
 .ss-afiche__progress {
-  width: min(1060px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 7.5rem), calc(100% - 2rem));
   height: 2px;
   margin: 0.75rem auto 0;
   background: var(--border);

@@ -37,7 +37,7 @@
 
 .marchas__inner {
   position: relative;
-  width: min(1140px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 2.5rem), calc(100% - 2rem));
   margin-inline: auto;
 }
 

@@ -5,12 +5,6 @@
    rosette, drawn as SVG, opens the story. Loaded after historia-rio.css.
    =========================================================================== */
 
-.app-shell:has(.relato) {
-  /* Lets the story bleed to the window edges without a horizontal scrollbar
-     (100vw includes the scrollbar); clip, unlike hidden, keeps sticky working. */
-  overflow-x: clip;
-}
-
 .relato {
   --relato-gold: #e2ad4a;
   --relato-cal: #fff6e6;

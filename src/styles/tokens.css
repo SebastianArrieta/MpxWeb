@@ -35,6 +35,10 @@
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --header-h: 56px;
 
+  /* Width of the main column, shared by header, pages and footer. 1180px on
+     laptops; from about 1575px it grows with the window up to 80rem. */
+  --page-w: clamp(73.75rem, 75vw, 80rem);
+
   /* Marca Mompox (nombres de material: cal, ocre, teja, ceiba, barro…) */
   --mpx-cal: var(--background);
   --mpx-ocre: var(--primary);

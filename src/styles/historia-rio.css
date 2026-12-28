@@ -174,7 +174,7 @@
 .section--timeline-rio .rio__head,
 .section--timeline-rio .rio__hint,
 .section--timeline-rio .timeline-scrolly__cultural {
-  width: min(1140px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 2.5rem), calc(100% - 2rem));
   margin-inline: auto;
 }
 
@@ -453,7 +453,7 @@
 .rio__stage {
   position: relative;
   z-index: 1;
-  width: min(1140px, calc(100% - 2rem));
+  width: min(calc(var(--page-w) - 2.5rem), calc(100% - 2rem));
   margin-inline: auto;
 }
 
