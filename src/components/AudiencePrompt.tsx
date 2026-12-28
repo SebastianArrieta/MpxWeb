@@ -46,47 +46,42 @@ export default function AudiencePrompt() {
         >
           <div className="audience-bar__wrap">
             <div className="audience-bar__inner">
-              <div className="audience-bar__label">
-                <span className="audience-bar__dot" aria-hidden="true" />
-                <p id="audience-prompt-title" className="audience-bar__question">
-                  {l.pregunta}
-                </p>
-              </div>
+              <p id="audience-prompt-title" className="audience-bar__question">
+                {l.pregunta}
+              </p>
 
-              <div className="audience-bar__controls">
-                <div
-                  className="audience-bar__toggle"
-                  role="group"
-                  aria-labelledby="audience-prompt-title"
-                >
-                  <button
-                    type="button"
-                    className={`audience-bar__option${audience === 'visitante' ? ' is-active' : ''}`}
-                    aria-pressed={audience === 'visitante'}
-                    onClick={() => choose('visitante')}
-                  >
-                    {l.opcionVisitante}
-                  </button>
-                  <button
-                    type="button"
-                    className={`audience-bar__option${audience === 'momposino' ? ' is-active' : ''}`}
-                    aria-pressed={audience === 'momposino'}
-                    onClick={() => choose('momposino')}
-                  >
-                    {l.opcionMomposino}
-                  </button>
-                </div>
-
+              <div
+                className="audience-bar__toggle"
+                role="group"
+                aria-labelledby="audience-prompt-title"
+              >
                 <button
                   type="button"
-                  className="audience-bar__close"
-                  aria-label={l.cerrar}
-                  title={l.cerrar}
-                  onClick={dismiss}
+                  className={`audience-bar__option${audience === 'visitante' ? ' is-active' : ''}`}
+                  aria-pressed={audience === 'visitante'}
+                  onClick={() => choose('visitante')}
                 >
-                  <span aria-hidden="true">×</span>
+                  {l.opcionVisitante}
+                </button>
+                <button
+                  type="button"
+                  className={`audience-bar__option${audience === 'momposino' ? ' is-active' : ''}`}
+                  aria-pressed={audience === 'momposino'}
+                  onClick={() => choose('momposino')}
+                >
+                  {l.opcionMomposino}
                 </button>
               </div>
+
+              <button
+                type="button"
+                className="audience-bar__close"
+                aria-label={l.cerrar}
+                title={l.cerrar}
+                onClick={dismiss}
+              >
+                <span aria-hidden="true">×</span>
+              </button>
             </div>
           </div>
         </motion.section>

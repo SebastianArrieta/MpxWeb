@@ -106,17 +106,22 @@ function Proximo({ portada }: { portada: Portada }) {
       const fin = diasHasta(ev.fin, hoy)
       if (fin < 0) continue
       const plantilla = n > 1 ? portada.proximo.antes : n === 1 ? portada.proximo.manana : portada.proximo.durante
-      return { ev, texto: plantilla.replace('{n}', String(n)).replace('{evento}', ev.nombre), activo: n <= 0 }
+      const [antes, despues = ''] = plantilla.replace('{n}', '').trim().split('{evento}')
+      return { ev, n, antes, despues }
     }
     return null
   }, [portada])
   if (!info) return null
   return (
-    <Link to={info.ev.to} className={`portada-proximo${info.activo ? ' is-activo' : ''}`}>
-      <span className="portada-proximo__punto" aria-hidden="true" />
-      <span className="portada-proximo__texto">{info.texto}</span>
-      <span className="portada-proximo__fechas">{info.ev.fechas}</span>
-      <Flecha />
+    <Link to={info.ev.to} className="portada-proximo">
+      {info.n > 1 ? <span className="portada-proximo__numero">{info.n}</span> : null}
+      <span className="portada-proximo__texto">
+        {' '}
+        {info.antes}
+        <span className="portada-proximo__evento">{info.ev.nombre}</span>
+        {info.despues}
+        <span className="portada-proximo__fechas"> {info.ev.fechas}</span>
+      </span>
     </Link>
   )
 }
@@ -266,6 +271,8 @@ export default function Home() {
               {labels.inicio.ctaTours}
             </Link>
           </motion.div>
+        </motion.div>
+        <motion.div className="portada-proximo-lugar" style={{ opacity: overlayOpacity }}>
           <motion.div
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
@@ -296,10 +303,6 @@ export default function Home() {
             </button>
           ))}
         </div>
-        <div className="hero__scroll-cue" aria-hidden="true">
-          <span className="hero__scroll-dot" />
-          <span className="hero__scroll-line" />
-        </div>
       </section>
 
       <section className="trust-strip" aria-label={labels.inicio.reconocimientos.join(', ')}>
@@ -309,11 +312,9 @@ export default function Home() {
             return (
               <li key={badge} className="trust-strip__cell">
                 <Reveal delay={i * 0.06} y={8} className="trust-strip__item">
-                  <span className="trust-strip__seal" aria-hidden="true">✦</span>
-                  <span className="trust-strip__text">
-                    <strong className="trust-strip__title">{title}</strong>
-                    {issuer ? <span className="trust-strip__issuer">{issuer}</span> : null}
-                  </span>
+                  <Filigrana className="trust-strip__filigrana" width={130} />
+                  <strong className="trust-strip__title">{title}</strong>
+                  {issuer ? <span className="trust-strip__issuer"> {issuer}</span> : null}
                 </Reveal>
               </li>
             )
