@@ -228,13 +228,28 @@
 .capitulo--panorama .capitulo__link--main,
 .capitulo--noche .capitulo__link--main { color: oklch(80% 0.13 75); }
 
+/* Wide screens: chapter text on the left lines up with the logo.
+   Percentages resolve against the grid area: half the page in --derecha,
+   the whole page in --panorama. */
+@media (min-width: 1440px) {
+  .capitulo--derecha .capitulo__copy {
+    grid-column: 1 / 7;
+    padding-left: calc(100% - var(--page-w) / 2 + 2.375rem);
+  }
+  .capitulo--panorama .capitulo__copy {
+    grid-column: 1 / -1;
+    padding-left: calc((100% - var(--page-w)) / 2 + 2.375rem);
+    padding-right: 40%;
+  }
+}
+
 /* Aire entre capítulos claros */
 .capitulo--derecha,
 .capitulo--izquierda { margin: clamp(3rem, 7vw, 6rem) 0; }
 
 /* ---------- Planea tu viaje (mosaico) ---------- */
 .portada-planea {
-  max-width: 76rem;
+  max-width: max(76rem, calc(var(--page-w) - 1.5rem));
   margin: 0 auto;
   padding: clamp(4rem, 9vw, 7rem) 1.25rem;
   border-top: 1px solid var(--border);

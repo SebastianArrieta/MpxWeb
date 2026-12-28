@@ -262,7 +262,7 @@
   grid-template-columns: minmax(0, 1.7fr) minmax(16rem, 1fr);
   gap: clamp(1.25rem, 3vw, 2.5rem);
   align-items: center;
-  width: min(1180px, 100%);
+  width: min(var(--page-w), 100%);
   max-height: 100%;
   color: oklch(94% 0.015 80);
 }

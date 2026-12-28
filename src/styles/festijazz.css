@@ -12,7 +12,7 @@
   padding-bottom: clamp(2rem, 4.5vw, 3.75rem);
 }
 
-/* Bands escape the 1180px main column and run edge to edge. */
+/* Bands escape the main column and run edge to edge. */
 .jazz-hero,
 .jazz-tema {
   width: 100vw;
@@ -87,7 +87,7 @@
 .jazz-hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-  min-height: clamp(420px, 44vw, 620px);
+  min-height: clamp(26.25rem, 44vw, 38.75rem);
   margin-top: calc(-1 * clamp(1rem, 2vw, 1.75rem));
   color: var(--jazz-cream);
   background: var(--jazz-night);
@@ -98,7 +98,7 @@
   flex-direction: column;
   justify-content: flex-end;
   padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.5rem, 4vw, 3.5rem) clamp(2.5rem, 5vw, 4rem)
-    max(clamp(1.5rem, 4vw, 3.5rem), calc((100vw - 1180px) / 2 + 2rem));
+    max(clamp(1.5rem, 4vw, 3.5rem), calc((100vw - var(--page-w)) / 2 + 2rem));
 }
 
 .jazz-hero .jazz-label {
@@ -257,7 +257,7 @@
 }
 
 .jazz-tema:nth-child(even) .jazz-tema__copy {
-  padding-left: max(clamp(1.5rem, 5vw, 4.5rem), calc((100vw - 1180px) / 2 + 2rem));
+  padding-left: max(clamp(1.5rem, 5vw, 4.5rem), calc((100vw - var(--page-w)) / 2 + 2rem));
   max-width: none;
 }
 
