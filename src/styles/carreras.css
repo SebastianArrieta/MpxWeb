@@ -399,17 +399,3 @@
 @media (prefers-reduced-motion: reduce) {
   .rc-card, .start-card--races, .rc-sources__toggle::after { transition: none; }
 }
-
-/* /eventos: un solo mosaico (diseño de Mompox de cerca) */
-.eventos-fiestas .detalles { margin-top: 0; }
-.eventos-fiestas__fuente {
-  margin: 1.4rem 0 0;
-  color: var(--muted-foreground);
-  font-size: 0.85rem;
-  line-height: 1.5;
-}
-.eventos-fiestas__fuente a { color: var(--primary-text); font-weight: 600; text-underline-offset: 3px; }
-@media (min-width: 861px) {
-  .eventos-fiestas .detalles__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-.eventos-fiestas .detalles__seccion { padding-top: 0.5rem; border-top: 0; }

@@ -7,15 +7,6 @@ export type Dia = { y: number; m: number; d: number }
 
 export type EventoCalendario = {
   id: string
-  title: string
-  /** Name inside a sentence, e.g. "la Semana Santa". Defaults to title. */
-  frase?: string
-  tono: 'ss' | 'jazz' | 'otros'
-  texto: string
-  /** Own page. Without it, "Ver más" opens the festival's tile in the mosaic. */
-  to?: string
-  /** Id of the matching item in labels.eventos.fiestas. */
-  fiesta?: string
   /** Days relative to Easter Sunday, e.g. [-10, 0]. Repeats every year. */
   pascua?: number[]
   /** Fixed yearly date "MM-DD", or a range ["MM-DD", "MM-DD"]. */
@@ -105,50 +96,75 @@ export function occurrencesInYear(ev: EventoCalendario, y: number): Ocurrencia[]
   return out
 }
 
-/** Occurrences that overlap a month, sorted by start. */
-export function occurrencesInMonth(events: EventoCalendario[], y: number, m: number): Ocurrencia[] {
-  const first = dayNumber({ y, m, d: 1 })
-  const last = dayNumber({ y, m: m + 1, d: 0 })
-  return events
-    .flatMap((ev) => [...occurrencesInYear(ev, y - 1), ...occurrencesInYear(ev, y), ...occurrencesInYear(ev, y + 1)])
-    .filter((o) => dayNumber(o.desde) <= last && dayNumber(o.hasta) >= first)
-    .filter((o, i, all) => all.findIndex((x) => x.evento.id === o.evento.id && dayNumber(x.desde) === dayNumber(o.desde)) === i)
-    .sort((a, b) => dayNumber(a.desde) - dayNumber(b.desde))
-}
-
 export type Proximo =
   | { tipo: 'fecha'; ocurrencia: Ocurrencia; orden: number }
   | { tipo: 'pendiente'; evento: EventoCalendario; y: number; m: number; orden: number }
+  | { tipo: 'sinFecha'; evento: EventoCalendario; orden: number }
 
 /**
- * The next occurrence of every event from `hoy` on. Events whose next
- * edition has no announced date are listed by their usual month.
+ * Every event once, in the order it comes from `hoy` on. Events whose next
+ * edition has no announced date go by their usual month; those without a
+ * usual month close the list.
  */
 export function upcoming(events: EventoCalendario[], hoy: Dia): Proximo[] {
   const now = dayNumber(hoy)
-  const list: Proximo[] = []
-  for (const ev of events) {
+  const list = events.map((ev): Proximo => {
     const next = [hoy.y, hoy.y + 1]
       .flatMap((y) => occurrencesInYear(ev, y))
       .filter((o) => dayNumber(o.hasta) >= now)
       .sort((a, b) => dayNumber(a.desde) - dayNumber(b.desde))[0]
-    if (next) {
-      list.push({ tipo: 'fecha', ocurrencia: next, orden: dayNumber(next.desde) })
-      continue
-    }
+    if (next) return { tipo: 'fecha', ocurrencia: next, orden: dayNumber(next.desde) }
     if (ev.mesHabitual) {
       const m = ev.mesHabitual - 1
-      const y = dayNumber({ y: hoy.y, m: m + 1, d: 0 }) >= now ? hoy.y : hoy.y + 1
-      list.push({ tipo: 'pendiente', evento: ev, y, m, orden: dayNumber({ y, m, d: 15 }) })
+      // This year's edition may already be over although its month is not.
+      const pasada = dayNumber({ y: hoy.y, m: m + 1, d: 0 }) < now || occurrencesInYear(ev, hoy.y).length > 0
+      const y = pasada ? hoy.y + 1 : hoy.y
+      // Within the month, keep the place of the latest edition.
+      const ultima = ev.ediciones?.flat().pop()
+      const d = ultima ? parse(ultima).d : 1
+      return { tipo: 'pendiente', evento: ev, y, m, orden: dayNumber({ y, m, d }) }
     }
-  }
+    return { tipo: 'sinFecha', evento: ev, orden: Number.MAX_SAFE_INTEGER }
+  })
   return list.sort((a, b) => a.orden - b.orden)
+}
+
+type Lang = 'es' | 'en'
+
+const formato = (lang: Lang, opts: Intl.DateTimeFormatOptions) => (f: Dia) =>
+  new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'es-CO', { ...opts, timeZone: 'UTC' }).format(Date.UTC(f.y, f.m, f.d))
+
+const mayuscula = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
+
+export const nombreMes = (m: number, lang: Lang) => formato(lang, { month: 'long' })({ y: 2024, m, d: 1 })
+
+/** "24 de marzo" / "24 March". */
+export const diaMes = (f: Dia, lang: Lang) => `${f.d}${lang === 'en' ? ' ' : ' de '}${nombreMes(f.m, lang)}`
+
+/** Compact date for lists: "18–29 marzo", "30 mayo", "22 mar – 2 abr". */
+export function fechaBreve({ desde, hasta }: Ocurrencia, lang: Lang): string {
+  if (dayNumber(desde) === dayNumber(hasta)) return `${desde.d} ${nombreMes(desde.m, lang)}`
+  if (desde.m === hasta.m) return `${desde.d}–${hasta.d} ${nombreMes(desde.m, lang)}`
+  const corto = (f: Dia) => `${f.d} ${nombreMes(f.m, lang).slice(0, 3)}`
+  return `${corto(desde)} – ${corto(hasta)}`
+}
+
+/** Full date for headings: "Del 18 al 29 de marzo", "1 y 2 de noviembre", "Domingo 30 de mayo". */
+export function fechaCompleta({ desde, hasta }: Ocurrencia, lang: Lang): string {
+  const dias = dayNumber(hasta) - dayNumber(desde)
+  const inicio = desde.m === hasta.m ? `${desde.d}` : diaMes(desde, lang)
+  if (dias === 0) return `${mayuscula(formato(lang, { weekday: 'long' })(desde))} ${diaMes(desde, lang)}`
+  if (dias === 1) return `${inicio} ${lang === 'en' ? 'and' : 'y'} ${diaMes(hasta, lang)}`
+  return lang === 'en' ? `${inicio} to ${diaMes(hasta, lang)}` : `Del ${inicio} al ${diaMes(hasta, lang)}`
 }
 
 const ics = (d: Dia) => `${d.y}${String(d.m + 1).padStart(2, '0')}${String(d.d).padStart(2, '0')}`
 
+/** Commas, semicolons, backslashes and line breaks are special in .ics text. */
+const icsText = (s: string) => s.replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n')
+
 /** An all-day .ics event as a data URL, for "add to my calendar". */
-export function icsHref(o: Ocurrencia, place: string): string {
+export function icsHref(o: Ocurrencia, { title, texto, lugar }: { title: string; texto: string; lugar: string }): string {
   const end = shift(o.hasta, 1)
   const body = [
     'BEGIN:VCALENDAR',
@@ -159,9 +175,9 @@ export function icsHref(o: Ocurrencia, place: string): string {
     `DTSTAMP:${ics(today())}T000000Z`,
     `DTSTART;VALUE=DATE:${ics(o.desde)}`,
     `DTEND;VALUE=DATE:${ics(end)}`,
-    `SUMMARY:${o.evento.title}`,
-    `DESCRIPTION:${o.evento.texto}`,
-    `LOCATION:${place}`,
+    `SUMMARY:${icsText(title)}`,
+    `DESCRIPTION:${icsText(texto)}`,
+    `LOCATION:${icsText(lugar)}`,
     'END:VEVENT',
     'END:VCALENDAR',
   ].join('\r\n')

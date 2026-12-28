@@ -402,294 +402,189 @@
   "eventos": {
     "title": "Events",
     "eyebrow": "Living calendar",
-    "tagline": "The festivities, races and fairs that mark the year in Mompox, starting with its Holy Christ.",
-    "calendario": {
-      "meses": [
-        "January",
-        "February",
-        "March",
-        "April",
-        "May",
-        "June",
-        "July",
-        "August",
-        "September",
-        "October",
-        "November",
-        "December"
-      ],
-      "mesesCortos": [
-        "Jan",
-        "Feb",
-        "Mar",
-        "Apr",
-        "May",
-        "Jun",
-        "Jul",
-        "Aug",
-        "Sep",
-        "Oct",
-        "Nov",
-        "Dec"
-      ],
-      "dias": [
-        "Mon",
-        "Tue",
-        "Wed",
-        "Thu",
-        "Fri",
-        "Sat",
-        "Sun"
-      ],
-      "hoy": "Today",
-      "anterior": "Previous month",
-      "siguiente": "Next month",
-      "proximos": "Upcoming events",
-      "faltan": "{n} days until {evento}",
-      "manana": "{evento} starts tomorrow",
-      "enCurso": "Today: {evento}",
-      "porAnunciar": "{mes} · {anio} dates to be announced",
-      "agregar": "+ Add to my calendar",
-      "verMas": "Learn more",
-      "verEnCalendario": "See on the calendar",
-      "sinEventos": "No events listed this month.",
-      "lugar": "Santa Cruz de Mompox, Bolívar, Colombia",
-      "leyenda": {
-        "ss": "Religious feasts",
-        "jazz": "Music and fairs",
-        "otros": "Parades and races"
+    "tituloAnio": "Events in {anio}",
+    "tituloAnios": "Events in {desde} and {hasta}",
+    "programa": "Programme of the year",
+    "fotoLabel": "Photo:",
+    "faltan": "{n} days until {evento}.",
+    "manana": "Tomorrow: {evento}.",
+    "enCurso": "Today: {evento}.",
+    "sinFecha": "No fixed date",
+    "diaPorAnunciar": "{mes}, day to be announced",
+    "notaPendiente": "The day has not been announced yet for {eventos}.",
+    "notaPendientes": "The days have not been announced yet for {eventos}.",
+    "guardar": "Save to my calendar",
+    "lugar": "Santa Cruz de Mompox, Bolívar, Colombia",
+    "fuente": "Festivity information taken from the Mompox Colombia blog by Luis Alfredo Domínguez Hazbún, used with his permission.",
+    "fuenteLink": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html",
+    "fuenteLinkLabel": "See “Otras tradiciones de la villa”",
+    "fiestas": [
+      {
+        "id": "semana-santa",
+        "title": "Holy Week",
+        "frase": "Holy Week",
+        "donde": "across the historic centre",
+        "texto": [
+          "Mompox's biggest celebration: processions by day and night, funeral marches and nazarenos in blue through the streets. On Holy Wednesday, {pascua-4}, families bring candles and serenades to their dead in the cemetery."
+        ],
+        "enlace": "See the day-by-day programme",
+        "portada": "Paso with the Mompox cross, at night",
+        "pie": "",
+        "fotos": [
+          "Paso of the Nazarene among flowers and lanterns, at night",
+          "Palm Sunday procession among palms",
+          "The Paso Grande lit by its lanterns"
+        ],
+        "horario": []
       },
-      "fiestaVerMas": "See the feast",
-      "eventos": [
-        {
-          "id": "semana-santa",
-          "fiesta": "semana-santa",
-          "frase": "Holy Week",
-          "tono": "ss",
-          "pascua": [
-            -10,
-            1
-          ],
-          "to": "/semana-santa"
-        },
-        {
-          "id": "serenata",
-          "title": "Serenade for the dead",
-          "frase": "the Serenade for the dead",
-          "tono": "ss",
-          "texto": "Holy Wednesday, at dusk, in the cemetery.",
-          "pascua": [
-            -4
-          ],
-          "to": "/semana-santa"
-        },
-        {
-          "id": "corpus",
-          "fiesta": "corpus",
-          "frase": "Corpus Christi",
-          "tono": "ss",
-          "pascua": [
-            63
-          ]
-        },
-        {
-          "id": "midnight",
-          "fiesta": "midnight",
-          "frase": "Mompox Midnight",
-          "tono": "jazz",
-          "ediciones": [
-            "2025-07-12"
-          ],
-          "to": "/mompox-midnight"
-        },
-        {
-          "id": "patrias",
-          "fiesta": "patrias",
-          "frase": "the Patriotic Festivities",
-          "tono": "otros",
-          "anual": [
-            "08-03",
-            "08-08"
-          ]
-        },
-        {
-          "id": "carreras",
-          "fiesta": "carreras",
-          "title": "Mompox 15K",
-          "frase": "the Mompox 15K",
-          "tono": "otros",
-          "ediciones": [
-            "2024-08-18",
-            "2026-08-16"
-          ],
-          "mesHabitual": 8,
-          "to": "/carreras"
-        },
-        {
-          "id": "jazz",
-          "fiesta": "jazz",
-          "frase": "the Jazz Festival",
-          "tono": "jazz",
-          "ediciones": [
-            [
-              "2026-09-03",
-              "2026-09-05"
-            ]
-          ],
-          "mesHabitual": 9,
-          "to": "/festival-jazz"
-        },
-        {
-          "id": "cristo",
-          "fiesta": "cristo",
-          "frase": "the Holy Christ feast",
-          "tono": "ss",
-          "anual": "09-14"
-        },
-        {
-          "id": "difuntos",
-          "fiesta": "difuntos",
-          "frase": "All Souls' Day",
-          "tono": "ss",
-          "anual": [
-            "11-01",
-            "11-02"
-          ]
-        },
-        {
-          "id": "inmaculada",
-          "fiesta": "inmaculada",
-          "frase": "the Immaculate Conception",
-          "tono": "ss",
-          "anual": "12-08"
-        }
-      ]
-    },
-    "fiestas": {
-      "title": "The year in Mompox",
-      "text": "Festivities, races and fairs, starting with its Christ. Tap any tile to see what happens that day.",
-      "cuandoLabel": "When",
-      "dondeLabel": "Where",
-      "fuente": "Festivity information taken from the Mompox Colombia blog by Luis Alfredo Domínguez Hazbún, used with his permission.",
-      "fuenteLink": "https://mompoxcolombia.blogspot.com/p/otras-tradiciones-de-la-villa.html",
-      "fuenteLinkLabel": "See “Otras tradiciones de la villa”",
-      "items": [
-        {
-          "id": "cristo",
-          "title": "Holy Christ",
-          "fecha": "14 September",
-          "donde": "Basilica of San Agustín",
-          "icono": "cruz",
-          "resumen": "Novena, Masses every hour and fireworks to close the day.",
-          "text": "From 5 to 13 September there is a novena every night at San Agustín, ending with rockets. On the 14th the church fills with flowers and there is Mass every hour for the faithful from Mompox and the whole Mompox depression. The procession, which had not gone out since 1964, returned in 2000. At night, after the last Mass, a firework castle is lit in honour of the Holy Christ.",
-          "dato": "According to the legend of the three Christs, this is the one that stayed in Mompox.",
-          "enlace": {
-            "to": "/semana-santa",
-            "label": "Read the legend of the three Christs"
+      {
+        "id": "corpus",
+        "title": "Corpus Christi",
+        "frase": "Corpus Christi",
+        "donde": "Mass at 4:00 p.m. at Inmaculada Concepción",
+        "texto": [
+          "Neighbours lay carpets of dyed sawdust on the street and decorate their windows. The tabernacle, pushed from inside by several people, stops at every corner to bless the sick while a silver bell rings.",
+          "The original tabernacle was taken to Jamaica during independence. Today's is a 19th-century replica, but the monstrance is the original."
+        ],
+        "enlace": "",
+        "portada": "Church of the Immaculate Conception in Mompox",
+        "pie": "Church of the Immaculate Conception, where Corpus Christi sets out.",
+        "fotos": [],
+        "horario": []
+      },
+      {
+        "id": "patrias",
+        "title": "Patriotic festivities",
+        "frase": "the patriotic festivities",
+        "donde": "in the streets and squares of the centre",
+        "texto": [
+          "They open with a parade of floats. Every day at 5 a.m. a band tours the town on a truck playing porros. From 10 there are the greasy pole, the magic pots, the buried rooster and the greased pig, and four afternoons of corralejas.",
+          "On 6 August, after the Te Deum, comes the patriotic parade: on that day in 1810 Mompox declared absolute independence."
+        ],
+        "enlace": "",
+        "portada": "Cumbia dancers in a parade through the centre of Mompox",
+        "pie": "",
+        "fotos": [
+          "Cumbia dancers in a parade through the centre of Mompox"
+        ],
+        "horario": []
+      },
+      {
+        "id": "carreras",
+        "title": "Mompox 15K",
+        "frase": "the Mompox 15K",
+        "donde": "in the historic centre",
+        "texto": [
+          "It is run at night, past lit churches and squares, starting at Parque del Jazz. This was the timetable on 16 August 2026:"
+        ],
+        "enlace": "See the races and their route",
+        "portada": "Saxophone monument in San Francisco square, at sunset",
+        "pie": "San Francisco square, on the route of the Mompox 15K.",
+        "fotos": [],
+        "horario": [
+          {
+            "hora": "6:00 p.m.",
+            "texto": "Runners called to the start"
           },
-          "thumb": "media/images/eventos/santisimo-cristo-thumb.webp",
-          "src": "media/images/eventos/santisimo-cristo.webp",
-          "alt": "The Holy Christ of Mompox on its altar at the Basilica of San Agustín, among flowers and candles"
-        },
-        {
-          "id": "semana-santa",
-          "title": "Holy Week",
-          "fecha": "March or April",
-          "donde": "The whole historic centre",
-          "thumb": "media/images/de-cerca/pasos.webp",
-          "src": "media/images/semana-santa/hero-pasos-noche.webp",
-          "alt": "Holy Week paso with an image of the Virgin, at night",
-          "resumen": "From Jueves de Dolores to Easter Monday.",
-          "text": "Mompox's biggest celebration: processions by day and night, funeral marches and nazarenos in blue through the streets. It has its own page with the day-by-day programme.",
-          "enlace": {
-            "to": "/semana-santa",
-            "label": "See Holy Week"
+          {
+            "hora": "7:00 p.m.",
+            "texto": "15K start"
+          },
+          {
+            "hora": "7:05 p.m.",
+            "texto": "7.5K start"
+          },
+          {
+            "hora": "9:30 p.m.",
+            "texto": "Finish line closes"
           }
-        },
-        {
-          "id": "corpus",
-          "title": "Corpus Christi",
-          "fecha": "Corpus Christi Sunday (late May or June)",
-          "donde": "From Inmaculada Concepción",
-          "icono": "alfombra",
-          "resumen": "Carpets of dyed sawdust and blessings at every corner.",
-          "text": "The Blessed Sacrament is displayed all day at Inmaculada Concepción and Mass begins at 4 p.m. Neighbours lay carpets of dyed sawdust on the street and decorate their windows. The tabernacle, pushed from inside by several people, stops at every corner to bless the sick while a silver bell rings.",
-          "dato": "The original tabernacle was taken to Jamaica during independence; today's is a 19th-century replica, but the monstrance is the original."
-        },
-        {
-          "id": "midnight",
-          "title": "Mompox Midnight",
-          "fecha": "No fixed date (2025: 12 July)",
-          "donde": "Calle del Medio",
-          "icono": "bombillo",
-          "resumen": "Night fair from 5:00 p.m. to midnight.",
-          "text": "A night of music, outdoor cinema, dance and local businesses along Calle del Medio. The idea started in Mompox and now travels to other towns in Bolívar. It has its own page.",
-          "enlace": {
-            "to": "/mompox-midnight",
-            "label": "See Mompox Midnight"
-          }
-        },
-        {
-          "id": "patrias",
-          "title": "Patriotic festivities",
-          "fecha": "3 to 8 August",
-          "donde": "Streets and squares of the centre",
-          "icono": "bandera",
-          "resumen": "Dawn bands, the patriotic parade and traditional games.",
-          "text": "They open with a parade of floats. Every day at 5 a.m. a band tours the town on a truck playing porros. On 6 August, after the Te Deum, comes the patriotic parade. From 10 a.m. there are games with a brass band: the greasy pole, the magic pots, the buried rooster and the greased pig. There are also four afternoons of corralejas.",
-          "dato": "6 August is celebrated because on that day in 1810 Mompox declared absolute independence."
-        },
-        {
-          "id": "carreras",
-          "title": "15K and 10K races",
-          "fecha": "August",
-          "donde": "Streets of the historic centre",
-          "icono": "dorsal",
-          "resumen": "The 15K is run at night through the historic centre.",
-          "text": "The Mompox 15K, with a 7.5K version, is run at night past churches and squares of the historic centre; before it came the Mompox 10K, in 2021 and 2022. They have their own page with the history, route and sources.",
-          "enlace": {
-            "to": "/carreras",
-            "label": "See the races"
-          }
-        },
-        {
-          "id": "jazz",
-          "title": "Jazz Festival",
-          "fecha": "September",
-          "donde": "Parque del Jazz and streets of the centre",
-          "thumb": "media/images/de-cerca/saxofon.webp",
-          "src": "media/images/jazz/fotos/sax-atardecer.webp",
-          "alt": "Saxophonist playing at sunset in Mompox",
-          "resumen": "Concerts, Street Jazz and the Río de Gente parade.",
-          "text": "Every September jazz takes over Parque del Jazz and the corners of the centre, along with the Río de Gente parade and the craft and food fair. It has its own page with its history and programme.",
-          "enlace": {
-            "to": "/festival-jazz",
-            "label": "See the Jazz Festival"
-          }
-        },
-        {
-          "id": "difuntos",
-          "title": "Month of the dead",
-          "fecha": "1 and 2 November",
-          "donde": "Municipal Cemetery",
-          "icono": "vela",
-          "resumen": "Candlelit graves and a serenade of funeral marches.",
-          "text": "On 1 November, groups carrying bags and matarratón branches go house to house singing “Los Ángeles Somos”, and cook a shared sancocho with what they collect. On 2 November the cemetery is lit with candles and there is a serenade of funeral marches. Throughout the month many people pray on Mondays at the cemetery chapel.",
-          "dato": "The Animero, a masked man dressed as a nazareno who prayed for souls at night, has been revived as a performance since 2012."
-        },
-        {
-          "id": "inmaculada",
-          "title": "Immaculate Conception",
-          "fecha": "8 December",
-          "donde": "Church of La Concepción",
-          "thumb": "media/images/hero/hero-02-inmaculada.webp",
-          "src": "media/images/hero/hero-02-inmaculada.webp",
-          "alt": "Church of the Immaculate Conception in Mompox",
-          "resumen": "The Virgin goes out before dawn past pavements full of candles.",
-          "text": "After several days of novena, in the early hours of the 8th the image of the Virgin tours the streets while the pavements fill with lit candles. There is a special Mass that day."
-        }
-      ]
-    }
+        ]
+      },
+      {
+        "id": "jazz",
+        "title": "Jazz Festival",
+        "frase": "the Jazz Festival",
+        "donde": "at Parque del Jazz and in the streets of the centre",
+        "texto": [
+          "Jazz takes over Parque del Jazz and the corners of the centre, along with the Río de Gente parade and the craft and food fair. In 2026 it ran from 3 to 5 September."
+        ],
+        "enlace": "See the Jazz Festival",
+        "portada": "Double bass player at a Jazz Festival concert",
+        "pie": "",
+        "fotos": [
+          "Poster of the 2026 Mompox Jazz Festival",
+          "Dancers in the Río de Gente parade"
+        ],
+        "horario": []
+      },
+      {
+        "id": "cristo",
+        "title": "Holy Christ",
+        "frase": "the feast of the Holy Christ",
+        "donde": "at the Basilica of San Agustín",
+        "texto": [
+          "From 5 to 13 September there is a novena every night, ending with rockets. On the 14th the church fills with flowers and there is Mass every hour for the faithful from Mompox and the whole Mompox depression.",
+          "The procession, which had not gone out since 1964, returned in 2000. At night, after the last Mass, a firework castle is lit in honour of the Holy Christ."
+        ],
+        "enlace": "Read the legend of the three Christs",
+        "portada": "Altar of the Holy Christ at the Basilica of San Agustín",
+        "pie": "",
+        "fotos": [
+          "The Holy Christ of Mompox on its altar at the Basilica of San Agustín, among flowers and candles"
+        ],
+        "horario": []
+      },
+      {
+        "id": "difuntos",
+        "title": "Month of the dead",
+        "frase": "All Souls' Day",
+        "donde": "at the Municipal Cemetery",
+        "texto": [
+          "On 1 November, groups carrying bags and matarratón branches go house to house singing “Los Ángeles Somos”, and cook a shared sancocho with what they collect.",
+          "On the 2nd the graves are lit with candles and there is a serenade of funeral marches. Throughout the month many people pray on Mondays at the cemetery chapel.",
+          "The Animero, a masked man dressed as a nazareno who prayed for souls at night, has been revived as a performance since 2012."
+        ],
+        "enlace": "",
+        "portada": "The Mompox cemetery lit up at night",
+        "pie": "The cemetery during the Holy Week candle lighting.",
+        "fotos": [
+          "The Mompox cemetery lit up at night"
+        ],
+        "horario": []
+      },
+      {
+        "id": "inmaculada",
+        "title": "Immaculate Conception",
+        "frase": "the Immaculate Conception",
+        "donde": "at the Church of La Concepción",
+        "texto": [
+          "After several days of novena, the image of the Virgin tours the streets before dawn while the pavements fill with lit candles. There is a special Mass that day."
+        ],
+        "enlace": "",
+        "portada": "Church of the Immaculate Conception in Mompox",
+        "pie": "",
+        "fotos": [
+          "Church of the Immaculate Conception in Mompox"
+        ],
+        "horario": []
+      },
+      {
+        "id": "midnight",
+        "title": "Mompox Midnight",
+        "frase": "Mompox Midnight",
+        "donde": "on Calle del Medio",
+        "texto": [
+          "A fair from 5 in the afternoon to midnight, with music, outdoor cinema, dance and local businesses. New editions are announced by the Mompox mayor's office and the government of Bolívar."
+        ],
+        "enlace": "See Mompox Midnight",
+        "portada": "Calle del Medio by day",
+        "pie": "Calle del Medio, where the fair takes place.",
+        "fotos": [
+          "Calle del Medio by day"
+        ],
+        "horario": []
+      }
+    ]
   },
   "midnight": {
     "eyebrow": "Night fair · Calle del Medio",
