@@ -265,7 +265,7 @@
     ],
     "portada": {
       "proximo": {
-        "antes": "Faltan {n} días para la {evento}",
+        "antes": "{n} días para la {evento}",
         "manana": "Mañana empieza la {evento}",
         "durante": "Hoy es {evento} en Mompox"
       },
