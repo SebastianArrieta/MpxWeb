@@ -312,11 +312,9 @@ export default function Home() {
             return (
               <li key={badge} className="trust-strip__cell">
                 <Reveal delay={i * 0.06} y={8} className="trust-strip__item">
-                  <span className="trust-strip__seal" aria-hidden="true">✦</span>
-                  <span className="trust-strip__text">
-                    <strong className="trust-strip__title">{title}</strong>
-                    {issuer ? <span className="trust-strip__issuer">{issuer}</span> : null}
-                  </span>
+                  <Filigrana className="trust-strip__filigrana" width={130} />
+                  <strong className="trust-strip__title">{title}</strong>
+                  {issuer ? <span className="trust-strip__issuer"> {issuer}</span> : null}
                 </Reveal>
               </li>
             )
